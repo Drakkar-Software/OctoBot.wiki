@@ -21,7 +21,8 @@ python -m pip install -r requirements.txt
 
 ## Troubleshoot
 ### Windows
-* During *pip install -r requirements.txt* --> **Failed to install Twisted** 
---> Solution : * Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)
-               * `python -m pip install Twisted-17.XXXXXX.whl `
-               * `python -m pip install -r requirements.txt`
+* During *pip install -r requirements.txt* --> **Failed to install Twisted** : <br>
+1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
+2. `python -m pip install Twisted-17.XXXXXX.whl `<br>
+3. `python -m pip install -r requirements.txt`<br>
+* 
