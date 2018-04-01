@@ -1,6 +1,6 @@
 # Installation
 ## Requirements
-* Python 3.X ([download](https://www.python.org/downloads/))
+* Python 3.x ([download](https://www.python.org/downloads/))
 * Git ([Download](https://git-scm.com/downloads))
 
 ## Instructions
@@ -18,3 +18,10 @@ cd CryptoBot
 python -m pip install git+https://github.com/Herklos-Bots/BotCore
 python -m pip install -r requirements.txt
 ```
+
+## Troubleshoot
+### Windows
+* During *pip install -r requirements.txt* --> **Failed to install Twisted** 
+--> Solution : * Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)
+               * `python -m pip install Twisted-17.XXXXXX.whl `
+               * `python -m pip install -r requirements.txt`
