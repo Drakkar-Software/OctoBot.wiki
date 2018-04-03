@@ -8,7 +8,7 @@ Open your **config/config.json** file and edit this configuration :
 ```
 
 ### By Mail
-Open your **config/config.json** file and set the type value : 
+Open your **config/config.json** file and set the type value (in the previous json code) : 
 ```
 "type": 1
 ```
