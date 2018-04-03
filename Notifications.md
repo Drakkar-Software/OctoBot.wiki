@@ -1,4 +1,5 @@
 ## Types
+Open your **config/config.json** file and edit this configuration : 
 ```
 "notification":{
   "enabled": true,
@@ -7,10 +8,11 @@
 ```
 
 ### By Mail
+Open your **config/config.json** file and set the type value : 
 ```
 "type": 1
 ```
-Add some configuration : 
+Open your **config/config.json** file and add & complete this json code : 
 ```
 "service":{
   "mail": {
