@@ -1,8 +1,8 @@
 Welcome to the CryptoBot wiki!
 
-* [Installation](https://github.com/Herklos-Bots/CryptoBot/wiki/Installation)
-* Usage
-** [Configuration](https://github.com/Herklos-Bots/CryptoBot/wiki/Configuration)
-** [Notifications](https://github.com/Herklos-Bots/CryptoBot/wiki/Notifications)
-** [Trade](https://github.com/Herklos-Bots/CryptoBot/wiki/Trader)
+* [Installation](https://github.com/Herklos-Bots/CryptoBot/wiki/Installation)<br>
+* Usage <br>
+   * [Configuration](https://github.com/Herklos-Bots/CryptoBot/wiki/Configuration)<br>
+   * [Notifications](https://github.com/Herklos-Bots/CryptoBot/wiki/Notifications)<br>
+   * [Trade](https://github.com/Herklos-Bots/CryptoBot/wiki/Trader)<br>
 
