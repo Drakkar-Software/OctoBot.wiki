@@ -31,11 +31,6 @@ python -m pip install -r requirements.txt
 3. `python -m pip install -r requirements.txt`<br>
 ### Linux
 * During *pip install -r requirements.txt* --> **Failed to install TA-lib** : <br>
---> Download [ta-lib-0.4.0-src.tar.gz](http://prdownloads.sourceforge.net/ta-lib/ta-lib-0.4.0-src.tar.gz) and:
 ```
-untar and cd
-./configure --prefix=/usr
-make
-sudo make install
-python -m pip install -r requirements.txt
+$ bash ./doc/install/install-ta-lib.sh
 ```
