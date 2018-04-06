@@ -21,7 +21,7 @@ sudo pip install -r requirements.txt
 #### Raspberry
 Use the following shell to install libs requirements
 ```
-bash doc/install/raspberry-pre-install.sh
+bash ./doc/install/raspberry-pre-install.sh
 ```
 
 ## Troubleshoot
