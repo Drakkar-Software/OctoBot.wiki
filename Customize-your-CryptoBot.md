@@ -1,5 +1,3 @@
-# Modularity, customize your CryptoBot
-
 You can easily create or add existing modules to your CryptoBot.
 
 Modules are evaluators ( using social media, trend analysis, news, ...) and analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...).
