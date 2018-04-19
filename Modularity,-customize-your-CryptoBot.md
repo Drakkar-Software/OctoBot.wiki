@@ -55,7 +55,7 @@ Examples with the modules created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
 * Store the module file: _advanced_twitter_news_evaluator.py_ in CryptoBot/evaluator/Social/**Advanced**
-* In CryptoBot/evaluator/Social/**Advanced**, create or edit the **____init____.py** file and add the following line:
+* In CryptoBot/evaluator/Social/**Advanced**, create or edit the **___init___.py** file and add the following line:
 ```python
 from ._advanced_twitter_news_evaluator.py import *
 ```
