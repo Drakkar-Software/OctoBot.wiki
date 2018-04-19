@@ -16,7 +16,7 @@ All you need to do, to improve a module, is to extend the existing one you want 
 
 Examples:
 
-1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in CryptoBot/evaluator/Social/new_evaluator.py. To improve it, all you need to do is to create a file, let's say _advanced_twitter_news_evaluator.py_ containing a class extending the simple evaluator:
+1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```CryptoBot/evaluator/Social/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
 ```python
 from evaluator.Social.news_evaluator import TwitterNewsEvaluator
 
@@ -30,7 +30,7 @@ class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
         # some advanced tweet analysis
         return
 ```
-2. **DivergenceAnalyser** is a simple Divergence analysing tool available by default in CryptoBot/Util/divergence_analyser.py. To improve it, all you need to do is to create a file, let's say _advanced_divergence_analyser.py_ containing a class extending the simple analyser:
+2. **DivergenceAnalyser** is a simple Divergence analysing tool available by default in ```CryptoBot/Util/divergence_analyser.py```. To improve it, all you need to do is to create a file, let's say ```advanced_divergence_analyser.py``` containing a class extending the simple analyser:
 ```python
 from evaluator.Util.divergence_analyser import DivergenceAnalyser
 
@@ -46,22 +46,22 @@ class AdvancedDivergenceAnalyser(DivergenceAnalyser):
 ## Module installation
 
 Only 2 steps are necessary to install a new module:
-1. Store the module in the **Advanced** folder contained in the folder of the basic version of the module
-2. In this Advanced folder, create or update the ```__init__.py``` file to add the following line:
+1. Store the module in the ```Advanced``` folder contained in the folder of the basic version of the module
+2. In this ```Advanced``` folder, create or update the ```__init__.py``` file to add the following line:
 ```
 from .file_containing_new_implementation_name.py import *
 ```
 Examples with the modules created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
-* Store the module file: _advanced_twitter_news_evaluator.py_ in CryptoBot/evaluator/Social/**Advanced**
-* In CryptoBot/evaluator/Social/**Advanced**, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_twitter_news_evaluator.py``` in ```CryptoBot/evaluator/Social/Advanced```
+* ```In CryptoBot/evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from ._advanced_twitter_news_evaluator.py import *
 ```
 2. **DivergenceAnalyser** 
-* Store the module file: _advanced_divergence_analyser.py_ in CryptoBot/Util/**Advanced**
-* In CryptoBot/Util/**Advanced**, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_divergence_analyser.py``` in ```CryptoBot/Util/Advanced```
+* ```In CryptoBot/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from ._advanced_divergence_analyser.py import *
 ```
