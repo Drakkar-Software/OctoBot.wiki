@@ -5,6 +5,6 @@ Welcome to the CryptoBot wiki!
    * [Configuration](https://github.com/Herklos-Bots/CryptoBot/wiki/Configuration)<br>
    * [Notifications](https://github.com/Herklos-Bots/CryptoBot/wiki/Notifications)<br>
    * [Trading](https://github.com/Herklos-Bots/CryptoBot/wiki/Trader)<br>
-* [Modularity](https://github.com/Herklos-Bots/CryptoBot/wiki/Modularity)<br>
+* [Customize your CryptoBot](https://github.com/Herklos-Bots/CryptoBot/wiki/Customize-your-CryptoBot)<br>
 * Contribution<br>
 
