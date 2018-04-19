@@ -14,9 +14,9 @@ Both creation and installation of any module are very simple.
 ### Improving an existing module
 All you need to do, to improve a module, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
-Example:
+Examples:
 
-**TwitterNewsEvaluator** is a simple Twitter evaluator available by default in CryptoBot. To improve it, all you need to do is to create a file, let's say _advanced_twitter_news_evaluator.py_ containing the following:
+1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in CryptoBot/evaluator/Social/new_evaluator.py. To improve it, all you need to do is to create a file, let's say _advanced_twitter_news_evaluator.py_ containing a class extending the simple evaluator:
 ```
 from evaluator.Social.news_evaluator import TwitterNewsEvaluator
 
@@ -27,6 +27,18 @@ class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
 
     def get_sentiment(self, tweet):
         # some advanced tweet analysis
+        return 
+```
+2. **DivergenceAnalyser** is a simple Divergence analysing tool available by default in CryptoBot/Util/divergence_analyser.py. To improve it, all you need to do is to create a file, let's say _advanced_divergence_analyser.py_ containing a class extending the simple analyser:
+```
+from evaluator.Util.divergence_analyser import DivergenceAnalyser
+
+
+class AdvancedDivergenceAnalyser(DivergenceAnalyser):
+
+    @staticmethod
+    def detect(data_frame, indicator_data_frame):
+        # some advanced divergence detection here
         return 
 ```
 ## Install modules
