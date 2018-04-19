@@ -8,8 +8,6 @@ CryptoBot is available for free with basic implementations of a lot of different
 
 Therefore, anyone can implement its own version of any evaluator or analysis tool or use another version provided by someone else !
 
-Both creation and installation of any module are very simple.
-
 ## Module creation
 ### Improving an existing module
 All you need to do, to improve a module, is to extend the existing one you want to improve and re-implement the methods you want to change.
