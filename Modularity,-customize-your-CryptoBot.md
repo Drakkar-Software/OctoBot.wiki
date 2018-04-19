@@ -42,3 +42,24 @@ class AdvancedDivergenceAnalyser(DivergenceAnalyser):
         return 
 ```
 ## Install modules
+
+Only 2 steps are necessary to install a new module:
+1. Store the module in the **Advanced** folder contained in the folder of the basic version of the module
+2. In this Advanced folder, create or update the **__init__.py** file to add the following line:
+```
+from .file_containing_new_implementation_name.py import *
+```
+Examples with the modules created in the **Create modules** section:
+
+1. **TwitterNewsEvaluator** 
+--1. Store the module file: _advanced_twitter_news_evaluator.py_ in CryptoBot/evaluator/Social/**Advanced**
+--2. In CryptoBot/evaluator/Social/**Advanced**, create or update the **__init__.py** file to add the following line:
+```
+from ._advanced_twitter_news_evaluator.py import *
+```
+2. **DivergenceAnalyser** 
+--1. Store the module file: _advanced_divergence_analyser.py_ in CryptoBot/Util/**Advanced**
+--2. In CryptoBot/Util/**Advanced**, create or update the **__init__.py** file to add the following line:
+```
+from ._advanced_divergence_analyser.py import *
+```
