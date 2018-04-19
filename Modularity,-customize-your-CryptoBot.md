@@ -11,7 +11,22 @@ Therefore, anyone can implement its own version of any evaluator or analysis too
 Both creation and installation of any module are very simple.
 
 ## Create modules
+### Improving an existing module
+All you need to do, to improve a module, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
-All you need to do, to create a new 
+Example:
 
+**TwitterNewsEvaluator** is a simple Twitter evaluator available by default in CryptoBot. To improve it, all you need to do is to create a file, let's say _advanced_twitter_news_evaluator.py_ containing the following:
+```
+from evaluator.Social.news_evaluator import TwitterNewsEvaluator
+
+
+class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
+    def __init__(self):
+        super().__init__()
+
+    def get_sentiment(self, tweet):
+        # some advanced tweet analysis
+        return 
+```
 ## Install modules
