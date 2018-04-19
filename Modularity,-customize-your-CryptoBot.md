@@ -55,13 +55,13 @@ Examples with the modules created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
 * Store the module file: _advanced_twitter_news_evaluator.py_ in CryptoBot/evaluator/Social/**Advanced**
-* In CryptoBot/evaluator/Social/**Advanced**, create or edit the **___init___.py** file and add the following line:
+* In CryptoBot/evaluator/Social/**Advanced**, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from ._advanced_twitter_news_evaluator.py import *
 ```
 2. **DivergenceAnalyser** 
 * Store the module file: _advanced_divergence_analyser.py_ in CryptoBot/Util/**Advanced**
-* In CryptoBot/Util/**Advanced**, create or edit the **__init__.py** file and add the following line:
+* In CryptoBot/Util/**Advanced**, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from ._advanced_divergence_analyser.py import *
 ```
