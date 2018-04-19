@@ -47,7 +47,7 @@ class AdvancedDivergenceAnalyser(DivergenceAnalyser):
 
 Only 2 steps are necessary to install a new module:
 1. Store the module in the **Advanced** folder contained in the folder of the basic version of the module
-2. In this Advanced folder, create or update the **__init__.py** file to add the following line:
+2. In this Advanced folder, create or update the ```__init__.py``` file to add the following line:
 ```
 from .file_containing_new_implementation_name.py import *
 ```
