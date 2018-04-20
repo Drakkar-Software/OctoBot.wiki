@@ -4,12 +4,11 @@ You can easily create or add existing modules to your CryptoBot.
 
 Modules are evaluators ( using social media, trend analysis, news, ...) and analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...).
 
-CryptoBot is available for free with basic implementations of a lot of different evaluators. The very high modularity in CryptoBot's architecture allows it to look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
+CryptoBot is available for free with basic implementations of a lot of different evaluators. The very high modularity in CryptoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
 
 Therefore, anyone can implement its own version of any evaluator or analysis tool or use another version provided by someone else !
 
-## Module creation
-### Improving an existing module
+## Module customization
 All you need to do, to improve a module, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
 Examples:
@@ -63,3 +62,19 @@ from ._advanced_twitter_news_evaluator.py import *
 ```python
 from ._advanced_divergence_analyser.py import *
 ```
+
+## Advanced: Evaluator creation
+With CryptoBot, everyone can create it's own evaluator, even if it's not already existing already in a simple version. 
+
+In order to add a new type of evaluator, you need to respect the following rules:
+* Evaluators extend any type of _implementation_ of **RealTimeEvaluator**, **SocialEvaluator** or **TAEvaluator**
+
+Example: RSIMomentumEvaluator extends _MomentumEvaluator_ which extends **TAEvaluator**. Here RSIMomentumEvaluator is an evaluator extending **TAEvaluator**'s implementation _MomentumEvaluator_
+
+* Evaluators have to implement all the ```@abstractmethod``` methods.
+* Evaluators other than the ones extending **TAEvaluator** can be threaded, in this case ```self.is_threaded``` should be set to true
+* Evaluators have to set ```self.eval_note``` to a value between -1 and 1 (-1 for buy and 1 for sell) to be considered
+* Evaluators are ignored if ```self.enabled``` is not set to true
+* Evaluators files have to be included in the ```__init__.py``` file using the following line from ```.evaluator_file import *```. 
+
+Including a new evaluator will automatically tell CryptoBot to load this evaluator.
