@@ -6,13 +6,13 @@
 ## Instructions
 ### Windows
 ```
-git clone https://github.com/Herklos-Bots/CryptoBot
+git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
 python -m pip install -r requirements.txt
 ```
 ### LINUX
 ```
-git clone https://github.com/Herklos-Bots/CryptoBot
+git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
 sudo pip install -r requirements.txt
 ```
