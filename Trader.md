@@ -3,7 +3,7 @@ Open your **config/config.json** file and edit this configuration :
 ```
 "trader":{
   "enabled": true,
-  "risk": 1
+  "risk": 0.5
 }
 ```
 ### Risk
