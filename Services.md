@@ -21,3 +21,15 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+
+## Use gmail notification service
+Add in **config/config.json** in the services key :
+```
+"services": {
+   "gmail": {
+       "gmail_user": "YOUR_GMAIL_USERNAME",
+       "gmail_password": "YOUR_GMAIL_PASSWORD",
+       "mail_dest": "YOUR_MAIL_DESTINATION_ADDRESS"
+   }
+}
+```
