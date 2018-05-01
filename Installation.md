@@ -32,6 +32,9 @@ bash ./doc/install/raspberry-pre-install.sh
 1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
 2. `python -m pip install TA-lib-0.4.XXXXXX.whl `<br>
 3. `python -m pip install -r requirements.txt`<br>
+* To install Zipline : <br>
+1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
+2. `python -m pip install TA-lib-0.4.XXXXXX.whl `<br>
 ### Linux
 * During *pip install -r requirements.txt* --> **Failed to install TA-lib** : <br>
 ```
