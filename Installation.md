@@ -5,20 +5,20 @@
 
 ## Instructions
 ### Windows
-```
+```batch
 git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
 python -m pip install -r requirements.txt
 ```
 ### LINUX
-```
+```bash
 git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
 sudo pip install -r requirements.txt
 ```
 #### Raspberry
 Use the following shell to install libs requirements
-```
+```bash
 bash ./docs/install/raspberry-pre-install.sh
 ```
 
@@ -37,6 +37,6 @@ bash ./docs/install/raspberry-pre-install.sh
 2. `python -m pip install TA-lib-0.4.XXXXXX.whl `<br>
 ### Linux
 * During *pip install -r requirements.txt* --> **Failed to install TA-lib** : <br>
-```
-$ bash ./docs/install/install-ta-lib.sh
+```bash
+bash ./docs/install/install-ta-lib.sh
 ```
