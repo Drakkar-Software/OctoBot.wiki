@@ -1,6 +1,6 @@
 ## Types
 Open your **config/config.json** file and edit this configuration : 
-```
+```json
 "notification":{
   "enabled": true,
   "type": 1
