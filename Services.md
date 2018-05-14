@@ -33,3 +33,37 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+
+## Use reddit service 
+Add in **config/config.json** in the services key :
+```
+"services": {
+   "reddit": {
+       "client_id": "YOUR_CLIENT_ID",
+       "client_secret": "YOUR_CLIENT_SECRET",
+       "username": "YOUR_REDDIT_USERNAME",
+       "password": "YOUR_REDDIT_PASSWORD"
+   }
+}
+```
+
+## Use telegram service 
+Add in **config/config.json** in the services key :
+```
+"services": {
+   "telegram": {
+       "chat_id": "YOUR_CHAT_ID",
+       "token": "YOUR_BOT_TOKEN"
+   }
+}
+```
+
+## Use web service 
+Add in **config/config.json** in the services key :
+```
+"services": {
+   "web": {
+       "port": PORT_NUMBER_TO_RUN_WEB_SERVER_ON
+   }
+}
+```
