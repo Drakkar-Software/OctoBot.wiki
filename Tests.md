@@ -1,6 +1,5 @@
 # Tests
 Use *pytest* command in the root folder :
-## Linux
 ```bash
 $ pytest
 ```
