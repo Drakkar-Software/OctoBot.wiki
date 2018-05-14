@@ -19,7 +19,7 @@ sudo pip install -r requirements.txt
 #### Raspberry
 Use the following shell to install libs requirements
 ```
-bash ./doc/install/raspberry-pre-install.sh
+bash ./docs/install/raspberry-pre-install.sh
 ```
 
 ## Troubleshoot
@@ -38,5 +38,5 @@ bash ./doc/install/raspberry-pre-install.sh
 ### Linux
 * During *pip install -r requirements.txt* --> **Failed to install TA-lib** : <br>
 ```
-$ bash ./doc/install/install-ta-lib.sh
+$ bash ./docs/install/install-ta-lib.sh
 ```
