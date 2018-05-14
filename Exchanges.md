@@ -1,12 +1,19 @@
 # Exchanges
-## Alpha version exchanges configuration
-Open **bot.py** file in root directory
-Localize this line :
+In **config/config.json**, find this lines:
 ```
-self.exchanges = [...]
+"exchanges": {
+...
+}
 ```
-Change this line with the exchange you want to use for example with binance :
+Edit this line adding the exchange you want to use. 
+
+Example with binance :
 ```
-self.exchanges = [ccxt.binance]
+"exchanges": {
+    "binance": {
+        "api-key": "YOUR_BINANCE_API_KEY",
+        "api-secret": "YOUR_BINANCE_API_SECRET"
+    }
+  },
 ```
 You can check available exchanges [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets)
