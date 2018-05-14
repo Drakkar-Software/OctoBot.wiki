@@ -58,7 +58,7 @@ Add in **config/config.json** in the services key :
 }
 ```
 
-## Use web service 
+## Use web interface service 
 Add in **config/config.json** in the services key :
 ```
 "services": {
