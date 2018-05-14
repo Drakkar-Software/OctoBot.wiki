@@ -10,7 +10,7 @@ git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
 python -m pip install -r requirements.txt
 ```
-### LINUX
+### Linux
 ```bash
 git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
