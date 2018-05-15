@@ -4,7 +4,7 @@ CryptoBot uses the Twitter interface for the following purposes:
 * Publishing market evaluations and current orders with their status
 * Monitoring Twitter accounts given in TwitterNewsEvaluator.json configuration and enable the social evaluator **TwitterNewsEvaluator**
 
-# Twitter interface configuration
+# Twitter service configuration
 
 Add in config/config.json in the services key :
 ```json
