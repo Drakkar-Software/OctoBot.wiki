@@ -22,7 +22,7 @@ Add in config/config.json in the services key :
    "web": {
        "port": PORT_NUMBER_TO_RUN_WEB_SERVER_ON
    },
-   "an other service": {
+   "another service": {
        ...
    },
 }
