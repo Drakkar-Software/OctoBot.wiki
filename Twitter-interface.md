@@ -27,7 +27,7 @@ Add in config/config.json in the services key :
        "access-token": "YOUR_TWITTER_ACCESS_TOKEN",
        "access-token-secret": "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
    },
-   "an other service": {
+   "another service": {
        ...
    },
 }
