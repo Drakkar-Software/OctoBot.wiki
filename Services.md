@@ -21,6 +21,7 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+[See Twitter configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-Interface)
 
 ## Gmail
 Add in **config/config.json** in the services key :
@@ -46,6 +47,7 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+[See Reddit configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Reddit-Interface)
 
 ## Telegram 
 Add in **config/config.json** in the services key :
@@ -57,6 +59,7 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+[See Telegram configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Interfaces---Telegram)
 
 ## Web Interface
 Add in **config/config.json** in the services key :
@@ -67,3 +70,4 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+[See web interface wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Interfaces---Web)
