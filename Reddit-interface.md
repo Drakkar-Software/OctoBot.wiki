@@ -1,7 +1,7 @@
 # Reddit interface
 CryptoBot uses the Reddit interface to monitor reddit posts given in RedditForumEvaluator.json configuration and enable the social evaluator **RedditForumEvaluator**
 
-# Reddit interface configuration
+# Reddit service configuration
 
 Add in config/config.json in the services key :
 ```json
