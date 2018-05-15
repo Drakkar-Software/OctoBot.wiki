@@ -1,1 +1,20 @@
-# Reddit Interface
+# Reddit interface
+CryptoBot uses the Reddit interface to monitor reddit posts given in RedditForumEvaluator.json configuration and enable the social evaluator **RedditForumEvaluator**
+
+# Reddit interface configuration
+
+You will need the following information in  to use the Reddit interface:
+```json
+"reddit": {
+       "client_id": "YOUR_CLIENT_ID",
+       "client_secret": "YOUR_CLIENT_SECRET",
+       "username": "YOUR_REDDIT_USERNAME",
+       "password": "YOUR_REDDIT_PASSWORD"
+   }
+```
+All those information can be found after creating a Reddit App.
+* Login on your Reddit account if you are not already
+* [Generate a Reddit **script** App to your Reddit account if you don't already have one](https://www.reddit.com/prefs/apps/)
+* **client_id** is the 14 characters identifier under the App's name
+* **client_secret** is the **secret** identifier of the App
+* **username** and **password** are your usual Reddit username and password
