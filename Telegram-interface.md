@@ -9,7 +9,7 @@ Cryptobot uses the Telegram interface to comunicate. With this interface, Crypto
 * Changes CryptoBot's current risk
 * Stop CryptoBot
 
-# Telegram interface configuration
+# Telegram service configuration
 
 ## Create your bot
 See tutorial in [telegram website](https://core.telegram.org/bots#6-botfather)
