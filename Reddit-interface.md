@@ -24,7 +24,7 @@ Add in config/config.json in the services key :
        "username": "YOUR_REDDIT_USERNAME",
        "password": "YOUR_REDDIT_PASSWORD"
    },
-   "an other service": {
+   "another service": {
        ...
    },
 }
