@@ -9,8 +9,7 @@ Create in **config/config.json** the services key :
     }
 }
 ```
-[telegram](https://github.com/Trading-Bot/CryptoBot/wiki/Services#telegram)
-## Use twitter service
+## Twitter
 Add in **config/config.json** in the services key :
 ```
 "services": {
@@ -23,7 +22,7 @@ Add in **config/config.json** in the services key :
 }
 ```
 
-## Use gmail notification service
+## Gmail
 Add in **config/config.json** in the services key :
 ```
 "services": {
@@ -35,7 +34,7 @@ Add in **config/config.json** in the services key :
 }
 ```
 
-## Use reddit service 
+## Reddit 
 Add in **config/config.json** in the services key :
 ```
 "services": {
@@ -59,7 +58,7 @@ Add in **config/config.json** in the services key :
 }
 ```
 
-## Use web interface service 
+## Web Interface
 Add in **config/config.json** in the services key :
 ```
 "services": {
