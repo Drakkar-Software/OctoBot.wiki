@@ -6,14 +6,31 @@ CryptoBot uses the Twitter interface for the following purposes:
 
 # Twitter interface configuration
 
-You will need the following information in  to use the Twitter interface:
+Add in config/config.json in the services key :
 ```json
 "twitter": {
        "api-key": "YOUR_TWITTER_API_KEY",
        "api-secret": "YOUR_TWITTER_API_SECRET",
        "access-token": "YOUR_TWITTER_ACCESS_TOKEN",
        "access-token-secret": "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
-   }
+   },
+```
+**Exemple:**
+```
+"services": {
+   "a service": {
+       ...
+   },
+   "twitter": {
+       "api-key": "YOUR_TWITTER_API_KEY",
+       "api-secret": "YOUR_TWITTER_API_SECRET",
+       "access-token": "YOUR_TWITTER_ACCESS_TOKEN",
+       "access-token-secret": "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
+   },
+   "an other service": {
+       ...
+   },
+}
 ```
 All those information can be found after creating a Twitter App.
 * Login on your Twitter account if you are not already
