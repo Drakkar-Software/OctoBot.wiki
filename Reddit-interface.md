@@ -3,14 +3,31 @@ CryptoBot uses the Reddit interface to monitor reddit posts given in RedditForum
 
 # Reddit interface configuration
 
-You will need the following information in  to use the Reddit interface:
+Add in config/config.json in the services key :
 ```json
 "reddit": {
        "client_id": "YOUR_CLIENT_ID",
        "client_secret": "YOUR_CLIENT_SECRET",
        "username": "YOUR_REDDIT_USERNAME",
        "password": "YOUR_REDDIT_PASSWORD"
-   }
+   },
+```
+**Exemple:**
+```
+"services": {
+   "a service": {
+       ...
+   },
+   "reddit": {
+       "client_id": "YOUR_CLIENT_ID",
+       "client_secret": "YOUR_CLIENT_SECRET",
+       "username": "YOUR_REDDIT_USERNAME",
+       "password": "YOUR_REDDIT_PASSWORD"
+   },
+   "an other service": {
+       ...
+   },
+}
 ```
 All those information can be found after creating a Reddit App.
 * Login on your Reddit account if you are not already
