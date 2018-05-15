@@ -32,7 +32,7 @@ Add in config/config.json in the services key :
        "chat_id": "YOUR_CHAT_ID",
        "token": "YOUR_BOT_TOKEN"
    },
-   "an other service": {
+   "another service": {
        ...
    },
 }
