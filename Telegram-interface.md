@@ -1,4 +1,16 @@
-# Telegram - Interface
+# Telegram interface
+
+Cryptobot uses the Telegram interface to comunicate. With this interface, CryptoBot can:
+* Show for how long CryptoBot is working
+* Display the current portfolio
+* Display the current open orders
+* Display the profitability since CryptoBot started
+* Display CryptoBot's understanding of the market and its risk parameter
+* Changes CryptoBot's current risk
+* Stop CryptoBot
+
+# Telegram interface configuration
+
 ## Create your bot
 See tutorial in [telegram website](https://core.telegram.org/bots#6-botfather)
 
