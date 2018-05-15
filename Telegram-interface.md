@@ -15,6 +15,29 @@ Cryptobot uses the Telegram interface to comunicate. With this interface, Crypto
 See tutorial in [telegram website](https://core.telegram.org/bots#6-botfather)
 
 ## Configuration
+Add in config/config.json in the services key :
+```json
+"telegram": {
+       "chat_id": "YOUR_CHAT_ID",
+       "token": "YOUR_BOT_TOKEN"
+   },
+```
+**Exemple:**
+```
+"services": {
+   "a service": {
+       ...
+   },
+   "telegram": {
+       "chat_id": "YOUR_CHAT_ID",
+       "token": "YOUR_BOT_TOKEN"
+   },
+   "an other service": {
+       ...
+   },
+}
+```
+
 ### Token
 Get the token in the chat with the botfather and add it to services config
 
