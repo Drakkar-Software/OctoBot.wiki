@@ -2,7 +2,7 @@
 
 CryptoBot uses the Gmail interface to inform about its evaluations of the market and the state of its orders.
 
-# Gmail interface configuration
+# Gmail service configuration
 
 Add in config/config.json in the services key :
 ```json
