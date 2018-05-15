@@ -5,7 +5,7 @@ Cryptobot provides a web interface for the following purposes:
 * Getting the value of the current portfolios
 * Getting the content of the current portfolios
 
-# Web interface configuration
+# Web service configuration
 
 Add in config/config.json in the services key :
 ```
