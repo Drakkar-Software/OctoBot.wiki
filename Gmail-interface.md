@@ -11,6 +11,6 @@ CryptoBot uses the Gmail interface to inform about its evaluations of the market
        "mail_dest": "YOUR_MAIL_DESTINATION_ADDRESS"
    }
 ```
-* gmail_user is your usual gmail username
-* gmail_password is your usual gmail password
-* mail_dest is the email address you want to send notification emails to
+* **gmail_user** is your usual gmail username
+* **gmail_password** is your usual gmail password
+* **mail_dest** is the email address you want to send notification emails to
