@@ -34,6 +34,7 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
+[See Gmail configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Gmail-Interface)
 
 ## Reddit 
 Add in **config/config.json** in the services key :
