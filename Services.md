@@ -9,7 +9,7 @@ Create in **config/config.json** the services key :
     }
 }
 ```
-
+[telegram](https://github.com/Trading-Bot/CryptoBot/wiki/Services#telegram)
 ## Use twitter service
 Add in **config/config.json** in the services key :
 ```
@@ -48,7 +48,7 @@ Add in **config/config.json** in the services key :
 }
 ```
 
-## Use telegram service 
+## Telegram 
 Add in **config/config.json** in the services key :
 ```
 "services": {
