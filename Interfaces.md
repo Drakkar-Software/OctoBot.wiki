@@ -2,6 +2,6 @@
 
 * [Twitter interface](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-Interface)
 * [Reddit interface](https://github.com/Trading-Bot/CryptoBot/wiki/Reddit-Interface)
-* [Telegram interface](https://github.com/Trading-Bot/CryptoBot/wiki/Interfaces-Telegram)
+* [Telegram interface](https://github.com/Trading-Bot/CryptoBot/wiki/Telegram-interface)
 * [Gmail interface](https://github.com/Trading-Bot/CryptoBot/wiki/Gmail-Interface)
-* [Web interface](https://github.com/Trading-Bot/CryptoBot/wiki/Interfaces-Web)
+* [Web interface](https://github.com/Trading-Bot/CryptoBot/wiki/Web-interface)
