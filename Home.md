@@ -7,7 +7,7 @@ Welcome to the CryptoBot wiki!
    * [Trading Simulation](https://github.com/Trading-Bot/CryptoBot/wiki/Simulator)<br>
    * [Exchanges](https://github.com/Trading-Bot/CryptoBot/wiki/Exchanges)<br>
    * [Notifications](https://github.com/Trading-Bot/CryptoBot/wiki/Notifications)<br>
-* Interfaces<br>
+* [Interfaces](https://github.com/Trading-Bot/CryptoBot/wiki/Interfaces)<br>
    * [Twitter interface](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-Interface)
    * [Reddit interface](https://github.com/Trading-Bot/CryptoBot/wiki/Reddit-Interface)
    * [Telegram interface](https://github.com/Trading-Bot/CryptoBot/wiki/Telegram-interface)
