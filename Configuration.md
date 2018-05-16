@@ -9,7 +9,7 @@ ERROR    root <class 'Exception'>: Error when load config
 This will appear when a configuration file is not a json valid files.
 # Global configuration
 
-Setup in **config/config.json**, an example is available in **default_config.json**. To start with CryptoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** and rename the copy into **config.json**).
+**config/config.json** is the technical configuration file of CryptoBot, an example is available in **default_config.json**. To start with CryptoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** and rename the copy into **config.json**).
 
 ## Exchanges
 Once you have your own **config.json** file, to start using CryptoBot, you will just need to add your exchange credentials. 
@@ -63,4 +63,44 @@ CryptoBot can process two types of trading:
 [Here are the details on how to setup a trader simulator.](https://github.com/Trading-Bot/CryptoBot/wiki/Simulator)
 
 Any type of trading has its **risk** parameter. It is a parameter defining the behavior of the trader, similarly to a real human trader. [This **risk** parameter is described here](https://github.com/Trading-Bot/CryptoBot/wiki/Trader#risk)
+
+
 # Evaluator configuration
+
+**config/evaluator_config.json** is the configuration file telling CryptoBot which evaluators and strategies to use.
+
+By default, all evaluatuators available are used (set to "true")
+
+example of evaluator_config.json:
+```json
+{
+  "RSIMomentumEvaluator": true,
+  "DoubleMovingAverageTrendEvaluator": true,
+  "BBMomentumEvaluator": true,
+  "MACDMomentumEvaluator": true,
+  "CandlePatternMomentumEvaluator": false,
+  "ADXMomentumEvaluator": true,
+
+
+  "InstantFluctuationsEvaluator": true,
+
+
+  "TwitterNewsEvaluator": true,
+  "RedditForumEvaluator": false,
+  "GoogleTrendStatsEvaluator": true,
+
+
+  "TempFullMixedStrategiesEvaluator": true,
+  "InstantSocialReactionMixedStrategiesEvaluator": false
+}
+```
+* Here, the first part is about technical analysis evaluators: they are all activated except for the **CandlePatternMomentumEvaluator**. This means that any technical evaluator of these types (except **CandlePatternMomentumEvaluator**) will be used by CryptoBot. 
+* Second part contains only **InstantFluctuationsEvaluator**, CryptoBot will then take real time market moves into account using **InstantFluctuationsEvaluator** only
+* Third part is the social evaluation. Here CryptoBot will look at Twitter using **TwitterNewsEvaluator** (this requires that the [Twitter interface](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-interface) is setup correctly) and google stats using **GoogleTrendStatsEvaluator**. However, CryptoBot will not look a reddit(```"RedditForumEvaluator": false```), therefore a [Reddit interface](https://github.com/Trading-Bot/CryptoBot/wiki/Reddit-interface) configuration is not necessary.
+* Last part are the strategies to use. Here only one strategy out of two is to be used by CryptoBot: **TempFullMixedStrategiesEvaluator**
+
+Any setting also applies subclasses of these evaluators. For example if you added an evaluator extending **ADXMomentumEvaluator**, ```"ADXMomentumEvaluator": true``` will tell CryptoBot to use the **most advanced ADXMomentumEvaluator** available: if you evaluator extends ADXMomentumEvaluator, your evaluator will be considered more advanced than the **basic ADXMomentumEvaluator** and CryptoBot will use it.
+
+This is valid for any evaluator and strategy.
+
+Please note that any evaluator or strategy that doesn't extend an element in **evaluator_config.json** has to be added to this file otherwise will be considered as to be ignored by CryptoBot.
