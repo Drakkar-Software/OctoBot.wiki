@@ -104,3 +104,48 @@ Any setting also applies subclasses of these evaluators. For example if you adde
 This is valid for any evaluator and strategy.
 
 Please note that any evaluator or strategy that doesn't extend an element in **evaluator_config.json** has to be added to this file otherwise will be considered as to be ignored by CryptoBot.
+
+
+# Social evaluator configuration
+
+Social evaluators might require a specific configuration to work properly. Evaluator specific configurations are located in the **config/specific_evaluator_config** folder. Here are the configurations of these evaluators:
+
+## GoogleTrendStatsEvaluator
+```json
+{
+  "refresh_rate_seconds" : 3600,
+  "relevant_history_months" : 3
+}
+```
+* **refresh_rate_seconds** is the refresh rate of the evaluation
+* **relevant_history_months** is the number of months to look back to get google trends history (for now works only with 1 or 3)
+
+## RedditForumEvaluator
+```json
+{
+  "subreddits" : {
+    "Bitcoin": ["Bitcoin"],
+    "Ethereum": ["ethereum"],
+    "Neo": ["NEO","Neotrader"]
+  }
+}
+```
+* **subreddits** is the list of subreddits related to a cryptocurrency
+
+## TwitterNewsEvaluator
+```json
+{
+  "accounts" : {
+    "Bitcoin": ["RedditBTC","BTCFoundation"],
+    "Ethereum": ["ethereum","VitalikButerin"],
+    "Neo": ["NEO_Blockchain","NEOnewstoday","NEO_council","neotogas","NEO_DevCon","RedditBTC","neonexchange","dahongfei"]
+  },
+  "hashtags" : {
+    "Bitcoin": ["bitcoin","btc"],
+    "Ethereum": ["Ethereum"],
+    "Neo": ["neo"]
+  }
+}
+```
+* **accounts** is the list of Twitter accounts related to a cryptocurrency: any post from these accounts will have a heavy influance on TwitterNewsEvaluator's evaluation
+* **hashtags** is the list of Twitter hashtags related to a cryptocurrency: any post from these accounts will have a light influance on TwitterNewsEvaluator's evaluation
