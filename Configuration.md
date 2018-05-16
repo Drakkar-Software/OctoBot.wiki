@@ -2,7 +2,7 @@ CryptoBot configuration is located in two files in the **config** directory:
 * **config.json** is the global configuration file, mostly used to setup the bot exchanges credentials, cryptocurrency pairs, interfaces and the trading risk
 * **evaluator_config.json** defines the evaluators and strategies toolkit that the bot is allowed to use
 
-For now, CryptoBot doesn't have a graphical user interface for its configuration, configuration is therefore only accessible and editable through json files, please be careful when editing them or CryptoBot won't be able to read them and wont start.
+For now, CryptoBot doesn't have a graphical user interface for its configuration, **configuration is therefore only accessible and editable through json files**, please be careful when editing them or CryptoBot won't be able to read them and wont start. Json file are readable and editable using any text editor.
 ```
 ERROR    root <class 'Exception'>: Error when load config
 ```
