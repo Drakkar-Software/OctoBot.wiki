@@ -10,7 +10,7 @@ Add in config/config.json in the services key :
        "gmail_user": "YOUR_GMAIL_USERNAME",
        "gmail_password": "YOUR_GMAIL_PASSWORD",
        "mail_dest": "YOUR_MAIL_DESTINATION_ADDRESS"
-   },
+   }
 ```
 **Exemple:**
 ```
@@ -25,7 +25,7 @@ Add in config/config.json in the services key :
    },
    "another service": {
        ...
-   },
+   }
 }
 ```
 * **gmail_user** is your usual gmail username
