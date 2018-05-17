@@ -10,7 +10,7 @@ Add in config/config.json in the services key :
        "client_secret": "YOUR_CLIENT_SECRET",
        "username": "YOUR_REDDIT_USERNAME",
        "password": "YOUR_REDDIT_PASSWORD"
-   },
+   }
 ```
 **Exemple:**
 ```
@@ -26,7 +26,7 @@ Add in config/config.json in the services key :
    },
    "another service": {
        ...
-   },
+   }
 }
 ```
 All those information can be found after creating a Reddit App.
