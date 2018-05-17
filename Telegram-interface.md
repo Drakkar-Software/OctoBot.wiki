@@ -20,7 +20,7 @@ Add in config/config.json in the services key :
 "telegram": {
        "chat_id": "YOUR_CHAT_ID",
        "token": "YOUR_BOT_TOKEN"
-   },
+   }
 ```
 **Exemple:**
 ```
@@ -34,7 +34,7 @@ Add in config/config.json in the services key :
    },
    "another service": {
        ...
-   },
+   }
 }
 ```
 
