@@ -13,7 +13,7 @@ Add in config/config.json in the services key :
        "api-secret": "YOUR_TWITTER_API_SECRET",
        "access-token": "YOUR_TWITTER_ACCESS_TOKEN",
        "access-token-secret": "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
-   },
+   }
 ```
 **Exemple:**
 ```
@@ -29,7 +29,7 @@ Add in config/config.json in the services key :
    },
    "another service": {
        ...
-   },
+   }
 }
 ```
 All those information can be found after creating a Twitter App.
