@@ -40,3 +40,7 @@ bash ./docs/install/raspberry-pre-install.sh
 ```bash
 bash ./docs/install/install-ta-lib.sh
 ```
+* During pip install if you have some SSL problems try : 
+```bash
+pip3 install service_identity --force --upgrade
+```
