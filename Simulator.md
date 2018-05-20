@@ -22,3 +22,8 @@ Set **enabled** to true to start a trader simulator when starting CryptoBot. A t
 
 ### Starting portfolio
 This is the imaginary portfolio given to the trader simulator to create its orders with. It can contain any amount of any cryptocurrency. If these cryptocurrencies are in the **crypto_currencies** configuration, they will be traded as if they were from a real portfolio.
+
+## Real trader
+Additionally to the simulated trading system, a real trader is available in CryptoBot.
+
+[Here is the article describing the real trader feature of CryptoBot](https://github.com/Trading-Bot/CryptoBot/wiki/Trader)
