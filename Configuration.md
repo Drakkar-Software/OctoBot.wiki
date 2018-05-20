@@ -45,7 +45,7 @@ CryptoBot trading only Bitcoin against USDT
       "pairs" : ["ETH/USDT"]
     },
     "NEO": {
-      "pairs" : ["NEO/BTC","NEO/ETH"]
+      "pairs" : ["NEO/BTC", "NEO/ETH"]
     }
   },
 ```
