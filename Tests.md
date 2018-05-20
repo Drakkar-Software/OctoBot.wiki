@@ -1,6 +1,6 @@
 # Tests
-Use *pytest* command in the root folder :
+To run CryptoBot's tests, use the *pytest* command in CryptoBot's root folder :
 ```bash
-$ pytest
+pytest
 ```
-This will run all the tests (located in the test folder).
+This will run all the tests (which are located in the test folder).
