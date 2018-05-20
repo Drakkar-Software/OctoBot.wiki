@@ -9,13 +9,13 @@ ERROR    root <class 'Exception'>: Error when load config
 This will appear when a configuration file is not a json valid file.
 # Global configuration
 
-**config/config.json** is the technical configuration file of CryptoBot, an example is available in **default_config.json**. To start with CryptoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** and rename the copy into **config.json**).
+**config/config.json** is the technical configuration file of CryptoBot, an example is available in **config/default_config.json**. To start with CryptoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** and rename the copy into **config.json**).
 
 ## Exchanges
 Once you have your own **config.json** file, to start using CryptoBot, you will just need to add your exchange credentials. 
 ```json
 "exchanges": {
-    "binance": {
+    "*exchange_name*": {
       "api-key": "",
       "api-secret": ""
     }
