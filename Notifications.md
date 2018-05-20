@@ -1,9 +1,9 @@
 ## Notifications
-When notifications are enabled, CryptoBot will create notifications on all the given medias. These notifications contain the current evaluations of followed markets as well as created, filled and cancelled orders.
+When notifications are enabled, CryptoBot will create notifications on all the given medias. These notifications contain the current evaluations of monitored markets as well as created, filled and cancelled orders.
 
 Different types of notifications are available, it is possible to use any of them, or even all of them.
 
-## Types
+## Types of notifications
 Open your **config/config.json** file and edit this configuration : 
 ```json
 "notification":{
