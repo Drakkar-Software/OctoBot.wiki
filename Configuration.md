@@ -15,7 +15,7 @@ This will appear when a configuration file is not a json valid file.
 Once you have your own **config.json** file, to start using CryptoBot, you will just need to add your exchange credentials. 
 ```json
 "exchanges": {
-    "*exchange_name*": {
+    "exchange_name": {
       "api-key": "",
       "api-secret": ""
     }
