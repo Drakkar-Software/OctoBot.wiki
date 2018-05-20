@@ -23,22 +23,24 @@ class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
         super().__init__()
 
     # let's say we want to change this method
-    def get_sentiment(self, tweet):
+    def get_tweet_sentiment(self, tweet):
+        sentiment = 1
         # some advanced tweet analysis
-        return
+        return sentiment
 ```
-2. **DivergenceAnalyser** is a simple Divergence analysing tool available by default in ```CryptoBot/Util/divergence_analyser.py```. To improve it, all you need to do is to create a file, let's say ```advanced_divergence_analyser.py``` containing a class extending the simple analyser:
+2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```CryptoBot/Util/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
 ```python
-from evaluator.Util.divergence_analyser import DivergenceAnalyser
+from evaluator.Util.statistics_analysis import StatisticAnalysis
 
 
-class AdvancedDivergenceAnalyser(DivergenceAnalyser):
+class AdvancedStatisticAnalysis(StatisticAnalysis):
 
     # let's say we want to change this method
     @staticmethod
-    def detect(data_frame, indicator_data_frame):
-        # some advanced divergence detection here
-        return
+    def analyse_recent_trend_changes(data_frame, delta_function):
+        changes = 1
+        # some advanced trend change detection here
+        return changes
 ```
 ## Module installation
 
@@ -54,13 +56,13 @@ Examples with the modules created in the **Module creation** section:
 * Store the module file: ```advanced_twitter_news_evaluator.py``` in ```CryptoBot/evaluator/Social/Advanced```
 * ```In CryptoBot/evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
-from ._advanced_twitter_news_evaluator.py import *
+from .advanced_twitter_news_evaluator.py import *
 ```
-2. **DivergenceAnalyser** 
-* Store the module file: ```advanced_divergence_analyser.py``` in ```CryptoBot/Util/Advanced```
+2. **StatisticAnalysis** 
+* Store the module file: ```advanced_statistics_analysis.py``` in ```CryptoBot/Util/Advanced```
 * ```In CryptoBot/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
-from ._advanced_divergence_analyser.py import *
+from .advanced_statistics_analysis.py import *
 ```
 
 ## Advanced: Evaluator creation
