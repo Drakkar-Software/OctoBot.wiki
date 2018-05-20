@@ -6,7 +6,7 @@ For now, CryptoBot doesn't have a graphical user interface for its configuration
 ```
 ERROR    root <class 'Exception'>: Error when load config
 ```
-This will appear when a configuration file is not a json valid files.
+This will appear when a configuration file is not a json valid file.
 # Global configuration
 
 **config/config.json** is the technical configuration file of CryptoBot, an example is available in **default_config.json**. To start with CryptoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** and rename the copy into **config.json**).
@@ -26,7 +26,8 @@ Once you have your own **config.json** file, to start using CryptoBot, you will 
 ## CryptoCurrencies
 
 CryptoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto_currencies** section in **config.json**.
-examples:
+
+Examples:
 ```json
 "crypto_currencies":{
     "Bitcoin": {
@@ -71,7 +72,7 @@ Any type of trading has its **risk** parameter. It is a parameter defining the b
 
 By default, all evaluatuators available are used (set to "true")
 
-example of evaluator_config.json:
+Example of **evaluator_config.json**:
 ```json
 {
   "RSIMomentumEvaluator": true,
@@ -95,15 +96,15 @@ example of evaluator_config.json:
 }
 ```
 * Here, the first part is about technical analysis evaluators: they are all activated except for the **CandlePatternMomentumEvaluator**. This means that any technical evaluator of these types (except **CandlePatternMomentumEvaluator**) will be used by CryptoBot. 
-* Second part contains only **InstantFluctuationsEvaluator**, CryptoBot will then take real time market moves into account using **InstantFluctuationsEvaluator** only
-* Third part is the social evaluation. Here CryptoBot will look at Twitter using **TwitterNewsEvaluator** (this requires that the [Twitter interface](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-interface) is setup correctly) and google stats using **GoogleTrendStatsEvaluator**. However, CryptoBot will not look a reddit(```"RedditForumEvaluator": false```), therefore a [Reddit interface](https://github.com/Trading-Bot/CryptoBot/wiki/Reddit-interface) configuration is not necessary.
-* Last part are the strategies to use. Here only one strategy out of two is to be used by CryptoBot: **TempFullMixedStrategiesEvaluator**
+* Second part contains only **InstantFluctuationsEvaluator**, CryptoBot will then take real time market moves into account using **InstantFluctuationsEvaluator** only.
+* Third part is the social evaluation. Here CryptoBot will look at Twitter using **TwitterNewsEvaluator** (this requires that the [Twitter interface](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-interface) is setup correctly) and google stats using **GoogleTrendStatsEvaluator**. However, CryptoBot will not look a reddit (```"RedditForumEvaluator": false```), therefore a [Reddit interface](https://github.com/Trading-Bot/CryptoBot/wiki/Reddit-interface) configuration is not necessary.
+* Last part are the strategies to use. Here only one strategy out of two is to be used by CryptoBot: **TempFullMixedStrategiesEvaluator**.
 
-Any setting also applies subclasses of these evaluators. For example if you added an evaluator extending **ADXMomentumEvaluator**, ```"ADXMomentumEvaluator": true``` will tell CryptoBot to use the **most advanced ADXMomentumEvaluator** available: if you evaluator extends ADXMomentumEvaluator, your evaluator will be considered more advanced than the **basic ADXMomentumEvaluator** and CryptoBot will use it.
+Any setting also applies to subclasses of these evaluators. For example if you add an evaluator extending **ADXMomentumEvaluator**, ```"ADXMomentumEvaluator": true``` will tell CryptoBot to use the **most advanced ADXMomentumEvaluator** available: if you evaluator extends **ADXMomentumEvaluator**, your evaluator will be considered more advanced than the **basic ADXMomentumEvaluator** and CryptoBot will use it. See the  [Customize your CryptoBot page](https://github.com/Trading-Bot/CryptoBot/wiki/Customize-your-CryptoBot) to learn how to add elements to your CryptoBot.
 
 This is valid for any evaluator and strategy.
 
-Please note that any evaluator or strategy that doesn't extend an element in **evaluator_config.json** has to be added to this file otherwise will be considered as to be ignored by CryptoBot.
+Please note that any evaluator or strategy that doesn't extend an element in **evaluator_config.json** has to be added to this file otherwise will be ignored by CryptoBot.
 
 
 # Social evaluator configuration
@@ -147,5 +148,5 @@ Social evaluators might require a specific configuration to work properly. Evalu
   }
 }
 ```
-* **accounts** is the list of Twitter accounts related to a cryptocurrency: any post from these accounts will have a heavy influance on TwitterNewsEvaluator's evaluation
-* **hashtags** is the list of Twitter hashtags related to a cryptocurrency: any post from these accounts will have a light influance on TwitterNewsEvaluator's evaluation
+* **accounts** is the list of Twitter accounts related to a cryptocurrency: any post from these accounts will have a heavy influance on **TwitterNewsEvaluator**'s evaluation
+* **hashtags** is the list of Twitter hashtags related to a cryptocurrency: any post from these accounts will have a light influance on **TwitterNewsEvaluator**'s evaluation
