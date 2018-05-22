@@ -9,12 +9,14 @@
 git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
 python -m pip install -r requirements.txt
+python start.py -p install all
 ```
 ### Linux
 ```bash
 git clone https://github.com/Trading-Bot/CryptoBot
 cd CryptoBot
-sudo pip install -r requirements.txt
+pip3 install -r requirements.txt
+python3 start.py -p install all
 ```
 #### Raspberry
 Use the following shell to install libs requirements
