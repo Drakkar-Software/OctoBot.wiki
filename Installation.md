@@ -23,6 +23,16 @@ Use the following shell to install libs requirements
 ```bash
 bash ./docs/install/raspberry-pre-install.sh
 ```
+### From Docker
+To pull the last beta version docker image : 
+```
+docker pull r.cfcr.io/herklos_marketplace/tradingbot/cryptobot:beta
+```
+
+To pull the last commit docker image : 
+```
+docker pull r.cfcr.io/herklos_marketplace/tradingbot/cryptobot:dev
+```
 
 ## Troubleshoot
 ### Windows
