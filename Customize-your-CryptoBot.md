@@ -4,7 +4,7 @@ You can easily create or add existing modules to your CryptoBot.
 
 Modules are evaluators ( using social media, trend analysis, news, ...), strategies ( interpretations of evaluator's evaluations) and analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...).
 
-CryptoBot is available for free with basic implementations of a lot of different evaluators. The very high modularity in CryptoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
+CryptoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Trading-Bot/CryptoBot-Packages). The very high modularity in CryptoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
 
 Therefore, anyone can implement its own version of any evaluator or analysis tool or use another version provided by someone else !
 
