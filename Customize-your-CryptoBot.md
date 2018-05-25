@@ -59,7 +59,31 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
     
 ```
 ## Module installation
+There are 2 ways to install a module: 
+* Automated installation that is handling **CryptoBot packages** following the [CryptoBot Package Template](https://github.com/Trading-Bot/CryptoBot-Package-Template)
+* Manual installation that allows to install any type of module without any specific package format
+### Automated installation
+To install modules via a **CryptoBot package**, 2 simple steps:
+1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config/config.json** inside the **"packages"** part.
+```json
+"packages": [
+    "C:/Users/JohnSmith/TradingBots/Advanced-Trading-Package"
+  ],
+```
+You can add as many packages as you want, just separate them with a ",".
 
+2. Execute the following command: 
+```bash
+python start.py -p install all
+```
+This will install every module CryptoBot can find in its configuration as well as the [default CryptoBot packages](https://github.com/Trading-Bot/CryptoBot-Packages).
+
+It is also possible to specify which module(s) to install by naming it(them). In this case only the modules available in the available packages can be installed.
+
+```bash
+python start.py -p install forum_evaluator john_smith_macd_evaluator advanced_twitter_evaluator
+```
+### Manual installation
 Only 2 steps are necessary to install a new module:
 1. Store the module in the ```Advanced``` folder contained in the folder of the basic version of the module
 2. In this ```Advanced``` folder, create or update the ```__init__.py``` file to add the following line:
@@ -109,3 +133,10 @@ Example: InstantSocialReactionMixedStrategiesEvaluator extends _MixedStrategiesE
 ```from .evaluator_file import *```. 
 
 Including a new evaluator or strategy will automatically tell CryptoBot to load this evaluator or strategy.
+
+## Join the CryptoBot community !
+
+After creating your own evaluators, strategies and utilitary tools, share them with the CryptoBot community !
+Using the [CryptoBot Package Template](https://github.com/Trading-Bot/CryptoBot-Package-Template), you can share your own contribution to everyone for example by making your packages available on [github.com](https://github.com/). 
+
+The CryptoBot team will be delighted to add new modules to the project and update the [default CryptoBot evaluation and strategies package](https://github.com/Trading-Bot/CryptoBot-Packages) !
