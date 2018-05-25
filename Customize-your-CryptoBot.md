@@ -136,7 +136,8 @@ Including a new evaluator or strategy will automatically tell CryptoBot to load 
 
 ## Join the CryptoBot community !
 
-After creating your own evaluators, strategies and utilitary tools, share them with the CryptoBot community !
-Using the [CryptoBot Package Template](https://github.com/Trading-Bot/CryptoBot-Package-Template), you can share your own contribution to everyone for example by making your packages available on [github.com](https://github.com/). 
+After creating your own evaluators, strategies and utilitary tools, you can share them with the CryptoBot community !
+
+Using the [CryptoBot Package Template](https://github.com/Trading-Bot/CryptoBot-Package-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
 
 The CryptoBot team will be delighted to add new modules to the project and update the [default CryptoBot evaluation and strategies package](https://github.com/Trading-Bot/CryptoBot-Packages) !
