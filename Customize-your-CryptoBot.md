@@ -6,16 +6,16 @@ Modules are evaluators ( using social media, trend analysis, news, ...), strateg
 
 CryptoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Trading-Bot/CryptoBot-Packages). The very high modularity in CryptoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
 
-Therefore, anyone can implement its own version of any evaluator or analysis tool or use another version provided by someone else !
+Therefore, anyone can implement its own version of any evaluator, strategy or analysis tool or use another version provided by someone else !
 
 ## Module customization
 All you need to do, to improve a module, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
 Examples:
 
-1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```CryptoBot/evaluator/Social/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
+1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```CryptoBot/evaluator/Social/Default/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
 ```python
-from evaluator.Social.news_evaluator import TwitterNewsEvaluator
+from evaluator.Social import TwitterNewsEvaluator
 
 
 class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
@@ -28,9 +28,9 @@ class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
         # some advanced tweet analysis to set sentiment value
         return sentiment
 ```
-2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```CryptoBot/evaluator/Util/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
+2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```CryptoBot/evaluator/Util/Default/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
 ```python
-from evaluator.Util.statistics_analysis import StatisticAnalysis
+from evaluator.Util import StatisticAnalysis
 
 
 class AdvancedStatisticAnalysis(StatisticAnalysis):
@@ -42,7 +42,7 @@ class AdvancedStatisticAnalysis(StatisticAnalysis):
         # some advanced trend change detection here
         return changes
 ```
-3. **InstantSocialReactionMixedStrategiesEvaluator** is a simple strategy tool available by default in ```CryptoBot/evaluator/Strategies/mixed_strategies_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_instant_strategy_evaluator.py``` containing a class extending the simple strategy:
+3. **InstantSocialReactionMixedStrategiesEvaluator** is a simple strategy tool available by default in ```CryptoBot/evaluator/Strategies/Default/mixed_strategies_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_instant_strategy_evaluator.py``` containing a class extending the simple strategy:
 ```python
 from evaluator.Strategies import InstantSocialReactionMixedStrategiesEvaluator
 
