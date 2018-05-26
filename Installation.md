@@ -9,7 +9,7 @@ Open a command line and type :
 ```batch
 git clone https://github.com/Trading-Bot/CryptoBot
 ```
-Then go to *docs/install/windows* and start **windows_installer.bat**
+Then go to *CryptoBot/docs/install/windows* and start **windows_installer.bat**
 
 ### Linux
 ```bash
