@@ -1,16 +1,16 @@
 # Installation
 ## Requirements
-* Python 3.x ([download](https://www.python.org/downloads/))
+* Python 3.6 ([download](https://www.python.org/downloads/))
 * Git ([Download](https://git-scm.com/downloads))
 
 ## Instructions
 ### Windows
+Open a command line and type :
 ```batch
 git clone https://github.com/Trading-Bot/CryptoBot
-cd CryptoBot
-python -m pip install -r requirements.txt
-python start.py -p install all
 ```
+Then go to *docs/install/windows* and start **windows_installer.bat**
+
 ### Linux
 ```bash
 git clone https://github.com/Trading-Bot/CryptoBot
