@@ -26,7 +26,7 @@ bash ./docs/install/raspberry-pre-install.sh
 ### From Docker
 To pull the last beta version docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/tradingbot/cryptobot:beta
+docker pull r.cfcr.io/herklos_marketplace/tradingbot/cryptobot:alpha
 ```
 
 To pull the last commit docker image : 
