@@ -68,9 +68,11 @@ Any type of trading has its **risk** parameter. It is a parameter defining the b
 
 # Evaluator configuration
 
-**config/evaluator_config.json** is the configuration file telling CryptoBot which evaluators and strategies to use.
+**config/evaluator_config.json** is the configuration file telling CryptoBot which evaluators and strategies to use. 
 
-By default, all evaluatuators available are used (set to "true")
+An example of **config/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**. Copy **default_evaluator_config.json** and rename the copy into **evaluator_config.json**) to enable setup default evaluators
+
+By default, all most evaluatuators available are used (set to "true")
 
 Example of **evaluator_config.json**:
 ```json
