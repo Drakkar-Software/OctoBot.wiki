@@ -5,7 +5,7 @@ In **config/config.json**, find this lines:
 ...
 }
 ```
-Edit this lines add the exchange you want to use. 
+Edit this lines and add the exchange you want to use. 
 
 Example with binance :
 ```
