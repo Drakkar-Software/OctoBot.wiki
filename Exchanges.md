@@ -17,4 +17,11 @@ Example with binance :
     }
   },
 ```
+* ***api-key*** is your exchange account API key
+* ***api-secret*** is your exchange account API secret
+* ***web-socket*** is a setting telling CryptoBot wether or not to try to use websockets interfaces (websockets are used to get close to real-time data update but it's using more bandwidth). Moreover, RealTime evaluators are much better with websockets enabled.
+
+For now, CryptoBot supports websockets for the following exchanges:
+  * Binance
+
 You can check available exchanges [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets)
