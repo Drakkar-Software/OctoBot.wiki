@@ -12,7 +12,8 @@ Example with binance :
 "exchanges": {
     "binance": {
         "api-key": "YOUR_BINANCE_API_KEY",
-        "api-secret": "YOUR_BINANCE_API_SECRET"
+        "api-secret": "YOUR_BINANCE_API_SECRET",
+        "web-socket": true
     }
   },
 ```
