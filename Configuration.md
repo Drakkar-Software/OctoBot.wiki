@@ -17,7 +17,8 @@ Once you have your own **config.json** file, to start using CryptoBot, you will 
 "exchanges": {
     "exchange_name": {
       "api-key": "",
-      "api-secret": ""
+      "api-secret": "",
+      "web-socket": true
     }
   },
 ```
