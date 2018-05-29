@@ -2,7 +2,7 @@ Welcome to the OctoBot wiki!
 
 * [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
 * [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
-* Usage <br>
+* [Usage](https://github.com/Drakkar-Software/OctoBot/wiki/Usage) <br>
    * [Trading](https://github.com/Drakkar-Software/OctoBot/wiki/Trader)
    * [Trading Simulation](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator)
    * [Exchanges](https://github.com/Drakkar-Software/OctoBot/wiki/Exchanges)
