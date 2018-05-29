@@ -2,6 +2,7 @@ Welcome to the OctoBot wiki!
 
 * [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
 * [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
+* [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
 * [Usage](https://github.com/Drakkar-Software/OctoBot/wiki/Usage) <br>
    * [Trading](https://github.com/Drakkar-Software/OctoBot/wiki/Trader)
    * [Trading Simulation](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator)
