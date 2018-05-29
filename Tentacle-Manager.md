@@ -15,3 +15,22 @@ python start.py -p install all
 And all the default package from this repository will be installed (and activated).
 
 If you want to modify or disable some of them [see this wiki page](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot).
+
+## Additional documentation
+### Add a tentacle repository
+If you want to use a personal repository just add in your *config.json* file : 
+```
+"tentacles": [
+    "URL OR LOCAL PATH TO AN OCTOBOT TENTACLE REPOSITORY"
+]
+```
+Moreover, an [OCTOBOT TENTACLE REPOSITORY](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template) must respect some rules explained on this link.
+
+### Install a specific tentacle (module)
+*This tentacle have to be available in one of your tentacles repositories (see behind).*
+
+Just type : 
+```
+python start.py -p install NAME_OF_YOUR_TENTACLE
+```
+
