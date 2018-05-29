@@ -27,12 +27,12 @@ Note that python3.6 might be available under the name **python3.6** after this i
 ### From Docker
 To pull the last beta version docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/tradingbot/OctoBot:alpha
+docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:beta
 ```
 
 To pull the last commit docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/tradingbot/OctoBot:dev
+docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:dev
 ```
 
 ## Troubleshoot
