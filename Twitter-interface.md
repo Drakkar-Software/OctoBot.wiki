@@ -1,6 +1,6 @@
 # Twitter interface
 
-CryptoBot uses the Twitter interface for the following purposes:
+OctoBot uses the Twitter interface for the following purposes:
 * Publishing market evaluations and current orders with their status
 * Monitoring Twitter accounts given in **TwitterNewsEvaluator.json** configuration and enabling the social evaluator **TwitterNewsEvaluator**
 

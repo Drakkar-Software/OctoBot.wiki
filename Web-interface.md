@@ -1,6 +1,6 @@
 # Web interface
 
-Cryptobot provides a web interface for the following purposes:
+OctoBot provides a web interface for the following purposes:
 * Getting the evaluation history of any studied market as well as its prices
 * Getting the value of the current portfolios
 * Getting the content of the current portfolios

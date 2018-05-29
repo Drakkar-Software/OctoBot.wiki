@@ -1,13 +1,13 @@
 # Telegram interface
 
-Cryptobot uses the Telegram interface to comunicate. With this interface, CryptoBot can:
-* Show for how long CryptoBot is working
+OctoBot uses the Telegram interface to comunicate. With this interface, OctoBot can:
+* Show for how long OctoBot is working
 * Display the current portfolio
 * Display the current open orders
-* Display the profitability since CryptoBot started
-* Display CryptoBot's understanding of the market and its risk parameter
-* Changes CryptoBot's current risk
-* Stop CryptoBot
+* Display the profitability since OctoBot started
+* Display OctoBot's understanding of the market and its risk parameter
+* Changes OctoBot's current risk
+* Stop OctoBot
 
 # Telegram service configuration
 

@@ -1,5 +1,5 @@
 ## Notifications
-When notifications are enabled, CryptoBot will create notifications on all the given medias. These notifications contain the current evaluations of monitored markets as well as created, filled and cancelled orders.
+When notifications are enabled, OctoBot will create notifications on all the given medias. These notifications contain the current evaluations of monitored markets as well as created, filled and cancelled orders.
 
 Different types of notifications are available, it is possible to use any of them, or even all of them.
 
@@ -11,7 +11,7 @@ Open your **config/config.json** file and edit this configuration :
   "type": [1]
 }
 ```
-Set **enabled** to **true** to tell CryptoBot to send notifications and add notifications types to **type** to tell which type of notification CryptoBot should use. It is possible to have more than one type at the same time, in this case add a "**,**" between types. 
+Set **enabled** to **true** to tell OctoBot to send notifications and add notifications types to **type** to tell which type of notification OctoBot should use. It is possible to have more than one type at the same time, in this case add a "**,**" between types. 
 
 example:
 ```json
@@ -22,18 +22,18 @@ Open your **config/config.json** file and enter the notification type value **1*
 ```json
 "type": [1]
 ```
-Mail notifications use the Mailing service Gmail. [See Gmail service configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Gmail-Interface)
+Mail notifications use the Mailing service Gmail. [See Gmail service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
 
 ### On Twitter
 Open your **config/config.json** file and set the notification type value **2** : 
 ```json
 "type": [2]
 ```
-Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Twitter-Interface)
+Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
 
 ### On Telegram
 Open your **config/config.json** file and set the notification type value **3** : 
 ```json
 "type": [3]
 ```
-Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Trading-Bot/CryptoBot/wiki/Telegram-interface)
+Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)

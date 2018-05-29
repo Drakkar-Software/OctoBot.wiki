@@ -1,6 +1,6 @@
 # Gmail interface
 
-CryptoBot uses the Gmail interface to tell about its evaluations of the market and the state of its orders.
+OctoBot uses the Gmail interface to tell about its evaluations of the market and the state of its orders.
 
 # Gmail service configuration
 

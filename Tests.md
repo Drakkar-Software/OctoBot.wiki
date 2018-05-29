@@ -1,5 +1,5 @@
 # Tests
-To run CryptoBot's tests, use the *pytest* command in CryptoBot's root folder :
+To run OctoBot's tests, use the *pytest* command in OctoBot's root folder :
 ```bash
 pytest
 ```

@@ -1,10 +1,10 @@
-## CryptoBot is customizable !
+## OctoBot is customizable !
 
-You can easily create or add existing modules to your CryptoBot.
+You can easily create or add existing modules to your OctoBot.
 
 Modules are evaluators ( using social media, trend analysis, news, ...), strategies ( interpretations of evaluator's evaluations) and analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...).
 
-CryptoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Trading-Bot/CryptoBot-Packages). The very high modularity in CryptoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
+OctoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Drakkar-Software/OctoBot-Packages). The very high modularity in OctoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
 
 Therefore, anyone can implement its own version of any evaluator, strategy or analysis tool or use another version provided by someone else !
 
@@ -13,7 +13,7 @@ All you need to do, to improve a module, is to extend the existing one you want 
 
 Examples:
 
-1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```CryptoBot/evaluator/Social/Default/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
+1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```OctoBot/evaluator/Social/Default/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
 ```python
 from evaluator.Social import TwitterNewsEvaluator
 
@@ -28,7 +28,7 @@ class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
         # some advanced tweet analysis to set sentiment value
         return sentiment
 ```
-2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```CryptoBot/evaluator/Util/Default/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
+2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```OctoBot/evaluator/Util/Default/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
 ```python
 from evaluator.Util import StatisticAnalysis
 
@@ -42,14 +42,14 @@ class AdvancedStatisticAnalysis(StatisticAnalysis):
         # some advanced trend change detection here
         return changes
 ```
-3. **InstantSocialReactionMixedStrategiesEvaluator** is a simple strategy tool available by default in ```CryptoBot/evaluator/Strategies/Default/mixed_strategies_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_instant_strategy_evaluator.py``` containing a class extending the simple strategy:
+3. **InstantSocialReactionMixedStrategiesEvaluator** is a simple strategy tool available by default in ```OctoBot/evaluator/Strategies/Default/mixed_strategies_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_instant_strategy_evaluator.py``` containing a class extending the simple strategy:
 ```python
 from evaluator.Strategies import InstantSocialReactionMixedStrategiesEvaluator
 
 
 class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactionMixedStrategiesEvaluator):
 
-    # eval_impl is the methods called when CryptoBot is asking for a strategy evaluation
+    # eval_impl is the methods called when OctoBot is asking for a strategy evaluation
     def eval_impl(self):
         final_evaluation = 0
         # some advanced computations to set final_evaluation value
@@ -60,10 +60,10 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
 ```
 ## Module installation
 There are 2 ways to install a module: 
-* Automated installation that is handling **CryptoBot packages** following the [CryptoBot Package Template](https://github.com/Trading-Bot/CryptoBot-Package-Template)
+* Automated installation that is handling **OctoBot packages** following the [OctoBot Package Template](https://github.com/Drakkar-Software/OctoBot-Package-Template)
 * Manual installation that allows to install any type of module without any specific package format
 ### Automated installation
-To install modules via a **CryptoBot package**, 2 simple steps:
+To install modules via a **OctoBot package**, 2 simple steps:
 1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config/config.json** inside the **"packages"** part.
 ```json
 "packages": [
@@ -76,7 +76,7 @@ You can add as many packages as you want, just separate them with a ",".
 ```bash
 python start.py -p install all
 ```
-This will install every module CryptoBot can find in its configuration as well as the [default CryptoBot packages](https://github.com/Trading-Bot/CryptoBot-Packages).
+This will install every module OctoBot can find in its configuration as well as the [default OctoBot packages](https://github.com/Drakkar-Software/OctoBot-Packages).
 
 It is also possible to specify which module(s) to install by naming it(them). In this case only the modules available in the available packages can be installed.
 
@@ -93,26 +93,26 @@ from .file_containing_new_implementation_name import *
 Examples with the modules created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
-* Store the module file: ```advanced_twitter_news_evaluator.py``` in ```CryptoBot/evaluator/Social/Advanced```
-* ```In CryptoBot/evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_twitter_news_evaluator.py``` in ```OctoBot/evaluator/Social/Advanced```
+* ```In OctoBot/evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_twitter_news_evaluator import *
 ```
 2. **StatisticAnalysis** 
-* Store the module file: ```advanced_statistics_analysis.py``` in ```CryptoBot/evaluator/Util/Advanced```
-* ```In CryptoBot/evaluator/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_statistics_analysis.py``` in ```OctoBot/evaluator/Util/Advanced```
+* ```In OctoBot/evaluator/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_statistics_analysis import *
 ```
 3. **InstantSocialReactionMixedStrategiesEvaluator** 
-* Store the module file: ```advanced_instant_strategy_evaluator.py``` in ```CryptoBot/evaluator/Strategies/Advanced```
-* ```In CryptoBot/evaluator/Strategies/Advanced```, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_instant_strategy_evaluator.py``` in ```OctoBot/evaluator/Strategies/Advanced```
+* ```In OctoBot/evaluator/Strategies/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_instant_strategy_evaluator import *
 ```
 
 ## Advanced: Evaluator and Strategy creation
-With CryptoBot, everyone can create it's own evaluators and strategies, even if it's not already existing already in a simple version. 
+With OctoBot, everyone can create it's own evaluators and strategies, even if it's not already existing already in a simple version. 
 
 In order to add a new type of evaluator, you need to respect the following rules:
 * Evaluators extend any type of _implementation_ of **RealTimeEvaluator**, **SocialEvaluator** or **TAEvaluator**
@@ -132,12 +132,12 @@ Example: InstantSocialReactionMixedStrategiesEvaluator extends _MixedStrategiesE
 * Evaluators and strategy files have to be included in the ```__init__.py``` file using the following line: 
 ```from .evaluator_file import *```. 
 
-Including a new evaluator or strategy will automatically tell CryptoBot to load this evaluator or strategy.
+Including a new evaluator or strategy will automatically tell OctoBot to load this evaluator or strategy.
 
-## Join the CryptoBot community !
+## Join the OctoBot community !
 
-After creating your own evaluators, strategies and utilitary tools, you can share them with the CryptoBot community !
+After creating your own evaluators, strategies and utilitary tools, you can share them with the OctoBot community !
 
-Using the [CryptoBot Package Template](https://github.com/Trading-Bot/CryptoBot-Package-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
+Using the [OctoBot Package Template](https://github.com/Drakkar-Software/OctoBot-Package-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
 
-The CryptoBot team will be delighted to add new modules to the project and update the [default CryptoBot evaluation and strategies package](https://github.com/Trading-Bot/CryptoBot-Packages) !
+The OctoBot team will be delighted to add new modules to the project and update the [default OctoBot evaluation and strategies package](https://github.com/Drakkar-Software/OctoBot-Packages) !

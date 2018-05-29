@@ -7,14 +7,14 @@
 ### Windows
 Open a command line and type :
 ```batch
-git clone https://github.com/Trading-Bot/CryptoBot
+git clone https://github.com/Drakkar-Software/OctoBot
 ```
-Then go to *CryptoBot/docs/install/windows* and start **windows_installer.bat**
+Then go to *OctoBot/docs/install/windows* and start **windows_installer.bat**
 
 ### Linux
 ```bash
-git clone https://github.com/Trading-Bot/CryptoBot
-cd CryptoBot
+git clone https://github.com/Drakkar-Software/OctoBot
+cd OctoBot
 pip3 install -r requirements.txt
 python3 start.py -p install all
 ```
@@ -27,12 +27,12 @@ Note that python3.6 might be available under the name **python3.6** after this i
 ### From Docker
 To pull the last beta version docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/tradingbot/cryptobot:alpha
+docker pull r.cfcr.io/herklos_marketplace/tradingbot/OctoBot:alpha
 ```
 
 To pull the last commit docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/tradingbot/cryptobot:dev
+docker pull r.cfcr.io/herklos_marketplace/tradingbot/OctoBot:dev
 ```
 
 ## Troubleshoot
