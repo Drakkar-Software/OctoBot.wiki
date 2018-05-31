@@ -28,12 +28,13 @@ Example with binance :
 
 *Websocket* : **high speed** and **no limit**
 
-|   Exchange    |      REST     |    Websocket  |
-| :-----------: | :-----------: | :-----------: |
-| Binance | 100%  | 100% |
-| Bitfinex | 0%  | 0% |
-| GDAX | 0%  | 0% |
-| Kucoin | 0%  | 0% |
-| Kraken | 0%  | 0% |
+|   Exchange    |      REST     |    Websocket  | Internal tests|
+| :-----------: | :-----------: | :-----------: | :-----------: |
+| Binance | 100%  | 100% | 100% |
+| Bitfinex | 0%  | 0% | 10% |
+| Bittrex | 0%  | 0% | 0% |
+| GDAX | 0%  | 0% | 0% |
+| Kucoin | 0%  | 0% | 0% |
+| Kraken | 0%  | 0% | 0% |
 
 If you want use another exchange available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk**.
