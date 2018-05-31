@@ -22,14 +22,18 @@ Example with binance :
 * ***web-socket*** is a setting telling OctoBot wether or not to try to use websockets interfaces (websockets are used to get close to real-time data update but it's using more bandwidth). Moreover, RealTime evaluators are much better with websockets enabled.
 
 ## Octobot official supported exchanges
-### Full support
-* Binance (REST & Websocket) -> 100%
-### Currently testing
-* Bitfinex -> 0%
-* Bittrex -> 0%
-### Future
-* GDAX -> 0%
-* Kucoin -> 0%
-* Kraken -> 0%
+**Supported techologies** : 
+
+*REST* : **slow** and **limited** requests
+
+*Websocket* : **high speed** and **no limit**
+
+|   Exchange    |      REST     |    Websocket  |
+| :-----------: | :-----------: | :-----------: |
+| Binance | 100%  | 100% |
+| Bitfinex | 0%  | 0% |
+| GDAX | 0%  | 0% |
+| Kucoin | 0%  | 0% |
+| Kraken | 0%  | 0% |
 
 If you want use another exchange available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk**.
