@@ -26,3 +26,4 @@ You can check available exchanges [here](https://github.com/ccxt/ccxt/wiki/Excha
 ## Octobot official supported exchanges
 * Binance (REST & Websocket) -> 100%
 * Bitfinex (testing...) -> 0%
+* Bittrex (testing...) -> 0%
