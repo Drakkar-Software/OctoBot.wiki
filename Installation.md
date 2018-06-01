@@ -6,6 +6,7 @@
 ## Instructions
 ### Windows
 **Python3.6 have to be in environment variable**
+
 During [python install](https://www.python.org/downloads) check *add to environment var* checkbox.
 
 Open a command line and type :
