@@ -7,11 +7,17 @@ Different types of notifications are available, it is possible to use any of the
 Open your **config/config.json** file and edit this configuration : 
 ```json
 "notification":{
-  "enabled": true,
+  "global_info": true,
+  "price_alerts": true,
+  "trades": true,
   "type": [1]
 }
 ```
-Set **enabled** to **true** to tell OctoBot to send notifications and add notifications types to **type** to tell which type of notification OctoBot should use. It is possible to have more than one type at the same time, in this case add a "**,**" between types. 
+Set **global_info** to **true** to tell OctoBot to send general notifications like a startup message or a shutdown message.
+Set **price_alerts** to **true** to tell OctoBot to send notifications when a price movement is detected and is triggering a new market state.
+Set **trades** to **true** to tell OctoBot to send notifications when an order is created, filled or cancelled.
+
+Add notifications types to **type** to tell which type of notification OctoBot should use. It is possible to have more than one type at the same time, in this case add a "**,**" between types. 
 
 example:
 ```json
