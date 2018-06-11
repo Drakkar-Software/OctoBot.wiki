@@ -13,9 +13,9 @@ All you need to do, to improve a module, is to extend the existing one you want 
 
 Examples:
 
-1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```OctoBot/evaluator/Social/Default/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
+1. **TwitterNewsEvaluator** is a simple Twitter evaluator available by default in ```tentacles/Evaluator/Social/Default/new_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_twitter_news_evaluator.py``` containing a class extending the simple evaluator:
 ```python
-from evaluator.Social import TwitterNewsEvaluator
+from tentacles.Evaluator.Social import TwitterNewsEvaluator
 
 
 class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
@@ -28,9 +28,9 @@ class AdvancedTwitterNewsEvaluator(TwitterNewsEvaluator):
         # some advanced tweet analysis to set sentiment value
         return sentiment
 ```
-2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```OctoBot/evaluator/Util/Default/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
+2. **StatisticAnalysis** is a simple Statistic analysis tool available by default in ```tentacles/Evaluator/Util/Default/statistics_analysis.py```. To improve it, all you need to do is to create a file, let's say ```advanced_statistics_analysis.py``` containing a class extending the simple analyser:
 ```python
-from evaluator.Util import StatisticAnalysis
+from tentacles.Evaluator.Util import StatisticAnalysis
 
 
 class AdvancedStatisticAnalysis(StatisticAnalysis):
@@ -42,9 +42,9 @@ class AdvancedStatisticAnalysis(StatisticAnalysis):
         # some advanced trend change detection here
         return changes
 ```
-3. **InstantSocialReactionMixedStrategiesEvaluator** is a simple strategy tool available by default in ```OctoBot/evaluator/Strategies/Default/mixed_strategies_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_instant_strategy_evaluator.py``` containing a class extending the simple strategy:
+3. **InstantSocialReactionMixedStrategiesEvaluator** is a simple strategy tool available by default in ```tentacles/Evaluator/Strategies/Default/mixed_strategies_evaluator.py```. To improve it, all you need to do is to create a file, let's say ```advanced_instant_strategy_evaluator.py``` containing a class extending the simple strategy:
 ```python
-from evaluator.Strategies import InstantSocialReactionMixedStrategiesEvaluator
+from tentacles.Evaluator.Strategies import InstantSocialReactionMixedStrategiesEvaluator
 
 
 class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactionMixedStrategiesEvaluator):
@@ -64,7 +64,7 @@ There are 2 ways to install a module:
 * Manual installation that allows to install any type of module without any specific package format
 ### Automated installation
 To install modules via a **OctoBot package**, 2 simple steps:
-1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config/config.json** inside the **"packages"** part.
+1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config.json** inside the **"packages"** part.
 ```json
 "packages": [
     "C:/Users/JohnSmith/TradingBots/Advanced-Trading-Package"
@@ -93,20 +93,20 @@ from .file_containing_new_implementation_name import *
 Examples with the modules created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
-* Store the module file: ```advanced_twitter_news_evaluator.py``` in ```OctoBot/evaluator/Social/Advanced```
-* ```In OctoBot/evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_twitter_news_evaluator.py``` in ```tentacles/Evaluator/Social/Advanced```
+* ```In tentacles/Evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_twitter_news_evaluator import *
 ```
 2. **StatisticAnalysis** 
-* Store the module file: ```advanced_statistics_analysis.py``` in ```OctoBot/evaluator/Util/Advanced```
-* ```In OctoBot/evaluator/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_statistics_analysis.py``` in ```tentacles/Evaluator/Util/Advanced```
+* ```In tentacles/Evaluator/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_statistics_analysis import *
 ```
 3. **InstantSocialReactionMixedStrategiesEvaluator** 
-* Store the module file: ```advanced_instant_strategy_evaluator.py``` in ```OctoBot/evaluator/Strategies/Advanced```
-* ```In OctoBot/evaluator/Strategies/Advanced```, create or edit the ```__init__.py``` file and add the following line:
+* Store the module file: ```advanced_instant_strategy_evaluator.py``` in ```tentacles/Evaluator/Strategies/Advanced```
+* ```In tentacles/Evaluator/Strategies/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_instant_strategy_evaluator import *
 ```
