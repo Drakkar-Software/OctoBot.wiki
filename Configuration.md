@@ -73,9 +73,9 @@ Any type of trading has its **risk** parameter. It is a parameter defining the b
 
 An example of **tentacles/Evaluator/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**. 
 
-When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration.
+When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration when no configuration is already available for a given evaluator.
 
-By default, most available evaluatuators are used (set to "true")
+By default, new evaluatuators are not used (set to "false") if not defined otherwise in **config/default_evaluator_config.json**.
 
 Example of **evaluator_config.json**:
 ```json
@@ -112,14 +112,16 @@ This is valid for any evaluator and strategy.
 Please note that any evaluator or strategy that doesn't extend an element in **evaluator_config.json** has to be added to this file otherwise will be ignored by OctoBot.
 
 
-# Social evaluator configuration
+# Specific evaluator configuration
 
-Social evaluators might require a specific configuration to work properly. Evaluator specific configurations are located in the **config/specific_evaluator_config** folder. Here are the configurations of these evaluators:
+Evaluators might require a specific configuration to work properly. Evaluator specific configurations are located in the **tentacles/Evaluator/Evaluator_type/config** folder. **Evaluator_type** is the type of the evaluator (ex: **Social**, **TA**, **Strategies**, etc ...)
+
+Evaluator specific configuration files are named after the name of the evaluator's class (ex: **GoogleTrendStatsEvaluator.json**). Here are examples of configurations of such evaluators:
 
 ## GoogleTrendStatsEvaluator
 ```json
 {
-  "refresh_rate_seconds" : 3600,
+  "refresh_rate_seconds" : 86400,
   "relevant_history_months" : 3
 }
 ```
