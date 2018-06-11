@@ -69,9 +69,11 @@ Any type of trading has its **risk** parameter. It is a parameter defining the b
 
 # Evaluator configuration
 
-**tentacles/Evaluator/evaluator_config.json** is the configuration file telling OctoBot which evaluators and strategies to use. 
+**tentacles/Evaluator/evaluator_config.json** is the configuration file telling OctoBot which evaluators and strategies to use. It is automatically kept updated after each [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) use.
 
-An example of **tentacles/Evaluator/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**. When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration.
+An example of **tentacles/Evaluator/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**. 
+
+When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration.
 
 By default, most available evaluatuators are used (set to "true")
 
