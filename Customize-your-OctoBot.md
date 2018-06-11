@@ -60,23 +60,23 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
 ```
 ## Module installation
 There are 2 ways to install a module: 
-* Automated installation that is handling **OctoBot packages** following the [OctoBot Package Template](https://github.com/Drakkar-Software/OctoBot-Package-Template)
-* Manual installation that allows to install any type of module without any specific package format
+* Automated installation that is handling **OctoBot tentacles** following the [OctoBot Tentacle Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template)
+* Manual installation that allows to install any type of module without any specific tentacle format. **Careful with manual installation: if your module is not defined in any tentacle (outside of the tentacle folder of OctoBot) it will be deleted if you use the ```start.py -p reset_tentacles``` command !**
 ### Automated installation
-To install modules via a **OctoBot package**, 2 simple steps:
-1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config.json** inside the **"packages"** part.
+To install modules via an **OctoBot tentacle**, 2 simple steps:
+1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config.json** inside the **"tentacles"** part.
 ```json
-"packages": [
+"tentacles": [
     "C:/Users/JohnSmith/TradingBots/Advanced-Trading-Package"
   ],
 ```
-You can add as many packages as you want, just separate them with a ",".
+You can add as many packages as you want, just separate them with a " ".
 
 2. Execute the following command: 
 ```bash
 python start.py -p install all
 ```
-This will install every module OctoBot can find in its configuration as well as the [default OctoBot packages](https://github.com/Drakkar-Software/OctoBot-Packages).
+This will install every module OctoBot can find in its configuration as well as the [default OctoBot tentacles](https://github.com/Drakkar-Software/OctoBot-Tentacles).
 
 It is also possible to specify which module(s) to install by naming it(them). In this case only the modules available in the available packages can be installed.
 
