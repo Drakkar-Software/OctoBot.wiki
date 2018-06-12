@@ -8,7 +8,7 @@ OctoBot is available for free with [basic implementations of a lot of different 
 
 Therefore, anyone can implement its own version of any evaluator, strategy, analysis tool and trading modes. It's even possible to use another version provided by someone else !
 
-## Module customization
+## Tentacle customization
 All you need to do, to improve a tentacle, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
 Examples:
@@ -58,7 +58,7 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
         self.eval_note = final_evaluation 
     
 ```
-## Module installation
+## Tentacle installation
 There are 2 ways to install a tentacle: 
 * Automated installation that is handling **OctoBot tentacles** following the [OctoBot Tentacle Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template)
 * Manual installation that allows to install any type of tentacle without any specific tentacle package format. **Careful with manual installation: if your tentacle is not defined in any tentacle package (outside of the `tentacles` folder of OctoBot) it will be deleted if you use the ```start.py -p reset_tentacles``` command !**
@@ -140,4 +140,4 @@ After creating your own evaluators, strategies, utilitary tools, or trading mode
 
 Using the [OctoBot Tentacles Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
 
-The OctoBot team will be delighted to add new modules to the project and update the [default OctoBot evaluation and strategies package](https://github.com/Drakkar-Software/OctoBot-Packages) !
+The OctoBot team will be delighted to add new modules to the project and update the [default OctoBot evaluation and strategies tentacles package](https://github.com/Drakkar-Software/OctoBot-Tentacles) !
