@@ -138,6 +138,6 @@ Including a new evaluator or strategy will automatically tell OctoBot to load th
 
 After creating your own evaluators, strategies, utilitary tools, or trading modes you can share them with the OctoBot community !
 
-Using the [OctoBot Tentacles Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
+Using the [OctoBot Tentacles Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template), you can share your own contribution to everyone for example by making your tentacles packages available on your [github.com](https://github.com/) account. 
 
-The OctoBot team will be delighted to add new modules to the project and update the [default OctoBot evaluation and strategies tentacles package](https://github.com/Drakkar-Software/OctoBot-Tentacles) !
+The OctoBot team will be delighted to add new tentacles to the project and update the [default OctoBot evaluation and strategies tentacles package](https://github.com/Drakkar-Software/OctoBot-Tentacles) !
