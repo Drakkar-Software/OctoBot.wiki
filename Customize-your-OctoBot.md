@@ -76,9 +76,9 @@ You can add as many tentacles packages as you want, just separate them with a ",
 ```bash
 python start.py -p install all
 ```
-This will install every tentacle packages OctoBot can find in its configuration as well as the [default OctoBot tentacles packages](https://github.com/Drakkar-Software/OctoBot-Tentacles).
+This will install every tentacles packages OctoBot can find in its configuration as well as the [default OctoBot tentacles packages](https://github.com/Drakkar-Software/OctoBot-Tentacles).
 
-It is also possible to specify which tentacle(s) to install by naming it(them). In this case only tentacles available in the available packages can be installed.
+It is also possible to specify which tentacle(s) to install by naming it(them). In this case only tentacles available in the available tentacles packages can be installed.
 
 ```bash
 python start.py -p install forum_evaluator john_smith_macd_evaluator advanced_twitter_evaluator
