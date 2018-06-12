@@ -1,15 +1,15 @@
 ## OctoBot is customizable !
 
-You can easily create or add existing modules to your OctoBot.
+You can easily create or add existing tentacles to your OctoBot.
 
-Modules are evaluators ( using social media, trend analysis, news, ...), strategies ( interpretations of evaluator's evaluations) and analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...).
+Tentacles are evaluators (using social media, trend analysis, news, ...), strategies (interpretations of evaluator's evaluations), analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...) and trading modes.
 
-OctoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Drakkar-Software/OctoBot-Packages). The very high modularity in OctoBot's architecture allows it to automatically look for the most advanced version(s) of all the available evaluator and automatically use them in it's trading strategies.
+OctoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Drakkar-Software/OctoBot-Tentacles). The very high modularity in OctoBot's architecture allows it to automatically look for the most advanced version(s) of all the available tentacles and automatically use them in its trading strategies.
 
-Therefore, anyone can implement its own version of any evaluator, strategy or analysis tool or use another version provided by someone else !
+Therefore, anyone can implement its own version of any evaluator, strategy, analysis tool and trading modes. It's even possible to use another version provided by someone else !
 
 ## Module customization
-All you need to do, to improve a module, is to extend the existing one you want to improve and re-implement the methods you want to change.
+All you need to do, to improve a tentacle, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
 Examples:
 
@@ -59,53 +59,53 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
     
 ```
 ## Module installation
-There are 2 ways to install a module: 
+There are 2 ways to install a tentacle: 
 * Automated installation that is handling **OctoBot tentacles** following the [OctoBot Tentacle Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template)
-* Manual installation that allows to install any type of module without any specific tentacle format. **Careful with manual installation: if your module is not defined in any tentacle (outside of the tentacle folder of OctoBot) it will be deleted if you use the ```start.py -p reset_tentacles``` command !**
+* Manual installation that allows to install any type of tentacle without any specific tentacle package format. **Careful with manual installation: if your tentacle is not defined in any tentacle package (outside of the `tentacles` folder of OctoBot) it will be deleted if you use the ```start.py -p reset_tentacles``` command !**
 ### Automated installation
-To install modules via an **OctoBot tentacle**, 2 simple steps:
-1. Add the url to a GitHub repository containing the package (or the local path to the package) in **config.json** inside the **"tentacles"** part.
+To install tentacles via an **OctoBot tentacles package**, 2 simple steps:
+1. Add the url to a GitHub repository containing the tentacles package (or the local path to the package) in **config.json** inside the **"tentacles-packages"** part.
 ```json
-"tentacles": [
-    "C:/Users/JohnSmith/TradingBots/Advanced-Trading-Package"
+"tentacles-packages": [
+    "C:/Users/JohnSmith/TradingBots/Advanced-Trading-Tentacles-Package"
   ],
 ```
-You can add as many packages as you want, just separate them with a " ".
+You can add as many tentacles packages as you want, just separate them with a ",".
 
 2. Execute the following command: 
 ```bash
 python start.py -p install all
 ```
-This will install every module OctoBot can find in its configuration as well as the [default OctoBot tentacles](https://github.com/Drakkar-Software/OctoBot-Tentacles).
+This will install every tentacle packages OctoBot can find in its configuration as well as the [default OctoBot tentacles packages](https://github.com/Drakkar-Software/OctoBot-Tentacles).
 
-It is also possible to specify which module(s) to install by naming it(them). In this case only the modules available in the available packages can be installed.
+It is also possible to specify which tentacle(s) to install by naming it(them). In this case only tentacles available in the available packages can be installed.
 
 ```bash
 python start.py -p install forum_evaluator john_smith_macd_evaluator advanced_twitter_evaluator
 ```
 ### Manual installation
-Only 2 steps are necessary to install a new module:
-1. Store the module in the ```Advanced``` folder contained in the folder of the basic version of the module
+Only 2 steps are necessary to install a new tentacle:
+1. Store the tentacle in the ```Advanced``` folder contained in the folder of the basic version of the tentacle
 2. In this ```Advanced``` folder, create or update the ```__init__.py``` file to add the following line:
 ```python
 from .file_containing_new_implementation_name import *
 ```
-Examples with the modules created in the **Module creation** section:
+Examples with the tentacles created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
-* Store the module file: ```advanced_twitter_news_evaluator.py``` in ```tentacles/Evaluator/Social/Advanced```
+* Store the tentacle file: ```advanced_twitter_news_evaluator.py``` in ```tentacles/Evaluator/Social/Advanced```
 * ```In tentacles/Evaluator/Social/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_twitter_news_evaluator import *
 ```
 2. **StatisticAnalysis** 
-* Store the module file: ```advanced_statistics_analysis.py``` in ```tentacles/Evaluator/Util/Advanced```
+* Store the tentacle file: ```advanced_statistics_analysis.py``` in ```tentacles/Evaluator/Util/Advanced```
 * ```In tentacles/Evaluator/Util/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_statistics_analysis import *
 ```
 3. **InstantSocialReactionMixedStrategiesEvaluator** 
-* Store the module file: ```advanced_instant_strategy_evaluator.py``` in ```tentacles/Evaluator/Strategies/Advanced```
+* Store the tentacle file: ```advanced_instant_strategy_evaluator.py``` in ```tentacles/Evaluator/Strategies/Advanced```
 * ```In tentacles/Evaluator/Strategies/Advanced```, create or edit the ```__init__.py``` file and add the following line:
 ```python
 from .advanced_instant_strategy_evaluator import *
@@ -136,8 +136,8 @@ Including a new evaluator or strategy will automatically tell OctoBot to load th
 
 ## Join the OctoBot community !
 
-After creating your own evaluators, strategies and utilitary tools, you can share them with the OctoBot community !
+After creating your own evaluators, strategies, utilitary tools, or trading modes you can share them with the OctoBot community !
 
-Using the [OctoBot Package Template](https://github.com/Drakkar-Software/OctoBot-Package-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
+Using the [OctoBot Tentacles Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template), you can share your own contribution to everyone for example by making your packages available on your [github.com](https://github.com/) account. 
 
 The OctoBot team will be delighted to add new modules to the project and update the [default OctoBot evaluation and strategies package](https://github.com/Drakkar-Software/OctoBot-Packages) !
