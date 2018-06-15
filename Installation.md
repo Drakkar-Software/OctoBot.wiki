@@ -45,15 +45,7 @@ docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:dev
 1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
 2. `python -m pip install Twisted-17.XXXXXX.whl `<br>
 3. `python -m pip install -r requirements.txt`<br>
-* During *pip install -r requirements.txt* --> **Failed to install TA-lib** : <br>
-1. Download TA-lib compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
-2. `python -m pip install TA-lib-0.4.XXXXXX.whl `<br>
-3. `python -m pip install -r requirements.txt`<br>
 ### Linux
-* During *pip install -r requirements.txt* --> **Failed to install TA-lib** : <br>
-```bash
-bash ./docs/install/install-ta-lib.sh
-```
 * During pip install if you have some SSL problems try : 
 ```bash
 pip3 install service_identity --force --upgrade
