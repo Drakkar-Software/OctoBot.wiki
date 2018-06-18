@@ -9,7 +9,9 @@ ERROR    root <class 'Exception'>: Error when load config
 This will appear when a configuration file is not a json valid file.
 # Global configuration
 
-**config.json** is the technical configuration file of OctoBot, an example is available in **config/default_config.json**. To start with OctoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** into OctoBot's **root folder** and rename the copy into **config.json**).
+**config.json** is the technical configuration file of OctoBot, an example is available in **config/default_config.json**. 
+
+To start with OctoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** into OctoBot's **root folder** and rename the copy into **config.json**). This operation is automatically done when using [OctoBot's installation procedure](https://github.com/Drakkar-Software/OctoBot/wiki/Installation#instructions).
 
 ## Exchanges
 Once you have your own **config.json** file, to start using OctoBot, you will just need to add your exchange credentials. 
