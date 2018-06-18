@@ -18,6 +18,10 @@ Then go to *OctoBot/docs/install/windows* and start **windows_installer.bat**
 ### Linux
 ```bash
 git clone https://github.com/Drakkar-Software/OctoBot
+```
+You can use **linux_installer.sh** in *OctoBot/docs/install* or manually install :
+
+```bash
 cd OctoBot
 pip3 install -r pre_requirements.txt -r requirements.txt
 python3 start.py -p install all
