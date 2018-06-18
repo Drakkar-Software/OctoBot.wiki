@@ -19,7 +19,7 @@ Then go to *OctoBot/docs/install/windows* and start **windows_installer.bat**
 ```bash
 git clone https://github.com/Drakkar-Software/OctoBot
 cd OctoBot
-pip3 install -r requirements.txt
+pip3 install -r pre_requirements.txt -r requirements.txt
 python3 start.py -p install all
 ```
 #### Raspberry
