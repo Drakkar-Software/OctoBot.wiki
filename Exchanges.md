@@ -38,3 +38,6 @@ Example with binance :
 *Websocket* : **high speed** and **no limit**
 
 If you want use another exchange available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk**.
+
+## Exchange simulator
+...
