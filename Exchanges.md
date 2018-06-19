@@ -22,12 +22,12 @@ Example with binance :
 * ***web-socket*** is a setting telling OctoBot wether or not to try to use websockets interfaces (websockets are used to get close to real-time data update but it's using more bandwidth). Moreover, RealTime evaluators are much better with websockets enabled.
 
 ## Octobot official supported exchanges
-|   Exchange    |      REST     |    Websocket  | Internal tests|
-| :-----------: | :-----------: | :-----------: | :-----------: |
-| Binance | 100%  | 100% | 100% |
-| Bitfinex | 30%  | 0% | 10% |
-| Bittrex | 10%  | 0% | 0% |
-| GDAX | 0%  | 0% | 0% |
+|   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |
+| :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
+| Binance | 100%  | 100% | 100% | 100% |
+| Bitfinex | 30%  | 0% | 10% | 100% |
+| GDAX | 0%  | 0% | 0% | 100% |
+| Bittrex | 0%  | 0% | 0% |
 | Kucoin | 0%  | 0% | 0% |
 | Kraken | 0%  | 0% | 0% |
 
