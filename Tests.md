@@ -1,6 +1,15 @@
 # Tests
-To run OctoBot's tests, use the *pytest* command in OctoBot's root folder :
+## OctoBot engine
+To run OctoBot's engine tests, use the *pytest tests* in OctoBot's root folder :
 ```bash
-pytest
+pytest tests
 ```
-This will run all the tests (which are located in the test folder).
+This will run all tests in the test folder.
+
+## Tentacles
+To run OctoBot's tentacles tests, use the *pytest tentacles/tests* command in OctoBot's root folder :
+```bash
+pytest tentacles/tests
+```
+This will run all tests in the **tentacles/tests** folder.
+Testing tentacles works on only if tentacles are installed on the tested OctoBot. See [OctoBot's tentacle manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) to install tentacles.
