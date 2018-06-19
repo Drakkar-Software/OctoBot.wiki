@@ -15,5 +15,6 @@ Welcome to the OctoBot wiki!
    * [Gmail interface](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
    * [Web interface](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface)
 * [Customize your OctoBot](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
+* [Backtesting](https://github.com/Drakkar-Software/OctoBot/wiki/Backtesting)
 * [Run tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests)
 * Contribution
