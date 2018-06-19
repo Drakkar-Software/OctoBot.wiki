@@ -28,8 +28,13 @@ Example with binance :
 | Bitfinex | 10%  | 0% | 20% | 100% |
 | GDAX | 0%  | 0% | 0% | 100% |
 | Kraken | 0%  | 0% | 0% | 100% |
+| Poloniex | 0%  | 0% | 0% | 100% |
 | Bittrex | 0%  | 0% | 0% | 0% |
 | Kucoin | 0%  | 0% | 0% | 0% |
+| OKEX | 0%  | 0% | 0% | 0% |
+| Huobi | 0%  | 0% | 0% | 0% |
+| HitBTC | 0%  | 0% | 0% | 0% |
+| Bithumb | 0%  | 0% | 0% | 0% |
 
 **Supported techologies** : 
 
