@@ -34,11 +34,10 @@ Example with binance :
 | HitBTC | 0%  | 0% | 0% | 0% |
 | Huobi | 0%  | 0% | 0% | 0% |
 | Kucoin | 0%  | 0% | 0% | 0% |
+| Cryptopia| 0%  | 0% | 0% | 100% |
 | OKEX | 0%  | 0% | 0% | 0% |
 | ZB.COM | 0%  | 0% | 0% | 0% |
 | Bit-Z | 0%  | 0% | 0% | 0% |
-
-
 
 **Supported techologies** : 
 
