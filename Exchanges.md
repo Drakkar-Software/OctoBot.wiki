@@ -51,4 +51,5 @@ For simulable only exchanges, see the "Exchange Simulated" section below.
 
 ## Exchange simulated
 To use the Exchange Simulated feature of the Octobot, you need to specifiy a [*trader simulator*](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator) config.
+
 Moreover, to choose which exchange you want to simulate trade you also need to specify it into the *exchanges* configuration part described above.
