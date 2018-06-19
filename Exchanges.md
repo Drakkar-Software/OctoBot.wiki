@@ -39,5 +39,7 @@ Example with binance :
 
 If you want use another exchange available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk**.
 
+For simulable only exchanges, see the "Exchange Simulator" section above.
+
 ## Exchange simulator
 ...
