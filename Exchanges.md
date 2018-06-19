@@ -47,7 +47,8 @@ Example with binance :
 
 If you want use another exchange available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk**.
 
-For simulable only exchanges, see the "Exchange Simulator" section above.
+For simulable only exchanges, see the "Exchange Simulated" section below.
 
-## Exchange simulator
-...
+## Exchange simulated
+To use the Exchange Simulated feature of the Octobot, you need to specifiy a [*trader simulator*](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator) config.
+Moreover, to choose which exchange you want to simulate trade you also need to specify it into the *exchanges* configuration part described above.
