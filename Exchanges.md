@@ -25,7 +25,7 @@ Example with binance :
 |   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
 | Binance | 100%  | 100% | 100% | 100% |
-| Bitfinex | 30%  | 0% | 10% | 100% |
+| Bitfinex | 10%  | 0% | 20% | 100% |
 | GDAX | 0%  | 0% | 0% | 100% |
 | Kraken | 0%  | 0% | 0% | 100% |
 | Bittrex | 0%  | 0% | 0% | 0% |
