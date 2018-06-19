@@ -30,11 +30,15 @@ Example with binance :
 | Kraken | 0%  | 0% | 0% | 100% |
 | Poloniex | 0%  | 0% | 0% | 100% |
 | Bittrex | 0%  | 0% | 0% | 0% |
+| Bithumb | 0%  | 0% | 0% | 0% |
+| HitBTC | 0%  | 0% | 0% | 0% |
+| Huobi | 0%  | 0% | 0% | 0% |
 | Kucoin | 0%  | 0% | 0% | 0% |
 | OKEX | 0%  | 0% | 0% | 0% |
-| Huobi | 0%  | 0% | 0% | 0% |
-| HitBTC | 0%  | 0% | 0% | 0% |
-| Bithumb | 0%  | 0% | 0% | 0% |
+| ZB.COM | 0%  | 0% | 0% | 0% |
+| Bit-Z | 0%  | 0% | 0% | 0% |
+
+
 
 **Supported techologies** : 
 
