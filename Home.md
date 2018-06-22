@@ -17,4 +17,4 @@ Welcome to the OctoBot wiki!
 * [Customize your OctoBot](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
 * [Backtesting](https://github.com/Drakkar-Software/OctoBot/wiki/Backtesting)
 * [Run tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests)
-* Contribution
+* [Contribution](https://github.com/Drakkar-Software/OctoBot/wiki/Contribution)
