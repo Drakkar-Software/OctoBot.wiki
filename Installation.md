@@ -23,6 +23,7 @@ You can use **linux_installer.sh** in *OctoBot/docs/install* or manually install
 
 ```bash
 cd OctoBot
+cp ./config/default_config.json ./config.json
 pip3 install -r pre_requirements.txt
 pip3 install -r requirements.txt
 python3 start.py -p install all
