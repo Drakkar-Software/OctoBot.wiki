@@ -28,3 +28,5 @@ Add in **config/config.json** in the services key :
 }
 ```
 * **port** is the port you want the web interface to be accessible from
+
+**You can now start the Octobot with the web interface by adding `--web` to your starting command.**
