@@ -18,3 +18,4 @@ Welcome to the OctoBot wiki!
 * [Backtesting](https://github.com/Drakkar-Software/OctoBot/wiki/Backtesting)
 * [Run tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests)
 * [Contribution](https://github.com/Drakkar-Software/OctoBot/wiki/Contribution)
+* [Developer](https://github.com/Drakkar-Software/OctoBot/wiki/Developer)
