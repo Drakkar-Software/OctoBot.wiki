@@ -10,7 +10,7 @@ Open your **config/config.json** file and edit this configuration :
   "global_info": true,
   "price_alerts": false,
   "trades": true,
-  "type": [1]
+  "notification_type": [1]
 }
 ```
 * Set **global_info** to **true** to tell OctoBot to send general notifications like a startup message or a shutdown message.
