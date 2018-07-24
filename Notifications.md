@@ -17,7 +17,7 @@ Open your **config/config.json** file and edit this configuration :
 * Set **price_alerts** to **true** to tell OctoBot to send notifications when a price movement is detected and is triggering a new market state.
 * Set **trades** to **true** to tell OctoBot to send notifications when an order is created, filled or cancelled.
 
-Add notifications types to **type** to tell which type of notification OctoBot should use. It is possible to have more than one type at the same time, in this case add a "**,**" between types. 
+Add notifications types to **notification_type** to tell which type of notification OctoBot should use. It is possible to have more than one type at the same time, in this case add a "**,**" between types. 
 
 example:
 ```json
