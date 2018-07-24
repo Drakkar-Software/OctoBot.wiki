@@ -21,25 +21,25 @@ Add notifications types to **type** to tell which type of notification OctoBot s
 
 example:
 ```json
-"type": [1,2]
+"notification_type": [1,2]
 ```
 ### By Mail
 Open your **config/config.json** file and enter the notification type value **1** : 
 ```json
-"type": [1]
+"notification_type": [1]
 ```
 Mail notifications use the Mailing service Gmail. [See Gmail service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
 
 ### On Twitter
 Open your **config/config.json** file and set the notification type value **2** : 
 ```json
-"type": [2]
+"notification_type": [2]
 ```
 Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
 
 ### On Telegram
 Open your **config/config.json** file and set the notification type value **3** : 
 ```json
-"type": [3]
+"notification_type": [3]
 ```
 Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
