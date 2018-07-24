@@ -7,12 +7,18 @@ In **config/config.json**, find this lines:
 ```
 Edit this lines and add the exchange(s) you want to use. 
 
+Encrypt your exchange keys by entering in a console :
+```
+python tools/temp_encrypt_tool.py
+```
+And give your api-key and api-secret to the encryption tool.
+
 Example with binance :
 ```
 "exchanges": {
     "binance": {
-        "api-key": "YOUR_BINANCE_API_KEY",
-        "api-secret": "YOUR_BINANCE_API_SECRET",
+        "api-key": "YOUR_BINANCE_API_KEY_ENCRYPTED",
+        "api-secret": "YOUR_BINANCE_API_SECRET_ENCRYPTED",
         "web-socket": true
     }
   },
