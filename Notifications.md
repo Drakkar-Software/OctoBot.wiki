@@ -7,10 +7,10 @@ Different types of notifications are available, it is possible to use any of the
 Open your **config/config.json** file and edit this configuration : 
 ```json
 "notification":{
-  "global_info": true,
-  "price_alerts": false,
+  "global-info": true,
+  "price-alerts": false,
   "trades": true,
-  "notification_type": [1]
+  "notification-type": [1]
 }
 ```
 * Set **global_info** to **true** to tell OctoBot to send general notifications like a startup message or a shutdown message.
@@ -21,25 +21,25 @@ Add notifications types to **notification_type** to tell which type of notificat
 
 example:
 ```json
-"notification_type": [1,2]
+"notification-type": [1,2]
 ```
 ### By Mail
 Open your **config/config.json** file and enter the notification type value **1** : 
 ```json
-"notification_type": [1]
+"notification-type": [1]
 ```
 Mail notifications use the Mailing service Gmail. [See Gmail service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
 
 ### On Twitter
 Open your **config/config.json** file and set the notification type value **2** : 
 ```json
-"notification_type": [2]
+"notification-type": [2]
 ```
 Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
 
 ### On Telegram
 Open your **config/config.json** file and set the notification type value **3** : 
 ```json
-"notification_type": [3]
+"notification-type": [3]
 ```
 Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
