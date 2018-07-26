@@ -7,11 +7,12 @@ In **config/config.json**, find this lines:
 ```
 Edit this lines and add the exchange(s) you want to use. 
 
-Encrypt your exchange keys by entering in a console :
+You need to **encrypt your exchange keys**, to do this [start the bot](https://github.com/Drakkar-Software/OctoBot/wiki/Usage#start-the-bot) with option **--encrypter** like below :
+```bash
+python start.py --encrypter
 ```
-python tools/temp_encrypt_tool.py
-```
-And give your api-key and api-secret to the encryption tool.
+
+And copy and paste your api-key and api-secret to your configuration file (see example below).
 
 Example with binance :
 ```
