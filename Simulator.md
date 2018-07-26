@@ -8,10 +8,10 @@ The only difference with a real trader is in the available portfolio that is to 
 
 Create in **config/config.json** the trader_simulator key :
 ```json
-"trader_simulator":{
+"trader-simulator":{
   "enabled": true,
   "risk": 0.5,
-  "starting_portfolio": {
+  "starting-portfolio": {
     "BTC": 10,
     "USDT": 1000
   }
@@ -21,7 +21,7 @@ Create in **config/config.json** the trader_simulator key :
 Set **enabled** to true to start a trader simulator when starting OctoBot. A trader simulator can be running with a real trader in a single OctoBot, the only difference between them will be the amount of available cryptocurrencies.
 
 ### Starting portfolio
-This is the imaginary portfolio given to the trader simulator to create its orders with. It can contain any amount of any cryptocurrency. If these cryptocurrencies are in the **crypto_currencies** configuration, they will be traded as if they were from a real portfolio.
+This is the imaginary portfolio given to the trader simulator to create its orders with. It can contain any amount of any cryptocurrency. If these cryptocurrencies are in the **crypto-currencies** configuration, they will be traded as if they were from a real portfolio.
 
 ## Real trader
 Additionally to the simulated trading system, a real trader is available in OctoBot.
