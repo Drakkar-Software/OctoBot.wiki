@@ -17,7 +17,7 @@ To start with OctoBot, use **default_config.json** as an example for your **conf
 Once you have your own **config.json** file, to start using OctoBot, you will just need to add your exchange credentials. 
 ```json
 "exchanges": {
-    "exchange_name": {
+    "EXCHANGE_NAME": {
       "api-key": "",
       "api-secret": "",
       "web-socket": true
