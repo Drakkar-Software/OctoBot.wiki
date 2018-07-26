@@ -28,11 +28,11 @@ Once you have your own **config.json** file, to start using OctoBot, you will ju
 
 ## CryptoCurrencies
 
-OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto_currencies** section in **config.json**.
+OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto-currencies** section in **config.json**.
 
 Examples:
 ```json
-"crypto_currencies":{
+"crypto-currencies":{
     "Bitcoin": {
       "pairs" : ["BTC/USDT"]
     }
@@ -40,7 +40,7 @@ Examples:
 ```
 OctoBot trading only Bitcoin against USDT
 ```json
-"crypto_currencies":{
+"crypto-currencies":{
     "Bitcoin": {
       "pairs" : ["BTC/USDT"]
     },
