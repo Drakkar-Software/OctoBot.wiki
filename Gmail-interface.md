@@ -7,9 +7,9 @@ OctoBot uses the Gmail interface to tell about its evaluations of the market and
 Add in config/config.json in the services key :
 ```json
 "gmail": {
-       "gmail_user": "YOUR_GMAIL_USERNAME",
-       "gmail_password": "YOUR_GMAIL_PASSWORD",
-       "mail_dest": "YOUR_MAIL_DESTINATION_ADDRESS"
+       "gmail-user": "YOUR_GMAIL_USERNAME",
+       "gmail-password": "YOUR_GMAIL_PASSWORD",
+       "mail-dest": "YOUR_MAIL_DESTINATION_ADDRESS"
    }
 ```
 **Exemple:**
@@ -19,15 +19,15 @@ Add in config/config.json in the services key :
        ...
    },
    "gmail": {
-       "gmail_user": "YOUR_GMAIL_USERNAME",
-       "gmail_password": "YOUR_GMAIL_PASSWORD",
-       "mail_dest": "YOUR_MAIL_DESTINATION_ADDRESS"
+       "gmail-user": "YOUR_GMAIL_USERNAME",
+       "gmail-password": "YOUR_GMAIL_PASSWORD",
+       "mail-dest": "YOUR_MAIL_DESTINATION_ADDRESS"
    },
    "another service": {
        ...
    }
 }
 ```
-* **gmail_user** is your usual gmail username
-* **gmail_password** is your usual gmail password
-* **mail_dest** is the email address you want to send notification emails to
+* **gmail-user** is your usual gmail username
+* **gmail-password** is your usual gmail password
+* **mail-dest** is the email address you want to send notification emails to
