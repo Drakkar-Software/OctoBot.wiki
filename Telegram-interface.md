@@ -18,7 +18,7 @@ See tutorial on [telegram website](https://core.telegram.org/bots#6-botfather)
 Add in **config/config.json** in the services key :
 ```json
 "telegram": {
-       "chat_id": "YOUR_CHAT_ID",
+       "chat-id": "YOUR_CHAT_ID",
        "token": "YOUR_BOT_TOKEN"
    }
 ```
@@ -29,7 +29,7 @@ Add in **config/config.json** in the services key :
        ...
    },
    "telegram": {
-       "chat_id": "YOUR_CHAT_ID",
+       "chat-id": "YOUR_CHAT_ID",
        "token": "YOUR_BOT_TOKEN"
    },
    "another service": {
