@@ -58,5 +58,5 @@ docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:dev
 ### Linux
 * During pip install if you have some SSL problems try : 
 ```bash
-pip3 install service_identity --force --upgradehttps://github.com/Drakkar-Software/OctoBot/wiki/Installation/_edit
+pip3 install service_identity --force --upgrade
 ```
