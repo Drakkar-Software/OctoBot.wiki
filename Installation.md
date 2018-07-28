@@ -51,8 +51,12 @@ docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:dev
 1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
 2. `python -m pip install Twisted-17.XXXXXX.whl `<br>
 3. `python -m pip install -r requirements.txt`<br>
+* During *pip install -r requirements.txt* --> **Failed to install lru_dict** : <br>
+1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
+2. `python -m pip install lru_dict‑1.1.6‑XXXXX.whl `<br>
+3. `python -m pip install -r requirements.txt`<br>
 ### Linux
 * During pip install if you have some SSL problems try : 
 ```bash
-pip3 install service_identity --force --upgrade
+pip3 install service_identity --force --upgradehttps://github.com/Drakkar-Software/OctoBot/wiki/Installation/_edit
 ```
