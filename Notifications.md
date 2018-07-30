@@ -10,7 +10,7 @@ Open your **config/config.json** file and edit this configuration :
   "global-info": true,
   "price-alerts": false,
   "trades": true,
-  "notification-type": [1]
+  "notification-type": ["WebService"]
 }
 ```
 * Set **global_info** to **true** to tell OctoBot to send general notifications like a startup message or a shutdown message.
@@ -21,25 +21,32 @@ Add notifications types to **notification_type** to tell which type of notificat
 
 example:
 ```json
-"notification-type": [1,2]
+"notification-type": ["TelegramService", "WebService"]
 ```
 ### By Mail
-Open your **config/config.json** file and enter the notification type value **1** : 
+Open your **config/config.json** file and enter the notification type value **GmailService** : 
 ```json
-"notification-type": [1]
+"notification-type": ["GmailService"]
 ```
 Mail notifications use the Mailing service Gmail. [See Gmail service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
 
 ### On Twitter
-Open your **config/config.json** file and set the notification type value **2** : 
+Open your **config/config.json** file and set the notification type value **TwitterService** : 
 ```json
-"notification-type": [2]
+"notification-type": ["TwitterService"]
 ```
 Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
 
 ### On Telegram
-Open your **config/config.json** file and set the notification type value **3** : 
+Open your **config/config.json** file and set the notification type value **TelegramService** : 
 ```json
-"notification-type": [3]
+"notification-type": ["TelegramService"]
 ```
 Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
+
+### On Web Interface
+Open your **config/config.json** file and set the notification type value **WebService** : 
+```json
+"notification-type": ["WebService"]
+```
+Web notifications use the Web service. [See Web service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface)
