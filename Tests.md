@@ -1,4 +1,8 @@
 # Tests
+
+## Requirements
+To run OctoBot's tests, an OctoBot development environment is necessary, development environment setup is described [here](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#environment-setup)
+
 ## OctoBot engine
 To run OctoBot's engine tests, use the *pytest tests* in OctoBot's root folder :
 ```bash
