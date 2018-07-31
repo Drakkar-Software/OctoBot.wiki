@@ -12,4 +12,4 @@ To run OctoBot's tentacles tests, use the *pytest tentacles/tests* command in Oc
 pytest tentacles/tests
 ```
 This will run all tests in the **tentacles/tests** folder.
-Testing tentacles works on only if tentacles are installed on the tested OctoBot. See [OctoBot's tentacle manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) to install tentacles.
+Testing tentacles works only if tentacles are installed on the tested OctoBot. See [OctoBot's tentacle manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) to install tentacles.
