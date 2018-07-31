@@ -10,7 +10,6 @@ Create in **config/config.json** the trader_simulator key :
 ```json
 "trader-simulator":{
   "enabled": true,
-  "risk": 0.5,
   "starting-portfolio": {
     "BTC": 10,
     "USDT": 1000
