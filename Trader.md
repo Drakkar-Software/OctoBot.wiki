@@ -4,17 +4,20 @@ Open your **config/config.json** file and edit this configuration :
 "trader":{
   "enabled": true
 }
+```
+### Enabled
+The **Enabled** parameter is to be set at **true** when OctoBot should trade real cryptocurrencies. 
+When **false** OctoBot will never any create a real trade. This **false** value can be used to make OctoBot only use its simulation mode on real market conditions.
+
+
+## Trading settings
+```
 "trading":{
   "mode": "DailyTradingMode",
   "reference-market": "BTC",
   "risk": 0.8
 }
 ```
-### Enabled
-The **Enabled** parameter is to be set at **true** when OctoBot should trade real cryptocurrencies. 
-
-When **false** OctoBot will never any create a real trade. This **false** value can be used to make OctoBot only use its simulation mode on real market conditions.
-
 ### Mode
 The **Mode** parameter defines which trading mode to use. "DailyTradingMode" is a default mode available in the default Octobot installation, we advise you to use this one if you don't know what to use for now. 
 
