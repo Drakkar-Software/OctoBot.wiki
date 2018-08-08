@@ -22,6 +22,9 @@ Set **enabled** to true to start a trader simulator when starting OctoBot. A tra
 ### Starting portfolio
 This is the imaginary portfolio given to the trader simulator to create its orders with. It can contain any amount of any cryptocurrency. If these cryptocurrencies are in the **crypto-currencies** configuration, they will be traded as if they were from a real portfolio.
 
+## Mode, Reference-market and Risk
+These parameters are defined in the **trading** section, which is used by the trader simulator as well as the real trader. This **trading** section is described on the [real trader page](https://github.com/Drakkar-Software/OctoBot/wiki/Trader)
+
 ## Real trader
 Additionally to the simulated trading system, a real trader is available in OctoBot.
 
