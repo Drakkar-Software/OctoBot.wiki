@@ -5,6 +5,10 @@
 - Start the launcher
 - Click on "Update OctoBot"
 
+## Troubleshoot
+### Linux
+- If you can't start the launcher, please type `chmod +x launcher_linux`
+
 # Developer Installation
 ## Requirements
 * Python 3.6 ([download](https://www.python.org/downloads/))
