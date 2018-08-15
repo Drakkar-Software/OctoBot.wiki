@@ -1,4 +1,11 @@
 # Installation
+## Instructions
+- Open the OctoBot [release page](https://github.com/Drakkar-Software/OctoBot/releases)
+- Download launcher_windows.exe for Windows or launcher_linux for Linux
+- Start the launcher
+- Click on "Update OctoBot"
+
+# Developer Installation
 ## Requirements
 * Python 3.6 ([download](https://www.python.org/downloads/))
 * Git ([Download](https://git-scm.com/downloads))
