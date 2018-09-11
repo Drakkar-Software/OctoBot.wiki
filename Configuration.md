@@ -2,7 +2,7 @@ OctoBot configuration is located in two files:
 * **config.json** is the global configuration file, mostly used to setup the bot exchanges credentials, cryptocurrency pairs, interfaces and the trading risk
 * **tentacles/Evaluator/evaluator_config.json** defines the evaluators and strategies toolkit that the bot is allowed to use. This file is automatically pre-filled when [installing tentacles](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) with OctoBot.
 
-For now, OctoBot doesn't have a graphical user interface for its configuration, **configuration is therefore only accessible and editable through json files**. Please be careful when editing them or OctoBot won't be able to read them and wont start. Json file are readable and editable using any text editor.
+OctoBot's web interface allows to easily edit the configuration, however, it is also possible to manually edit configuration files. Please be careful when manually editing them or OctoBot won't be able to read them and wont start. Json file are readable and editable using any text editor.
 ```
 ERROR    root <class 'Exception'>: Error when load config
 ```
@@ -69,15 +69,17 @@ OctoBot can process two types of trading:
 Any type of trading has its **risk** parameter. It is a parameter defining the behavior of the trader, similarly to a real human trader. [This **risk** parameter is described here](https://github.com/Drakkar-Software/OctoBot/wiki/Trader#risk)
 
 
-# Evaluator configuration
+# Evaluator and trading configuration
 
 **tentacles/Evaluator/evaluator_config.json** is the configuration file telling OctoBot which evaluators and strategies to use. It is automatically kept updated after each [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) usage.
 
-An example of **tentacles/Evaluator/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**. 
+An example of **tentacles/Evaluator/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**.
 
 When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration when no configuration is already available for a given evaluator.
 
 By default, new evaluatuators are not used (set to "false") if not defined otherwise in **config/default_evaluator_config.json**.
+
+**tentacles/Trading/trading_config.json** is the configuration file telling OctoBot which trading modes to use. It follows the exact same rules as evaluator_config.json.
 
 Example of **evaluator_config.json**:
 ```json
@@ -115,6 +117,8 @@ Please note that any evaluator or strategy that doesn't extend an element in **e
 
 
 # Specific evaluator configuration
+
+Specific evaluator configuration are the only configuration pieces that are not yet supported by OctBot's web interface. It is currently only possible to edit these manually using a text editor for JSON files. It should however be very rare to have to edit these files.
 
 Evaluators might require a specific configuration to work properly. Evaluator specific configurations are located in the **tentacles/Evaluator/Evaluator_type/config** folder. **Evaluator_type** is the type of the evaluator (ex: **Social**, **TA**, **Strategies**, etc ...)
 
