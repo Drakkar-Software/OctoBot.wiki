@@ -5,8 +5,9 @@ OctBot is fully modular, so you can install any modules you want !
 You can find in [this](https://github.com/Drakkar-Software/OctoBot-Tentacles) repository all default tentacles (modules) you can create to custom your own cryptocurrencies trader bot.
 
 **It's very simple !**
+If you used [OctoBot's launcher](https://github.com/Drakkar-Software/OctoBot/wiki/Installation#instructions) to install OctoBot, you dont need to do this.
 
-After the [installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installations) of your OctoBot, you just have to type : 
+Otherwise, after the [developper installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation#developer-installation) of your OctoBot, you just have to type : 
 ```
 python start.py -p install all
 ```
@@ -16,8 +17,12 @@ And all the default tentacles package from this repository will be installed (an
 
 If you want to modify or disable some of them [see this wiki page](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot).
 
-## Additional documentation
-### Add a tentacles package
+## Add new tentacles packages to your OctoBot
+
+### Using the web interface
+Got to the **Tentacles** section on the navigation bar, then go to **INSTALL TENTACLES PACKAGES** and register the address (local or url) of the wanted tentacles packages. This will automatically install the package in your OctoBot.
+
+### Manualy
 If you want to use a personal package or repository just add in your *config.json* file : 
 ```
 "tentacles-packages": [
@@ -26,10 +31,10 @@ If you want to use a personal package or repository just add in your *config.jso
 ```
 Moreover, an [OctoBot tentacle package](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template) must respect some rules explained on this link.
 
-### Install a specific tentacle
+## Install a specific tentacle
 *This tentacle have to be available in one of your tentacles repositories (see above).*
 
-To install a tentacle: 
+To install a tentacle, type: 
 ```
 python start.py -p install NAME_OF_YOUR_TENTACLE
 ```
