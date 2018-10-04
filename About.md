@@ -1,6 +1,6 @@
 # About
 ## Contact Us
-DrakkarSoftware team at drakkar.software@protonmail.com
+DrakkarSoftware team at drakkar.software@protonmail.com <br>
 Concerning Octobot at octobot.drakkars@protonmail.com
 
 ## Thanks
