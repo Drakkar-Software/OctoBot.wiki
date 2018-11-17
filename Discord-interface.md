@@ -23,4 +23,4 @@ Add in **config/config.json** in the services key :
    }
 }
 ```
-All those information can be found [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) to create a Discord bot.
+All the information can be found [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) to create a Discord bot.
