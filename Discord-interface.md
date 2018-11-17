@@ -6,7 +6,8 @@ OctoBot uses the Discord interface to post alerts in a discord chat.
 Add in **config/config.json** in the services key :
 ```json
 "discord": {
-       "token": "YOUR_BOT_TOKEN"
+       "token": "YOUR_BOT_TOKEN",
+       "channel_id": "YOUR_CHANNEL_ID"
    }
 ```
 **Exemple:**
@@ -16,7 +17,8 @@ Add in **config/config.json** in the services key :
        ...
    },
    "discord": {
-       "token": "YOUR_BOT_TOKEN"
+       "token": "YOUR_BOT_TOKEN",
+       "channel_id": "YOUR_CHANNEL_ID"
    },
    "another service": {
        ...
