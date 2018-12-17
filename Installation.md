@@ -48,12 +48,14 @@ Note that python3.6 might be available under the name **python3.6** after this i
 ### From Docker
 To pull the last beta version docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:beta
+docker pull herklos/octobot:beta
+docker run herklos/octobot
 ```
 
 To pull the last commit docker image : 
 ```
-docker pull r.cfcr.io/herklos_marketplace/drakkarsoftware/octobot:dev
+docker pull herklos/octobot:latest
+docker run herklos/octobot
 ```
 
 ## Troubleshoot
