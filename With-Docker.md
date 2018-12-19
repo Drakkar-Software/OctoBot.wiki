@@ -8,5 +8,5 @@ Please follow the instructions [here](https://docs.docker.com/install/linux/dock
 `docker pull herklos/octobot:latest`
 ## Running Octobot image
 `touch config.json && docker run -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles herklos/octobot`
-### detached
+### Running detached
 Add `-d` after `docker run`.
