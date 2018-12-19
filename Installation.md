@@ -45,18 +45,6 @@ Use the following shell to install libs requirements
 bash ./docs/install/raspberry-pre-install.sh
 ```
 Note that python3.6 might be available under the name **python3.6** after this installation.
-### From Docker
-To pull the last beta version docker image : 
-```
-docker pull herklos/octobot:beta
-docker run -v $(pwd):/bot/Octobot herklos/octobot
-```
-
-To pull the last commit docker image : 
-```
-docker pull herklos/octobot:latest
-docker run -v $(pwd):/bot/Octobot herklos/octobot
-```
 
 ## Troubleshoot
 ### Windows
