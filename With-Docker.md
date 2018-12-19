@@ -2,7 +2,7 @@
 ## Installing docker
 Please follow the instructions [here](https://docs.docker.com/install/linux/docker-ce/debian/) for a debian computer.
 ## Pulling Octobot image
-### latest release image
+### last release image
 `docker pull herklos/octobot:beta`
 ### latest image
 `docker pull herklos/octobot:latest`
