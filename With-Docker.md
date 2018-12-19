@@ -7,4 +7,4 @@ Please follow the instructions [here](https://docs.docker.com/install/linux/dock
 ### latest image
 `docker pull herklos/octobot:latest`
 ## Running Octobot image
-`docker run -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/tentacles:/bot/octobot/tentacles herklos/octobot`
+`docker run -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles herklos/octobot`
