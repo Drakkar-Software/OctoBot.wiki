@@ -3,9 +3,9 @@
 Please follow the instructions [here](https://docs.docker.com/install/linux/docker-ce/debian/) for a debian computer.
 ## Pulling Octobot image
 ### last release image
-`docker pull herklos/octobot:beta`
+`docker pull drakkarsoftware/octobot:beta`
 ### latest image
-`docker pull herklos/octobot:latest`
+`docker pull drakkarsoftware/octobot:latest`
 ## Running Octobot image
 `touch config.json && docker run -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles herklos/octobot`
 ### Running detached
