@@ -4,6 +4,8 @@ You can easily create or add existing tentacles to your OctoBot.
 
 Tentacles are evaluators (using social media, trend analysis, news, ...), strategies (interpretations of evaluator's evaluations), analysis tools (implementation of a bollinger bands in depth analysis, twitter posts reader, ...) and trading modes.
 
+![tentacles](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/tentacles.jpg)
+
 OctoBot is available for free with [basic implementations of a lot of different evaluators](https://github.com/Drakkar-Software/OctoBot-Tentacles). The very high modularity in OctoBot's architecture allows it to automatically look for the most advanced version(s) of all the available tentacles and automatically use them in its trading strategies.
 
 Therefore, anyone can implement its own version of any evaluator, strategy, analysis tool and trading modes. It's even possible to use another version provided by someone else !
@@ -59,11 +61,16 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
     
 ```
 ## Tentacle installation
-There are 2 ways to install a tentacle: 
+
+There are 3 ways to install a tentacle without web interface: 
+* Web interface installation that is handling **OctoBot tentacles** following the [OctoBot Tentacle Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template)
 * Automated installation that is handling **OctoBot tentacles** following the [OctoBot Tentacle Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template)
 * Manual installation that allows to install any type of tentacle without any specific tentacle package format. **Careful with manual installation: if your tentacle is not defined in any tentacle package (outside of the `tentacles` folder of OctoBot) it will be deleted if you use the ```start.py -p reset_tentacles``` command !**
+### Web interface installation
+![tentacles_packages](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/tentacles_packages.jpg)
+Simply add your tentacle package and press **register and install**
 ### Automated installation
-To install tentacles via an **OctoBot tentacles package**, 2 simple steps:
+To install tentacles via an **OctoBot tentacles package**, 2 steps only:
 1. Add the url to a GitHub repository containing the tentacles package (or the local path to the package) in **config.json** inside the **"tentacles-packages"** part.
 ```json
 "tentacles-packages": [
