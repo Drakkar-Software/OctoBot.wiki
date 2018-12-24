@@ -1,6 +1,7 @@
 OctoBot configuration is located in two files:
 * **config.json** is the global configuration file, mostly used to setup the bot exchanges credentials, cryptocurrency pairs, interfaces and the trading risk
-* **tentacles/Evaluator/evaluator_config.json** defines the evaluators and strategies toolkit that the bot is allowed to use. This file is automatically pre-filled when [installing tentacles](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) with OctoBot.
+* **tentacles/Evaluator/evaluator_config.json** defines the evaluators and strategies toolkit that the bot is allowed to use. This file is automatically pre-filled when [installing tentacles](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) with OctoBot and when using the configuration web interface.
+* **tentacles/Trading/trading_config.json** defines the trade mode that the bot will use. This file is automatically pre-filled when [installing tentacles](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) with OctoBot and when using the configuration web interface.
 
 OctoBot's web interface allows to easily edit the configuration, however, it is also possible to manually edit configuration files. Please be careful when manually editing them or OctoBot won't be able to read them and wont start. Json file are readable and editable using any text editor.
 ```
@@ -14,6 +15,7 @@ This will appear when a configuration file is not a json valid file.
 To start with OctoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** into OctoBot's **root folder** and rename the copy into **config.json**). This operation is automatically done when using [OctoBot's installation procedure](https://github.com/Drakkar-Software/OctoBot/wiki/Installation#instructions).
 
 ## Exchanges
+![exchanges](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/exchanges.jpg)
 Once you have your own **config.json** file, to start using OctoBot, you will just need to add your exchange credentials. 
 ```json
 "exchanges": {
@@ -27,6 +29,7 @@ Once you have your own **config.json** file, to start using OctoBot, you will ju
 [Here is the wiki page helping to setup an exchange for OctoBot](https://github.com/Drakkar-Software/OctoBot/wiki/Exchanges)
 
 ## CryptoCurrencies
+![currencies](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/currencies.jpg)
 
 OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto-currencies** section in **config.json**.
 
@@ -55,6 +58,9 @@ OctoBot trading only Bitcoin against USDT
 OctoBot trading Bitcoin and Ethereum against USDT as well as NEO against BTC and ETH
 
 ## Interfaces
+
+![services](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/services.jpg)
+
 Interfaces are all defined in **config.json** in the **services** section.
 
 [Here are the details on how to setup OctoBot's interfaces.](https://github.com/Drakkar-Software/OctoBot/wiki/Interfaces)
@@ -66,20 +72,24 @@ OctoBot can process two types of trading:
 * Simulated trading using any imaginary portfolio.
 [Here are the details on how to setup a trader simulator.](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator)
 
+![trading](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/trading.jpg)
+
 Any type of trading has its **risk** parameter. It is a parameter defining the behavior of the trader, similarly to a real human trader. [This **risk** parameter is described here](https://github.com/Drakkar-Software/OctoBot/wiki/Trader#risk)
 
 
 # Evaluator and trading configuration
 
-**tentacles/Evaluator/evaluator_config.json** is the configuration file telling OctoBot which evaluators and strategies to use. It is automatically kept updated after each [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) usage.
+![trading_modes](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/trading_modes.jpg)
+
+**tentacles/Evaluator/evaluator_config.json** and **tentacles/Trading/trading_config.json** are configuration files telling OctoBot which evaluators, strategies and trading modes to use. It is automatically kept updated after each [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) usage.
 
 An example of **tentacles/Evaluator/evaluator_config.json** is available in the **config** folder: **config/default_evaluator_config.json**.
 
-When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration when no configuration is already available for a given evaluator.
+When using OctoBot's [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager), **default_evaluator_config.json** is automatically used to enable default evaluators configuration when no configuration is already available for a given evaluator. The same process is used for trading_config.
 
 By default, new evaluatuators are not used (set to "false") if not defined otherwise in **config/default_evaluator_config.json**.
 
-**tentacles/Trading/trading_config.json** is the configuration file telling OctoBot which trading modes to use. It follows the exact same rules as evaluator_config.json.
+![evaluators](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/evaluators.jpg)
 
 Example of **evaluator_config.json**:
 ```json
