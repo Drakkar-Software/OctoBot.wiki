@@ -1,5 +1,7 @@
 Welcome to the OctoBot wiki!
 
+![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
+
 * [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
 * [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
 * [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
