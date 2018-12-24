@@ -1,6 +1,8 @@
 ## Notifications
 When notifications are enabled, OctoBot will create notifications on all the given medias. These notifications contain the current evaluations of monitored markets as well as created, filled and cancelled orders.
 
+![notifications](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/notifications.jpg)
+
 Different types of notifications are available, it is possible to use any of them, or even all of them.
 
 ## Types of notifications
@@ -28,7 +30,12 @@ Open your **config/config.json** file and enter the notification type value **Gm
 ```json
 "notification-type": ["GmailService"]
 ```
-Mail notifications use the Mailing service Gmail. [See Gmail service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
+### On Discord
+Open your **config/config.json** file and enter the notification type value **DiscordService** : 
+```json
+"notification-type": ["DiscordService"]
+```
+Discord notifications use the Discord service. [See Discord service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Discord-Interface)
 
 ### On Twitter
 Open your **config/config.json** file and set the notification type value **TwitterService** : 
