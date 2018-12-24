@@ -11,12 +11,12 @@
 
 # Developer Installation
 ## Requirements
-* Python 3.6 ([download](https://www.python.org/downloads/))
+* Python 3.6 or 3.7 ([download](https://www.python.org/downloads/))
 * Git ([Download](https://git-scm.com/downloads))
 
 ## Instructions
 ### Windows
-**Python3.6 have to be in environment variable** :
+**Python3.6 or Python3.7 have to be in environment variable** :
 
 During [python install](https://www.python.org/downloads) check *add to environment var* checkbox.
 
