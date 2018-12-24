@@ -1,4 +1,4 @@
-# Reddit interface
+# Discord interface
 OctoBot uses the Discord interface to post alerts in a discord chat.
 
 # Discord service configuration
