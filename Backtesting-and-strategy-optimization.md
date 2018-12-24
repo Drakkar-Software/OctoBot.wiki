@@ -6,7 +6,7 @@ Backtesting is the process of using recorded data of cryptocurrency / stock mark
 OctoBot backesting feature allows to test strategies, trading modes and technical evaluators by replaying a past scenario.
 
 Backtesting is very useful to quickly test different configurations.
-# Strategy Optimizer
+# Strategy optimizer
 OctoBot has a strategy optimizer feature that uses several backtesting scenarii to compare different settings of a strategy and a trading mode. 
 
 ![strategy optimizer](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/strategy_optimizer.jpg)
