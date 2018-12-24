@@ -1,5 +1,7 @@
 # Web interface
 
+![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
+
 OctoBot provides a web interface for the following purposes:
 * Checking OctoBot's status and moves
 * Interacting with OctoBot
