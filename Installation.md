@@ -1,5 +1,8 @@
 # Installation
 ## Instructions
+
+![launcher](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/launcher.jpg)
+
 - Open the OctoBot [release page](https://github.com/Drakkar-Software/OctoBot/releases)
 - Download launcher_windows.exe for Windows or launcher_linux for Linux
 - Start the launcher
