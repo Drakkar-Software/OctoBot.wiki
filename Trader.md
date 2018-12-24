@@ -1,4 +1,7 @@
 ## Trader
+
+![trading](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/trading.jpg)
+
 Open your **config/config.json** file and edit this configuration :
 ```
 "trader":{
