@@ -14,7 +14,7 @@
 
 # Developer Installation
 ## Requirements
-* Python 3.6 or 3.7 ([download](https://www.python.org/downloads/))
+* Python 3.7 ([download](https://www.python.org/downloads/))
 * Git ([Download](https://git-scm.com/downloads))
 
 ## Instructions
