@@ -63,6 +63,10 @@ Note that python3.6 might be available under the name **python3.6** after this i
 1. Download cytoolz compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
 2. `python -m pip install cytoolz‑0.9.0.1‑XXXXX.whl `<br>
 3. `python -m pip install -r requirements.txt`<br>
+* During *pip install -r requirements.txt* --> **Failed to install pycares** : <br>
+1. Download pycares compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
+2. `python -m pip install pycares‑2.3.0‑XXXXX.whl `<br>
+3. `python -m pip install -r requirements.txt`<br>
 ### Linux
 * During pip install if you have some SSL problems try : 
 ```bash
