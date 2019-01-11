@@ -19,7 +19,7 @@
 
 ## Instructions
 ### Windows
-**Python3.6 or Python3.7 have to be in environment variable** :
+**Python3.7 has to be in environment variable** :
 
 During [python install](https://www.python.org/downloads) check *add to environment var* checkbox.
 
@@ -47,7 +47,7 @@ Use the following shell to install libs requirements
 ```bash
 bash ./docs/install/raspberry-pre-install.sh
 ```
-Note that python3.6 might be available under the name **python3.6** after this installation.
+Note that python3.7 might be available under the name **python3.7** after this installation.
 
 ## Troubleshoot
 ### Windows
