@@ -1,4 +1,4 @@
-## Trader
+# Trader
 
 ![trading](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/trading.jpg)
 
