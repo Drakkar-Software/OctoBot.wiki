@@ -16,13 +16,10 @@ When **false** OctoBot will never any create a real trade. This **false** value 
 ## Trading settings
 ```
 "trading":{
-  "mode": "DailyTradingMode",
   "reference-market": "BTC",
   "risk": 0.8
 }
 ```
-### Mode
-The **Mode** parameter defines which trading mode to use. "DailyTradingMode" is a default mode available in the default Octobot installation, we advise you to use this one if you don't know what to use for now. 
 
 ### Reference-market
 The **Reference-market** parameter defines which currency OctBot should use as a reference, this reference is used to compute profitability. 
