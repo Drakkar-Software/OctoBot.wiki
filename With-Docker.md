@@ -8,5 +8,10 @@ Please follow the instructions [here](https://docs.docker.com/install/linux/dock
 `docker pull drakkarsoftware/octobot:latest`
 ## Running Octobot image
 `touch config.json && docker run -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot`
-### Running detached
+### Running detached (in background)
 Add `-d` after `docker run`.
+### With a pretty name
+Add `--name MyUltimateOctobot` after `docker run`.
+### With attachment
+Add `-it` after `docker run`.
+And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
