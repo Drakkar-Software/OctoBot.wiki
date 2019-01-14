@@ -18,3 +18,7 @@ It will be easier to find your bot when you using `docker ps`.
 Add `-it` after `docker run`.
 
 And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
+
+
+## Running Octobot with all options
+`touch config.json && docker run -it -d --name MyUltimateOctobot -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot`
