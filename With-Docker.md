@@ -13,7 +13,7 @@ Add `-d` after `docker run`.
 ### With a pretty name
 Add `--name MyUltimateOctobot` after `docker run`.
 
-It will be easy to find your bot when you using `docker ps`.
+It will be easier to find your bot when you using `docker ps`.
 ### With attachment
 Add `-it` after `docker run`.
 
