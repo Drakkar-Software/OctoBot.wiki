@@ -1,4 +1,3 @@
-# With Docker
 ## Installing docker
 Please follow the instructions [here](https://docs.docker.com/install/linux/docker-ce/debian/) for a debian computer.
 ## Pulling Octobot image
