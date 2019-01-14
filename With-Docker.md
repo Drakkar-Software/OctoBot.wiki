@@ -12,6 +12,8 @@ Please follow the instructions [here](https://docs.docker.com/install/linux/dock
 Add `-d` after `docker run`.
 ### With a pretty name
 Add `--name MyUltimateOctobot` after `docker run`.
+
+It will be easy to find him when you use `docker ps`.
 ### With attachment
 Add `-it` after `docker run`.
 
