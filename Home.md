@@ -13,6 +13,7 @@ Welcome to the OctoBot wiki!
 * [Interfaces](https://github.com/Drakkar-Software/OctoBot/wiki/Interfaces)
    * [Discord interface](https://github.com/Drakkar-Software/OctoBot/wiki/Discord-interface)
    * [Gmail interface](https://github.com/Drakkar-Software/OctoBot/wiki/Gmail-Interface)
+   * [Notifier interface]https://github.com/Drakkar-Software/OctoBot/wiki/Notifier-interface
    * [Reddit interface](https://github.com/Drakkar-Software/OctoBot/wiki/Reddit-Interface)
    * [Telegram interface](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
    * [Twitter interface](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
