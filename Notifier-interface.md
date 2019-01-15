@@ -31,3 +31,5 @@ Add in config/config.json in the services key :
 * **user** is your usual gmail username
 * **password** is your usual gmail password
 * **to** is the email address you want to send notification emails to
+
+The differents providers are available and described [here](https://notifiers.readthedocs.io/en/latest/providers/index.html)
