@@ -1,7 +1,5 @@
 Welcome to the OctoBot wiki!
 
-![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
-
 * [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
    * [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
    * [With PIP](https://github.com/Drakkar-Software/OctoBot/wiki/With-PIP)
@@ -26,3 +24,5 @@ Welcome to the OctoBot wiki!
 * [Contribution](https://github.com/Drakkar-Software/OctoBot/wiki/Contribution)
 * [Developer guide](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide)
 * [About](https://github.com/Drakkar-Software/OctoBot/wiki/About)
+
+![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
