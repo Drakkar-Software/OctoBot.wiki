@@ -14,3 +14,6 @@ $ python3.7 -m pip install OctoBot
 ```
 $ OctoBot-Launcher
 ```
+
+
+_You can also use only `OctoBot` command if your folder contains all the prerequisites._
