@@ -5,7 +5,7 @@ Welcome to the OctoBot wiki!
 * [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
    * [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
    * [With PIP](https://github.com/Drakkar-Software/OctoBot/wiki/With-PIP)
-   * [For Developers](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation)
+   * [Developers](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation)
 * [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
 * [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
 * [Usage](https://github.com/Drakkar-Software/OctoBot/wiki/Usage)
