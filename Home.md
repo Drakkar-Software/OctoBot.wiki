@@ -3,6 +3,8 @@ Welcome to the OctoBot wiki!
 ![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
 
 * [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
+   * [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
+   * [With PIP](https://github.com/Drakkar-Software/OctoBot/wiki/With-PIP)
 * [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
 * [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
 * [Usage](https://github.com/Drakkar-Software/OctoBot/wiki/Usage)
@@ -18,8 +20,6 @@ Welcome to the OctoBot wiki!
    * [Twitter interface](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
    * [Web interface](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface)
 * [Customize your OctoBot](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
-* [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
-* [With PIP](https://github.com/Drakkar-Software/OctoBot/wiki/With-PIP)
 * [Backtesting and strategy optimization](https://github.com/Drakkar-Software/OctoBot/wiki/Backtesting-and-strategy-optimization)
 * [Run tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests)
 * [Contribution](https://github.com/Drakkar-Software/OctoBot/wiki/Contribution)
