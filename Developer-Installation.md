@@ -1,4 +1,3 @@
-# Developer Installation
 ## Requirements
 * Python 3.7 ([download](https://www.python.org/downloads/))
 * Git ([Download](https://git-scm.com/downloads))
