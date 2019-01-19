@@ -1,4 +1,8 @@
 # Exchanges
+## Automated configuration
+You can configure OctoBot's exchanges using the [web interface](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface) **configuration** tab.
+
+## Manual configuration
 In **config/config.json**, find this lines:
 ```
 "exchanges": {
@@ -7,7 +11,7 @@ In **config/config.json**, find this lines:
 ```
 Edit this lines and add the exchange(s) you want to use. 
 
-You need to **encrypt your exchange keys**, to do this [start the bot](https://github.com/Drakkar-Software/OctoBot/wiki/Usage#start-the-bot) with option **--encrypter** like below :
+If you are manually adding exchanges in you **config.json** file, you need to **encrypt your exchange keys**, to do this [start the bot](https://github.com/Drakkar-Software/OctoBot/wiki/Usage#start-the-bot) with option **--encrypter** like below :
 ```bash
 python start.py --encrypter
 ```
@@ -29,23 +33,23 @@ Example with binance :
 * ***web-socket*** is a setting telling OctoBot wether or not to try to use websockets interfaces (websockets are used to get close to real-time data update but it's using more bandwidth). Moreover, RealTime evaluators are much better with websockets enabled.
 
 ## Octobot official supported exchanges
-|   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |
-| :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
-| Binance | 100%  | 100% | 100% | 100% |
-| Bitfinex | 30%  | 0% | 40% | 100% |
-| Bittrex | 10%  | 0% | 20% | 100% |
-| GDAX | 0%  | 0% | 0% | 100% |
-| Kraken | 0%  | 0% | 0% | 100% |
-| Poloniex | 0%  | 0% | 0% | 100% |
-| Cryptopia| 0%  | 0% | 0% | 100% |
-| Bitmex| 0%  | 0% | 0% | 50% |
-| Bithumb | 0%  | 0% | 0% | 0% |
-| HitBTC | 0%  | 0% | 0% | 0% |
-| Huobi | 0%  | 0% | 0% | 0% |
-| Kucoin | 0%  | 0% | 0% | 0% |
-| OKEX | 0%  | 0% | 0% | 0% |
-| ZB.COM | 0%  | 0% | 0% | 0% |
-| Bit-Z | 0%  | 0% | 0% | 0% |
+|   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |   Community tested   |
+| :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------------: |
+| Binance | 100%  | 100% | 100% | 100% | yes |
+| Bitfinex | 30%  | 0% | 40% | 100% | - |
+| Bittrex | 10%  | 0% | 20% | 100% | -|
+| GDAX | 0%  | 0% | 0% | 100% | -|
+| Kraken | 0%  | 0% | 0% | 100% | yes |
+| Poloniex | 0%  | 0% | 0% | 100% | -|
+| Cryptopia| 0%  | 0% | 0% | 100% | -|
+| Bitmex| 0%  | 0% | 0% | 50% | - |
+| Bithumb | 0%  | 0% | 0% | 0% | - |
+| HitBTC | 0%  | 0% | 0% | 0% | - |
+| Huobi | 0%  | 0% | 0% | 0% | - |
+| Kucoin | 0%  | 0% | 0% | 0% | - |
+| OKEX | 0%  | 0% | 0% | 0% | - |
+| ZB.COM | 0%  | 0% | 0% | 0% | - |
+| Bit-Z | 0%  | 0% | 0% | 0% | - |
 
 **Supported techologies** : 
 
