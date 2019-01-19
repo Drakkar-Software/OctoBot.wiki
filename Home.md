@@ -1,5 +1,3 @@
-Welcome to the OctoBot wiki!
-
 ### [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
    * [With Binary](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
    * [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
