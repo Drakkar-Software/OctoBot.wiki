@@ -16,4 +16,4 @@ $ OctoBot-Launcher
 ```
 
 
-_You can also use only `OctoBot` command if your folder contains all the prerequisites._
+_You can also use only `OctoBot` command if your running folder contains all the prerequisites._
