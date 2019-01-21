@@ -12,7 +12,7 @@ Open a command line and type :
 ```batch
 git clone https://github.com/Drakkar-Software/OctoBot
 ```
-Then go to *OctoBot/docs/install/windows* and start **windows_installer.bat**
+Then go to *OctoBot/docs/install* and start **windows_installer.bat**
 
 ### Linux
 ```bash
