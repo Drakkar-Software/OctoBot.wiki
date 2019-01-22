@@ -2,6 +2,7 @@
    * [With Binary](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
    * [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
    * [With PIP](https://github.com/Drakkar-Software/OctoBot/wiki/With-PIP)
+   * [With Python Only](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only)
    * [Developers](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation)
 ### [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
 ### [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
