@@ -18,7 +18,7 @@ $ python3 start.py -p install all
 ```
 
 ## Usage
-The following command replaces 'OctoBot Launcher' :
+The following command replaces _OctoBot Launcher_:
 ```
 $ python3 start.py
 ```
