@@ -52,7 +52,7 @@ from tentacles.Evaluator.Strategies import InstantSocialReactionMixedStrategiesE
 class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactionMixedStrategiesEvaluator):
 
     # eval_impl is the methods called when OctoBot is asking for a strategy evaluation
-    def eval_impl(self):
+    async def eval_impl(self):
         final_evaluation = 0
         # some advanced computations to set final_evaluation value
 
