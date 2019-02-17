@@ -8,6 +8,9 @@ OctoBot uses the Telegram interface to comunicate. With this interface, OctoBot 
 * Display OctoBot's understanding of the market and its risk parameter
 * Changes OctoBot's current risk
 * Stop OctoBot
+* Trigger emergency trades
+
+And much more.
 
 # Telegram service configuration
 
@@ -39,7 +42,7 @@ Add in **config.json** in the services key :
 ```
 
 ### Token
-Get the token in the chat with the botfather and add it to services config
+Get the token in the chat with **botfather** and add it to services config
 
 ### Chat id
 Send a message to your bot and go to this url https://api.telegram.org/botXXX:YYYY/getUpdates with XXX:YYYY replaced by your bot's token.
@@ -50,3 +53,19 @@ chat:
     id: XXXXXXXXX
 ```
 Add this id to the telegram service configuration.
+
+## Allow your bot to listen to telegram groups
+
+OctoBot can receive messages (trade signals for example) from Telegram groups. 
+
+When invited in a Telegram group, OctoBot will never talk in this group but will listen to the chat. Using this feature, it is possible to process **telegram signals** in OctoBot.
+
+In order to be able to read group messages, your telegram bot must have its **privacy mode** **disabled**.
+To disable it:
+* say ```/setprivacy``` to **botfather**
+* **botfather** replies: *Choose a bot to change group messages settings.*
+* enter the name of your bot
+* **botfather** gives information about privacy mode and your bot's privacy setting
+* enter ```Disable```
+
+Your OctoBot is now able to read any group message.
