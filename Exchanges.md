@@ -32,7 +32,7 @@ Example with binance :
 * ***api-secret*** is your exchange account API secret
 * ***web-socket*** is a setting telling OctoBot wether or not to try to use websockets interfaces (websockets are used to get close to real-time data update but it's using more bandwidth). Moreover, RealTime evaluators are much better with websockets enabled.
 
-## Octobot official supported exchanges
+## Octobot officially supported exchanges
 |   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |   Community tested   |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------------: |
 | Binance | 100%  | 100% | 100% | 100% | yes |
