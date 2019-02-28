@@ -38,7 +38,7 @@ Example with binance :
 | Binance | 100%  | 100% | 100% | 100% | yes |
 | Bitfinex | 30%  | 0% | 40% | 100% | - |
 | Bittrex | 10%  | 0% | 20% | 100% | -|
-| GDAX | 0%  | 0% | 0% | 100% | -|
+| Coinbase Pro| 0%  | 0% | 0% | 100% | -|
 | Kraken | 0%  | 0% | 0% | 100% | yes |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
