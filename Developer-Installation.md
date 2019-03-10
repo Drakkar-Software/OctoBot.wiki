@@ -30,6 +30,7 @@ pip3 install -r pre_requirements.txt
 pip3 install -r requirements.txt
 python3 start.py -p install all
 ```
+Here python3 and pip3 refer to the 3.7 version of each, you might need to adapt the syntax on your computer
 #### Raspberry
 Use the following shell to install libs requirements
 ```bash
