@@ -3,7 +3,7 @@
 * Python3.7.X, Python3.7.X-dev, Python3.7.X-pip packages installed
 
 ## Installation
-**First, make sure you have python3.7 and python3-dev and pip3.7 installed on your computer.**
+**First, make sure you have python3.7 and python3.7-dev and python3.7-pip installed on your computer.**
 
 Clone the OctoBot repository
 ```bash
