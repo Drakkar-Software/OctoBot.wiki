@@ -15,6 +15,7 @@ git clone https://github.com/Drakkar-Software/OctoBot
 Then go to *OctoBot/docs/install* and start **windows_installer.bat**
 
 ### Linux
+**First, make sure you have python3.7 and python3.7-dev and python3.7-pip installed on your computer.**
 ```bash
 git clone https://github.com/Drakkar-Software/OctoBot
 ```
