@@ -16,7 +16,7 @@ INFO:root:Interface successfully initialized and accessible at: http://127.0.0.1
 Congratulation, your OctoBot is now directly available from the launcher web interface or from the OctoBot executable downloaded in the launcher folder !
 
 
-You can also use the launcher to install OctoBot using the command line only, without starting the launcher user interface:
+You can also use the launcher to install or update OctoBot using the command line only, without starting the launcher user interface:
 ```bash
 linux:    ./launcher_app_linux --update --no_web
 windows:  launcher_app_windows.exe --update --no_web
