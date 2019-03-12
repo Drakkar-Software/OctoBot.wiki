@@ -6,7 +6,7 @@
 - Open the OctoBot launcher [release page](https://github.com/Drakkar-Software/OctoBot-Launcher/releases)
 - Download launcher_app_windows.exe for Windows or launcher_app_linux for Linux
 - Start the launcher
-- If the web browser doesn't open, go to the link printed in the terminal, example here **http://127.0.0.1:5010**:
+- If the web browser doesn't open, go to the link printed in the terminal, for example here it is **http://127.0.0.1:5010**:
 ```
 INFO:root:Interface successfully initialized and accessible at: http://127.0.0.1:5010
 ```
