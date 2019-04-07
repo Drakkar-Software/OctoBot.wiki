@@ -35,11 +35,11 @@ Example with binance :
 ## Octobot officially supported exchanges
 |   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |   Community tested   |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------------: |
-| Binance | 100%  | 100% | 100% | 100% | yes |
+| Binance | 100%  | 100% | 100% | 100% (+ user feed) | yes |
 | Bitfinex | 30%  | 0% | 40% | 100% | - |
 | Bittrex | 10%  | 0% | 20% | 100% | -|
 | Coinbase Pro| 0%  | 0% | 0% | 100% | -|
-| Kraken | 0%  | 0% | 0% | 100% | yes |
+| Kraken | 0%  | 0% | 100% | 100% | yes |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
 | Bitmex| 0%  | 0% | 0% | 50% | - |
