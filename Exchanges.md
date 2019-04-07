@@ -41,10 +41,10 @@ Example with binance :
 | Coinbase Pro| 0%  | 0% | 0% | 100% | -|
 | Kraken | 0%  | 100% | 100% | 100% | yes |
 | Bitmex| 0%  | 100% | 10% | 50% | - |
-| Poloniex | 0%  | 0% | 0% | 100% | -|
-| Cryptopia| 0%  | 0% | 0% | 100% | -|
 | Bitstamp | 0%  | 90% | 0% | 100% | - |
 | OKEX | 30%  | 0% | 0% | 100% | - |
+| Poloniex | 0%  | 0% | 0% | 100% | -|
+| Cryptopia| 0%  | 0% | 0% | 100% | -|
 | HitBTC | 0%  | 0% | 0% | 0% | - |
 | Huobi | 0%  | 0% | 0% | 0% | - |
 | Kucoin | 0%  | 0% | 0% | 0% | - |
