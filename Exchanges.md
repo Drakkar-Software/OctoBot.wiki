@@ -38,13 +38,13 @@ Example with binance :
 | Binance | 100%  | 100% | 100% | 100% (+ user feed) | yes |
 | Bitfinex | 30%  | 0% | 40% | 100% | - |
 | Bittrex | 10%  | 0% | 20% | 100% | -|
-| Coinbase Pro| 0%  | 0% | 0% | 100% | -|
 | Kraken | 0%  | 100% | 100% | 100% | yes |
 | Bitmex| 0%  | 100% | 10% | 50% | - |
 | Bitstamp | 0%  | 90% | 0% | 100% | - |
 | OKEX | 30%  | 0% | 0% | 100% | - |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
+| Coinbase Pro| 0%  | 0% | 0% | 100% | -|
 | HitBTC | 0%  | 0% | 0% | 0% | - |
 | Huobi | 0%  | 0% | 0% | 0% | - |
 | Kucoin | 0%  | 0% | 0% | 0% | - |
