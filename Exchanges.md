@@ -43,13 +43,12 @@ Example with binance :
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
 | Bitmex| 0%  | 100% | 10% | 50% | - |
+| Bitstamp | 0%  | 90% | 0% | 0% | - |
 | Bithumb | 0%  | 0% | 0% | 0% | - |
 | HitBTC | 0%  | 0% | 0% | 0% | - |
 | Huobi | 0%  | 0% | 0% | 0% | - |
 | Kucoin | 0%  | 0% | 0% | 0% | - |
 | OKEX | 0%  | 0% | 0% | 0% | - |
-| ZB.COM | 0%  | 0% | 0% | 0% | - |
-| Bit-Z | 0%  | 0% | 0% | 0% | - |
 
 **Supported techologies** : 
 
