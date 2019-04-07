@@ -36,8 +36,8 @@ Example with binance :
 |   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |   Community tested   |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------------: |
 | Binance | 100%  | 100% | 100% | 100% (+ user feed) | yes |
-| Bitfinex | 30%  | 100% | 40% | 100% | - |
 | Kraken | 20%  | 100% | 100% | 100% | yes |
+| Bitfinex | 30%  | 100% | 40% | 100% | - |
 | Bitmex| 20%  | 100% | 10% | 50% | - |
 | Bitstamp | 10%  | 80% | 0% | 100% | - |
 | Poloniex | 0%  | 100% | 0% | 100% | -|
