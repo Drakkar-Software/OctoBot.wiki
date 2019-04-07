@@ -53,11 +53,10 @@ Example with binance :
 
 *Websocket* : **high speed** and **no limit**
 
-If you want use another exchange available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk**.
+If you want use any exchange that is available [here](https://github.com/ccxt/ccxt/wiki/Exchange-Markets), the REST interface should work but **it's at your own risk** since we did not test it yet.
 
-For simulable only exchanges, see the "Exchange Simulated" section below.
+For simulable only exchanges, see the "Simulated exchange" section below.
 
-## Exchange simulated
-To use the Exchange Simulated feature of the Octobot, you need to specifiy a [*trader simulator*](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator) config.
-
-Moreover, to choose which exchange you want to simulate trade you also need to specify it into the *exchanges* configuration part described above.
+## Simulated exchange
+To use the Simulated exchange feature of the Octobot, you have to specifiy a [*trader simulator*](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator) configuration.
+To use an exchange in simulation only, you also have to specify its configuration as described above. For most exchanges,  API credentials are not required in simulation mode, adding the exchange with default values is enough. 
