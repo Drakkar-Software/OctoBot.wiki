@@ -45,8 +45,6 @@ Example with binance :
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
 | Coinbase Pro| 0%  | 0% | 0% | 100% | -|
-| HitBTC | 0%  | 0% | 0% | 0% | - |
-| Huobi | 0%  | 0% | 0% | 0% | - |
 | Kucoin | 0%  | 0% | 0% | 0% | - |
 
 **Supported techologies** : 
