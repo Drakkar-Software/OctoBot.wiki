@@ -40,15 +40,14 @@ Example with binance :
 | Bittrex | 10%  | 0% | 20% | 100% | -|
 | Coinbase Pro| 0%  | 0% | 0% | 100% | -|
 | Kraken | 0%  | 100% | 100% | 100% | yes |
+| Bitmex| 0%  | 100% | 10% | 50% | - |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
-| Bitmex| 0%  | 100% | 10% | 50% | - |
-| Bitstamp | 0%  | 90% | 0% | 0% | - |
-| Bithumb | 0%  | 0% | 0% | 0% | - |
+| Bitstamp | 0%  | 90% | 0% | 100% | - |
+| OKEX | 30%  | 0% | 0% | 100% | - |
 | HitBTC | 0%  | 0% | 0% | 0% | - |
 | Huobi | 0%  | 0% | 0% | 0% | - |
 | Kucoin | 0%  | 0% | 0% | 0% | - |
-| OKEX | 0%  | 0% | 0% | 0% | - |
 
 **Supported techologies** : 
 
