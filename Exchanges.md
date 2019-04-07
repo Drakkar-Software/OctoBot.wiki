@@ -42,7 +42,7 @@ Example with binance :
 | Kraken | 0%  | 0% | 100% | 100% | yes |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
-| Bitmex| 0%  | 0% | 0% | 50% | - |
+| Bitmex| 0%  | 0% | 100% | 50% | - |
 | Bithumb | 0%  | 0% | 0% | 0% | - |
 | HitBTC | 0%  | 0% | 0% | 0% | - |
 | Huobi | 0%  | 0% | 0% | 0% | - |
