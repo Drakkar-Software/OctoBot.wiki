@@ -44,8 +44,8 @@ Example with binance :
 | Coinbase Pro| 0%  | 100% | 0% | 100% | -|
 | Bittrex | 20%  | 0% | 20% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
-| Kucoin | 0%  | 0% | 0% | 0% | - |
 | OKEX | 10%  | 0% | 0% | 100% | - |
+| Kucoin | 0%  | 0% | 0% | 0% | - |
 
 **Supported techologies** : 
 
