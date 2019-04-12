@@ -63,11 +63,11 @@ To tell OctoBot to trade all BTC trading pairs, use the wildcard "*" instead of 
 "crypto-currencies":{
     "Bitcoin": {
       "pairs" : "*",
-      "name": "BTC"
+      "quote": "BTC"
     }
  },
 ```
-A "name" is required to specify the name of the currency to trade with.
+A "quote" is required to specify the name of the currency to trade with.
 
 ## Interfaces
 
