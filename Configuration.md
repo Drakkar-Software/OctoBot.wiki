@@ -37,7 +37,7 @@ Examples:
 ```json
 "crypto-currencies":{
     "Bitcoin": {
-      "pairs" : ["BTC/USDT"]
+      "pairs": ["BTC/USDT"]
     }
   }
 ```
@@ -45,13 +45,13 @@ OctoBot trading only Bitcoin against USDT
 ```json
 "crypto-currencies":{
     "Bitcoin": {
-      "pairs" : ["BTC/USDT"]
+      "pairs": ["BTC/USDT"]
     },
     "Ethereum": {
-      "pairs" : ["ETH/USDT"]
+      "pairs": ["ETH/USDT"]
     },
     "NEO": {
-      "pairs" : ["NEO/BTC", "NEO/ETH"]
+      "pairs": ["NEO/BTC", "NEO/ETH"]
     }
   },
 ```
@@ -62,7 +62,7 @@ To tell OctoBot to trade all BTC trading pairs (with BTC as a quote asset), use 
 ```json
 "crypto-currencies":{
     "Bitcoin": {
-      "pairs" : "*",
+      "pairs": "*",
       "quote": "BTC"
     }
  },
