@@ -58,7 +58,7 @@ OctoBot trading only Bitcoin against USDT
 OctoBot trading Bitcoin and Ethereum against USDT as well as NEO against BTC and ETH
 
 ### Wildcard
-To tell OctoBot to trade all BTC trading pairs, use the wildcard "*" instead of a list for "pairs":
+To tell OctoBot to trade all BTC trading pairs (with BTC as a quote asset), use the wildcard "*" instead of a list for "pairs":
 ```json
 "crypto-currencies":{
     "Bitcoin": {
