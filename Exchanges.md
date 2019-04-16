@@ -36,12 +36,12 @@ Example with binance :
 |   Exchange    |      REST     |    Websocket  | Internal tests|   Simulable   |   Community tested   |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | :------------------: |
 | Binance | 100%  | 100% | 100% | 100% | yes |
-| Kraken | 20%  | 100% | 0% | 100% | yes |
-| Bitfinex | 30%  | 100% | 0% | 100% | - |
-| Bitmex| 20%  | 100% | 30% | 50% | - |
-| Bitstamp | 10%  | 80% | 0% | 100% | - |
-| Poloniex | 0%  | 100% | 0% | 100% | -|
-| Coinbase Pro| 0%  | 100% | 0% | 100% | -|
+| Kraken | 20%  | 0% | 20% | 100% | yes |
+| Bitfinex | 30%  | 0% | 20% | 100% | - |
+| Bitmex| 20%  | 30% | 20% | 50% | - |
+| Bitstamp | 10%  | 0% | 0% | 100% | - |
+| Poloniex | 0%  | 0% | 0% | 100% | -|
+| Coinbase Pro| 0%  | 0% | 0% | 100% | -|
 | Bittrex | 20%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
 | OKEX | 10%  | 0% | 0% | 100% | - |
