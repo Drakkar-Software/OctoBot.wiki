@@ -16,10 +16,14 @@ When **false** OctoBot will never any create a real trade. This **false** value 
 # Trading settings
 ```
 "trading":{
+  "multi-session-profitability": false,
   "reference-market": "BTC",
   "risk": 0.8
 }
 ```
+
+### Multi-session-profitability
+The **Multi-session-profitability** parameter defines whether or not OctoBot profritability should be reset at each start of the bot. If activated, as long as traded pairs configuration is not changing, the computed profitability will be computed taking the previous OctoBot executions into account. If the trader simulator is activated, it will also not reset its portfolio at each start but will continue from where it stopped in the previous execution. Default is false. 
 
 ### Reference-market
 The **Reference-market** parameter defines which currency OctBot should use as a reference, this reference is used to compute profitability. 
