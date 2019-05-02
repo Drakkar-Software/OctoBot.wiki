@@ -38,10 +38,10 @@ Example with binance :
 | Binance | 100%  | 100% | 100% | 100% | yes |
 | Kucoin | 100%  | 0% | 100% | 100% | yes |
 | Coinbase Pro| 100%  | 0% | 100% | 100% | -|
-| Bitfinex | 70%  | 0% | 50% | 100% | - |
-| Kraken | 20%  | 0% | 20% | 100% | yes |
-| Bittrex | 50%  | 0% | 50% | 100% | -|
-| Bitmex| 20%  | 30% | 20% | 50% | yes |
+| Bitfinex | 75%  | 0% | 50% | 100% | - |
+| Kraken | 75%  | 0% | 20% | 100% | yes |
+| Bittrex | 75%  | 0% | 50% | 100% | -|
+| Bitmex| 75%  | 30% | 20% | 90% | - |
 | Bitstamp | 10%  | 0% | 0% | 100% | - |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
