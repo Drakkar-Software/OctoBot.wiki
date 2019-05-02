@@ -43,9 +43,9 @@ Example with binance :
 | Bittrex | 75%  | 0% | 50% | 100% | -|
 | Bitmex| 75%  | 30% | 20% | 90% | - |
 | Bitstamp | 10%  | 0% | 0% | 100% | - |
+| OKEX | 10%  | 0% | 0% | 100% | - |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
 | Cryptopia| 0%  | 0% | 0% | 100% | -|
-| OKEX | 10%  | 0% | 0% | 100% | - |
 
 **Supported techologies** : 
 
