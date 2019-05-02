@@ -42,6 +42,7 @@ Example with binance :
 | Kraken | 75%  | 0% | 20% | 100% | yes |
 | Bittrex | 75%  | 0% | 50% | 100% | -|
 | Bitmex| 75%  | 30% | 20% | 90% | - |
+| COSS | 75%  | 0% | 0% | 100% | yes |
 | Bitstamp | 10%  | 0% | 0% | 100% | - |
 | OKEX | 10%  | 0% | 0% | 100% | - |
 | Poloniex | 0%  | 0% | 0% | 100% | -|
