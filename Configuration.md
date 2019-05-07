@@ -140,48 +140,11 @@ Please note that any evaluator or strategy that doesn't extend an element in **e
 
 # Specific evaluator configuration
 
-Specific evaluator configuration are the only configuration pieces that are not yet supported by OctBot's web interface. It is currently only possible to edit these manually using a text editor for JSON files. It should however be very rare to have to edit these files.
+Some evaluators and trading modes can be configured.
 
-Evaluators might require a specific configuration to work properly. Evaluator specific configurations are located in the **tentacles/Evaluator/Evaluator_type/config** folder. **Evaluator_type** is the type of the evaluator (ex: **Social**, **TA**, **Strategies**, etc ...)
+If it is the case, configuration is possible through OctoBot's web interface.
 
-Evaluator specific configuration files are named after the name of the evaluator's class (ex: **GoogleTrendStatsEvaluator.json**). Here are examples of configurations of such evaluators:
+![evaluators_config](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/specific_eval_config.jpg)
+This edition interface is generated according to the **NameOfTheRelatedClass_schema.json** file of the evaluator or trading mode to configure.
 
-## GoogleTrendStatsEvaluator
-```json
-{
-  "refresh_rate_seconds" : 86400,
-  "relevant_history_months" : 3
-}
-```
-* **refresh_rate_seconds** is the refresh rate of the evaluation
-* **relevant_history_months** is the number of months to look back to get google trends history (for now works only with 1 or 3)
-
-## RedditForumEvaluator
-```json
-{
-  "subreddits" : {
-    "Bitcoin": ["Bitcoin"],
-    "Ethereum": ["ethereum"],
-    "Neo": ["NEO","Neotrader"]
-  }
-}
-```
-* **subreddits** is the list of subreddits related to a cryptocurrency
-
-## TwitterNewsEvaluator
-```json
-{
-  "accounts" : {
-    "Bitcoin": ["RedditBTC","BTCFoundation"],
-    "Ethereum": ["ethereum","VitalikButerin"],
-    "Neo": ["NEO_Blockchain","NEOnewstoday","NEO_council","neotogas","NEO_DevCon","RedditBTC","neonexchange","dahongfei"]
-  },
-  "hashtags" : {
-    "Bitcoin": ["bitcoin","btc"],
-    "Ethereum": ["Ethereum"],
-    "Neo": ["neo"]
-  }
-}
-```
-* **accounts** is the list of Twitter accounts related to a cryptocurrency: any post from these accounts will have a heavy influance on **TwitterNewsEvaluator**'s evaluation
-* **hashtags** is the list of Twitter hashtags related to a cryptocurrency: any post from these accounts will have a light influance on **TwitterNewsEvaluator**'s evaluation
+It is also possible to manually edit each configuration file using a text editor for JSON. When configurable, each evaluator or trading mode has a **NameOfTheRelatedClass.json** file in the closest config folder.
