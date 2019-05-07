@@ -13,7 +13,7 @@ In **config/config.json**, find this lines:
 Edit this lines and add the exchange(s) you want to use. 
 
 In OctoBot configuration, exchange connection info are encrypted.
-To manually add exchange configuration, you can either add your info directly into your **config.json** file, OctoBot will then take care of the encryption for you.
+To manually add exchange configuration, you can add your info directly into your **config.json** file, OctoBot will then take care of the encryption for you.
 
 If you want to encrypt your exchange keys before starting OctoBot, you can use the following instructions:
 
