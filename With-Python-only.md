@@ -1,6 +1,6 @@
 # Install and use OctoBot with python only (Unix distribution)
 ## Requirements
-* Python3.7.X, Python3.7.X-dev, Python3.7.X-pip packages installed
+* Python3.7.X, Python3.7.X-dev, Python3.7.X-pip, git packages installed
 
 ## Installation
 **First, make sure you have python3.7 and python3.7-dev and python3.7-pip installed on your computer.**
