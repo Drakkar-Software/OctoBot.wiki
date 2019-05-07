@@ -145,6 +145,6 @@ Some evaluators and trading modes can be configured.
 If it is the case, configuration is possible through OctoBot's web interface.
 
 ![evaluators_config](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/specific_eval_config.jpg)
-This edition interface is generated according to the **NameOfTheRelatedClass_schema.json** file of the evaluator or trading mode to configure.
+This edition interface is generated according to the **NameOfTheRelatedClass_schema.json** [json schema](https://json-schema.org/understanding-json-schema/) file of the evaluator or trading mode to configure.
 
 It is also possible to manually edit each configuration file using a text editor for JSON. When configurable, each evaluator or trading mode has a **NameOfTheRelatedClass.json** file in the closest config folder.
