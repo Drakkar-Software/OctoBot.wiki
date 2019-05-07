@@ -1,5 +1,6 @@
 # Exchanges
 ## Automated configuration
+![exchanges](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/exchanges.jpg)
 You can configure OctoBot's exchanges using the [web interface](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface) **configuration** tab.
 
 ## Manual configuration
@@ -11,25 +12,37 @@ In **config/config.json**, find this lines:
 ```
 Edit this lines and add the exchange(s) you want to use. 
 
-If you are manually adding exchanges in you **config.json** file, you need to **encrypt your exchange keys**, to do this [start the bot](https://github.com/Drakkar-Software/OctoBot/wiki/Usage#start-the-bot) with option **--encrypter** like below :
+In OctoBot configuration, exchange connection info are encrypted.
+To manually add exchange configuration, you can either add your info directly into your **config.json** file, OctoBot will then take care of the encryption for you.
+
+If you want to encrypt your exchange keys before starting OctoBot, you can use the following instructions:
+
+[start the bot](https://github.com/Drakkar-Software/OctoBot/wiki/Usage#start-the-bot) with option **--encrypter** like below :
 ```bash
 python start.py --encrypter
 ```
 
 And copy and paste your api-key and api-secret to your configuration file (see example below).
 
-Example with binance :
+
+Example with Binance and Coinbase Pro :
 ```
 "exchanges": {
     "binance": {
         "api-key": "YOUR_BINANCE_API_KEY_ENCRYPTED",
         "api-secret": "YOUR_BINANCE_API_SECRET_ENCRYPTED",
         "web-socket": true
+    },
+    "coinbasepro": {
+        "api-key": "YOUR_EXCHANGE_API_KEY_ENCRYPTED",
+        "api-secret": "YOUR_EXCHANGE_API_SECRET_ENCRYPTED",
+        "api-password": "YOUR_EXCHANGE_API_SECRET_ENCRYPTED"
     }
   },
 ```
 * ***api-key*** is your exchange account API key
 * ***api-secret*** is your exchange account API secret
+* ***api-password*** is your exchange account API password if this exchange is requiring a password. Leave empty otherwise
 * ***web-socket*** is a setting telling OctoBot wether or not to try to use websockets interfaces (websockets are used to get close to real-time data update but it's using more bandwidth). Moreover, RealTime evaluators are much better with websockets enabled.
 
 ## Octobot officially supported exchanges
