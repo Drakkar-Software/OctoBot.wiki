@@ -1,7 +1,7 @@
 # Update OctoBot with python only when using OctoBot code directly from dev branch
 
 ## Requirements
-* **Python3.7.X**, **git** and an installed and **functionnal OctoBot setup** clonned from [OctoBot github repository](https://github.com/Drakkar-Software/OctoBot)
+* **Python3.7.X**, **git** and an installed and **functional OctoBot setup** cloned from [OctoBot github repository](https://github.com/Drakkar-Software/OctoBot)
 
 ## Linux
 ```bash
