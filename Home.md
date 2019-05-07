@@ -5,6 +5,8 @@
    * [With Python Only](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only)
    * [Developers](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation)
    * [Troubleshoot](https://github.com/Drakkar-Software/OctoBot/wiki/Installation-Troubleshoot)
+### [Manual update](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
+   * [With Python Only](https://github.com/Drakkar-Software/OctoBot/wiki/Update-OctoBot-with-pure-Python-version)
 ### [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
 ### [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
 ### [Usage](https://github.com/Drakkar-Software/OctoBot/wiki/Usage)
