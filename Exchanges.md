@@ -1,5 +1,9 @@
 # Exchanges
-## Automated configuration
+## Web interface configuration
+
+Octobot reads trading data (prices, volumes, trades, etc) from exchanges. At least one exchange is required for OctoBot to perform trades. In [simulation mode](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#simulator), exchange API keys configuration is not necessary.
+
+
 ![exchanges](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/exchanges.jpg)
 You can configure OctoBot's exchanges using the [web interface](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface) **configuration** tab.
 
