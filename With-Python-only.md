@@ -10,13 +10,12 @@ Clone the OctoBot repository
 $ git clone https://github.com/Drakkar-Software/OctoBot
 ```
 
-
 Install python packages :
 ```bash
 $ cd OctoBot
 $ cp ./config/default_config.json ./config.json
-$ pip3 install -r pre_requirements.txt
-$ pip3 install -r requirements.txt
+$ python3 -m pip install -r pre_requirements.txt
+$ python3 -m pip install -r requirements.txt
 $ python3 start.py -p install all
 ```
 
@@ -25,3 +24,6 @@ The following command replaces _OctoBot Launcher_:
 ```
 $ python3 start.py
 ```
+
+## Python3
+There **python3** is refering to your **Python3.7.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.7, etc: it depends on your environment).
