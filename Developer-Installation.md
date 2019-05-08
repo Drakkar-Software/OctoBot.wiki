@@ -26,11 +26,11 @@ You can use **linux_installer.sh** in *OctoBot/docs/install* or manually install
 ```bash
 cd OctoBot
 cp ./config/default_config.json ./config.json
-pip3 install -r pre_requirements.txt
-pip3 install -r requirements.txt
+python3 -m pip install -r pre_requirements.txt
+python3 -m pip install -r requirements.txt
 python3 start.py -p install all
 ```
-*Here python3 and pip3 refer to the 3.7 version of each, you might need to adapt the syntax on your computer.*
+There **python3** is refering to your **Python3.7.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.7, etc: it depends on your environment).
 #### Raspberry
 Use the following shell to install libs requirements
 ```bash
