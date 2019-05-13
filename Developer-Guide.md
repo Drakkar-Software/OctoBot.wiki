@@ -1,6 +1,6 @@
 # Developer
 ## General
-To install in development tentacles and handle additionnal errors you can use the configuration key `"DEV_MODE": true`.
+To install in development tentacles and handle additionnal errors you can use the configuration key `"DEV-MODE": true`.
 ## Octobot developer
 ### Environment setup
 The following command installs OctoBot's development requirements : 
