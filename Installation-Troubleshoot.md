@@ -1,7 +1,7 @@
 # Troubleshoot
 ## Windows
 ### OctoBot freeze
-When running OctoBot on Windows, clicking into the OctoBot terminal (Powershell or Cmd) can freeze the log output and therefore OctoBot execution that will wait for the log to be published to continue.
+When running OctoBot on Windows, clicking into the OctoBot terminal (Powershell or Cmd) can freeze the log output and therefore freeze OctoBot execution (OctoBot will be waiting for the log to be published to continue).
 
 To fix this issue, untick the "QuickEdit Mode" in your terminal properties and restart it.
 
