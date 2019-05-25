@@ -3,6 +3,11 @@
 ### OctoBot freeze
 When running OctoBot on Windows, clicking into the OctoBot terminal (Powershell or Cmd) can freeze the log output and therefore OctoBot execution that will wait for the log to be published to continue.
 To avoid that, untick the "QuickEdit Mode" in your terminal properties and restart it.
+
+![Powershell](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/powerShellEditMode.jpg)
+![Cmd](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/cmdQuickEdit.jpg)
+
+To open the properties menu, right click on the terminal window header and select "properties".
 ### Installation
 * During *pip install -r requirements.txt* --> **Failed to install Twisted** : <br>
 1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
