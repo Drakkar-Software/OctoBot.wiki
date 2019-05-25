@@ -1,5 +1,9 @@
 # Troubleshoot
 ## Windows
+### OctoBot freeze
+When running OctoBot on Windows, clicking into the OctoBot terminal (Powershell or Cmd) can freeze the log output and therefore OctoBot execution that will wait for the log to be published to continue.
+To avoid that, untick the "QuickEdit Mode" in your terminal properties and restart it.
+### Installation
 * During *pip install -r requirements.txt* --> **Failed to install Twisted** : <br>
 1. Download Twisted compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
 2. `python -m pip install Twisted-17.XXXXXX.whl `<br>
