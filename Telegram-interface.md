@@ -12,6 +12,8 @@ OctoBot uses the Telegram interface to comunicate. With this interface, OctoBot 
 
 And much more.
 
+To know the full command list, enter the **/help** commad
+
 # Telegram service configuration
 
 ## Create your bot
