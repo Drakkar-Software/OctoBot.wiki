@@ -19,11 +19,16 @@ Add `-d` after `docker run`.
 Add `--name MyUltimateOctobot` after `docker run`.
 
 It will be easier to find your bot when you using `docker ps`.
-### With attachment
+### With attachment available
 Add `-it` after `docker run`.
 
 And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
 
+### With local computer interface
+Add `-p 5001:80` after `docker run`.
+
+### With bridged network
+...
 
 ## Running Octobot with all options
 ```
