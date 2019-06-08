@@ -27,9 +27,6 @@ And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
 ### Share web interface on local network
 Add `--network host` after `docker run`.
 
-### With bridged network
-...
-
 ## Running Octobot with all options
 ```
 touch config.json && docker run -it -d --name MyUltimateOctobot -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
