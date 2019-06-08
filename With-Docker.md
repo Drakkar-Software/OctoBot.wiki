@@ -25,7 +25,7 @@ Add `-it` after `docker run`.
 And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
 
 ### Share web interface on local network
-Add `--network host` after `docker run`.
+Add `--network host` after `docker run`. (by GBY)
 
 ## Running Octobot with all options
 ```
