@@ -25,7 +25,7 @@ Add `-it` after `docker run`.
 And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
 
 ### With local computer interface
-Add `-p 5001:80` after `docker run`.
+Add `-p 80:5001` after `docker run`.
 
 ### With bridged network
 ...
