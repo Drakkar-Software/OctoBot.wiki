@@ -9,6 +9,8 @@ w32tm /query /status
 ```
 Code from [serverfault.com](https://serverfault.com/questions/294787/how-do-i-force-sync-the-time-on-windows-workstation-or-server)
 
+Another solution found by @alpi on discord channel : [timesynctool.com](http://www.timesynctool.com)
+
 ## Linux
 ```
 sudo service ntp stop
