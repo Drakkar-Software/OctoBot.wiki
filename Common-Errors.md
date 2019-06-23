@@ -1,0 +1,18 @@
+# Time synchronization problems
+## Windows
+Open an administrator terminal
+```
+net stop w32time
+net start w32time
+w32tm /resync
+w32tm /query /status
+```
+Code from [serverfault.com](https://serverfault.com/questions/294787/how-do-i-force-sync-the-time-on-windows-workstation-or-server)
+
+## Linux
+```
+sudo service ntp stop
+sudo ntpd -gq
+sudo service ntp start
+```
+Code from [askubuntu.com](https://askubuntu.com/questions/254826/how-to-force-a-clock-update-using-ntp#256004).
