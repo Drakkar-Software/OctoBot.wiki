@@ -12,6 +12,7 @@ Code from [serverfault.com](https://serverfault.com/questions/294787/how-do-i-fo
 Another solution found by @alpi on discord channel : [timesynctool.com](http://www.timesynctool.com)
 
 ## Linux
+- Debian / Ubuntu :
 ```
 sudo service ntp stop
 sudo ntpd -gq
