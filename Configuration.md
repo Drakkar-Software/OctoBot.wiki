@@ -62,7 +62,7 @@ To tell OctoBot to trade all BTC trading pairs (with BTC as a quote asset), use 
 ```json
 "crypto-currencies":{
     "Bitcoin": {
-      "pairs": "*",
+      "pairs": ["*"],
       "quote": "BTC"
     }
  },
