@@ -32,10 +32,10 @@ python3 start.py -p install all
 ```
 There **python3** is refering to your **Python3.7.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.7, etc: it depends on your environment).
 #### Raspberry
-Use the following shell to install libs requirements
+On Raspberry, you might need to use the following script to install Python3 libs requirements
 ```bash
 bash ./docs/install/raspberry-pre-install.sh
 ```
-Then proceed to the [Linux installation](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation#linux).
+Then you can proceed to the [Linux installation](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation#linux).
 
 Note that python3.7 might be available under the name **python3.7** after this installation.
