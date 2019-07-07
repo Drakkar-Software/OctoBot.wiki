@@ -36,4 +36,5 @@ Use the following shell to install libs requirements
 ```bash
 bash ./docs/install/raspberry-pre-install.sh
 ```
+Then you proceed to the [Linux installation](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation#linux)
 Note that python3.7 might be available under the name **python3.7** after this installation.
