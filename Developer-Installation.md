@@ -32,7 +32,7 @@ python3 start.py -p install all
 ```
 There **python3** is refering to your **Python3.7.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.7, etc: it depends on your environment).
 #### Raspberry
-On Raspberry, you might need to use the following script to install Python3 libs requirements
+On Raspberry, you might need to use the following script to install Python3 libs requirements.
 ```bash
 bash ./docs/install/raspberry-pre-install.sh
 ```
