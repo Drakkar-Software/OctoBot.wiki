@@ -71,3 +71,7 @@ To disable it:
 * enter ```Disable```
 
 Your OctoBot is now able to read any group message.
+
+## Troubleshooting
+
+```Chat not found``` If OctoBot is producing this you get this error, it means that your [chat-id](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface#chat-id) is not set correctly. With an incorrect chat-id, OctoBot is able to read and reply commands but can't push messages by itself.
