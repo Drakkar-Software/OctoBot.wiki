@@ -5,7 +5,7 @@ OctoBot uses the Discord interface to post alerts in a discord chat.
 
 # Discord service configuration
 
-Add in **config/config.json** in the services key :
+Add in **user/config.json** in the services key :
 ```json
 "discord": {
        "token": "YOUR_BOT_TOKEN",
