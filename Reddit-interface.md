@@ -3,7 +3,7 @@ OctoBot uses the Reddit interface to monitor reddit posts from subreddits given 
 
 # Reddit service configuration
 
-Add in **config/config.json** in the services key :
+Add in **user/config.json** in the services key :
 ```json
 "reddit": {
        "client-id": "YOUR_CLIENT_ID",
