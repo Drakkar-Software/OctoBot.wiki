@@ -20,7 +20,7 @@ To know the full command list, use the **/help** command
 See tutorial on [telegram website](https://core.telegram.org/bots#6-botfather)
 
 ## Configuration
-Add in **config.json** in the services key :
+Add in **user/config.json** in the services key :
 ```json
 "telegram": {
        "chat-id": "YOUR_CHAT_ID",
