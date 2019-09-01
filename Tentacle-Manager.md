@@ -26,7 +26,7 @@ If you want to modify or disable some of them [see this wiki page](https://githu
 Got to the **Tentacles** section on the navigation bar, then go to **INSTALL TENTACLES PACKAGES** and register the address (local or url) of the wanted tentacles packages. This will automatically install the package in your OctoBot.
 
 ### Manualy
-If you want to use a personal package or repository just add in your *config.json* file : 
+If you want to use a personal package or repository just add in your *user/config.json* file : 
 ```
 "tentacles-packages": [
     "URL OR LOCAL PATH TO AN OCTOBOT TENTACLE PACKAGE"
