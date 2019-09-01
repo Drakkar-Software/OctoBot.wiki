@@ -6,7 +6,7 @@ When notifications are enabled, OctoBot will create notifications on all the giv
 Different types of notifications are available, it is possible to use any of them, or even all of them.
 
 ## Types of notifications
-Open your **config/config.json** file and edit this configuration : 
+Open your **user/config.json** file and edit this configuration : 
 ```json
 "notification":{
   "global-info": true,
@@ -26,33 +26,33 @@ example:
 "notification-type": ["TelegramService", "WebService"]
 ```
 ### By Mail
-Open your **config/config.json** file and enter the notification type value **GmailService** : 
+Open your **user/config.json** file and enter the notification type value **GmailService** : 
 ```json
 "notification-type": ["GmailService"]
 ```
 ### On Discord
-Open your **config/config.json** file and enter the notification type value **DiscordService** : 
+Open your **user/config.json** file and enter the notification type value **DiscordService** : 
 ```json
 "notification-type": ["DiscordService"]
 ```
 Discord notifications use the Discord service. [See Discord service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Discord-Interface)
 
 ### On Twitter
-Open your **config/config.json** file and set the notification type value **TwitterService** : 
+Open your **user/config.json** file and set the notification type value **TwitterService** : 
 ```json
 "notification-type": ["TwitterService"]
 ```
 Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
 
 ### On Telegram
-Open your **config/config.json** file and set the notification type value **TelegramService** : 
+Open your **user/config.json** file and set the notification type value **TelegramService** : 
 ```json
 "notification-type": ["TelegramService"]
 ```
 Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
 
 ### On Web Interface
-Open your **config/config.json** file and set the notification type value **WebService** : 
+Open your **user/config.json** file and set the notification type value **WebService** : 
 ```json
 "notification-type": ["WebService"]
 ```
