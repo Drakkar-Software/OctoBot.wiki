@@ -6,7 +6,7 @@ OctoBot uses the Twitter interface for the following purposes:
 
 # Twitter service configuration
 
-Add in **config/config.json** in the services key :
+Add in **user/config.json** in the services key :
 ```json
 "twitter": {
        "api-key": "YOUR_TWITTER_API_KEY",
