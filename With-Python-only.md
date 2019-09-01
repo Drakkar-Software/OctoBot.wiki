@@ -13,7 +13,6 @@ $ git clone https://github.com/Drakkar-Software/OctoBot
 Install python packages :
 ```bash
 $ cd OctoBot
-$ cp ./config/default_config.json ./config.json
 $ python3 -m pip install -r pre_requirements.txt
 $ python3 -m pip install -r requirements.txt
 $ python3 start.py -p install all
