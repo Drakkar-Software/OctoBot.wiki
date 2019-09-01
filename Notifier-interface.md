@@ -4,7 +4,7 @@ OctoBot uses the ['notifiers'](https://github.com/notifiers/notifiers) library i
 
 # Gmail service configuration
 
-Add in config/config.json in the services key :
+Add in user/config.json in the services key :
 ```json
 "gmail": {
        "user": "YOUR_GMAIL_USERNAME",
