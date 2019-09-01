@@ -11,7 +11,7 @@ docker pull drakkarsoftware/octobot:latest
 ```
 ## Running Octobot image
 ```
-touch config.json && docker run -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
+touch config.json && docker run -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
 ```
 ### Running detached (in background)
 Add `-d` after `docker run`.
