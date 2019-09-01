@@ -1,5 +1,5 @@
 OctoBot configuration is located in two files:
-* **config.json** is the global configuration file, mostly used to setup the bot exchanges credentials, cryptocurrency pairs, interfaces and the trading risk
+* **user/config.json** is the global configuration file, mostly used to setup the bot exchanges credentials, cryptocurrency pairs, interfaces and the trading risk
 * **tentacles/Evaluator/evaluator_config.json** defines the evaluators and strategies toolkit that the bot is allowed to use. This file is automatically pre-filled when [installing tentacles](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) with OctoBot and when using the configuration web interface.
 * **tentacles/Trading/trading_config.json** defines the trade mode that the bot will use. This file is automatically pre-filled when [installing tentacles](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager) with OctoBot and when using the configuration web interface.
 
@@ -10,13 +10,13 @@ ERROR    root <class 'Exception'>: Error when load config
 This will appear when a configuration file is not a json valid file.
 # Global configuration
 
-**config.json** is the technical configuration file of OctoBot, an example is available in **config/default_config.json**. 
+**user/config.json** is the technical configuration file of OctoBot, an example is available in **config/default_config.json**. 
 
-To start with OctoBot, use **default_config.json** as an example for your **config.json** (copy **default_config.json** into OctoBot's **root folder** and rename the copy into **config.json**). This operation is automatically done when using [OctoBot's installation procedure](https://github.com/Drakkar-Software/OctoBot/wiki/Installation#instructions).
+To start with OctoBot, use **default_config.json** as an example for your **user/config.json** (copy **default_config.json** into OctoBot's **root folder/user** and rename the copy into **config.json**). This operation is automatically done when using [OctoBot's installation procedure](https://github.com/Drakkar-Software/OctoBot/wiki/Installation#instructions).
 
 ## Exchanges
 ![exchanges](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/exchanges.jpg)
-Once you have your own **config.json** file, to start using OctoBot, you will just need to add your exchange credentials. 
+Once you have your own **user/config.json** file, to start using OctoBot, you will just need to add your exchange credentials. 
 ```json
 "exchanges": {
     "EXCHANGE_NAME": {
@@ -31,7 +31,7 @@ Once you have your own **config.json** file, to start using OctoBot, you will ju
 ## CryptoCurrencies
 ![currencies](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/currencies.jpg)
 
-OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto-currencies** section in **config.json**.
+OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto-currencies** section in **user/config.json**.
 
 Examples:
 ```json
@@ -73,7 +73,7 @@ A "quote" is required to specify the name of the currency to trade with.
 
 ![services](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/services.jpg)
 
-Interfaces are all defined in **config.json** in the **services** section.
+Interfaces are all defined in **user/config.json** in the **services** section.
 
 [Here are the details on how to setup OctoBot's interfaces.](https://github.com/Drakkar-Software/OctoBot/wiki/Interfaces)
 
