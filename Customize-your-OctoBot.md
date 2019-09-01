@@ -71,7 +71,7 @@ There are 3 ways to install a tentacle without web interface:
 Simply add your tentacle package and press **register and install**
 ### Automated installation
 To install tentacles via an **OctoBot tentacles package**, 2 steps only:
-1. Add the url to a GitHub repository containing the tentacles package (or the local path to the package) in **config.json** inside the **"tentacles-packages"** part.
+1. Add the url to a GitHub repository containing the tentacles package (or the local path to the package) in **user/config.json** inside the **"tentacles-packages"** part.
 ```json
 "tentacles-packages": [
     "C:/Users/JohnSmith/TradingBots/Advanced-Trading-Tentacles-Package"
