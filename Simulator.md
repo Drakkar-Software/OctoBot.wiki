@@ -4,11 +4,11 @@ OctoBot can be used in a simulation mode. In this mode, whether there is a real 
 
 ![trading](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/trading.jpg)
 
-The only difference with a real trader is in the available portfolio that is to be set in the **config/config.json** file. This portfolio will be managed by OctoBot and simulated orders will be using these available cryptocurrencies as a basis. The trader simulator will use the exchanges' last trades to figure out if the current orders would have been filled or not. If they would have been filled, the current simulated portfolio is updated accordingly
+The only difference with a real trader is in the available portfolio that is to be set in the **user/config.json** file. This portfolio will be managed by OctoBot and simulated orders will be using these available cryptocurrencies as a basis. The trader simulator will use the exchanges' last trades to figure out if the current orders would have been filled or not. If they would have been filled, the current simulated portfolio is updated accordingly
 
 ## Setup the trader_simulator
 
-Create in **config/config.json** the trader_simulator key :
+Create in **user/config.json** the trader_simulator key :
 ```json
 "trader-simulator":{
   "enabled": true,
