@@ -29,5 +29,5 @@ Add `--network host` after `docker run`.
 
 ## Running Octobot with all options
 ```
-touch config.json && docker run -it -d --name MyUltimateOctobot -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
+docker run -it -d --name MyUltimateOctobot --network host -v $(pwd)/config.json:/bot/octobot/config.json -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
 ```
