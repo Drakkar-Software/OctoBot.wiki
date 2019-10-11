@@ -26,7 +26,7 @@ Create in **user/config.json** the trader_simulator key :
 Set **enabled** to true to start a trader simulator when starting OctoBot. A trader simulator can be running with a real trader in a single OctoBot, the only difference between them will be the amount of available cryptocurrencies.
 
 ### Fees
-Fees in % to be deducted at simulated orders completion.
+Fees in % to be deducted at simulated orders completion in backtesting.
 
 ### Starting portfolio
 This is the imaginary portfolio given to the trader simulator to create its orders with. It can contain any amount of any cryptocurrency. If these cryptocurrencies are in the **crypto-currencies** configuration, they will be traded as if they were from a real portfolio.
