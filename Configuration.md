@@ -31,7 +31,10 @@ Once you have your own **user/config.json** file, to start using OctoBot, you wi
 ## CryptoCurrencies
 ![currencies](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/currencies.jpg)
 
-OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto-currencies** section in **user/config.json**.
+OctoBot will trade all the cryptocurrencies listed in its configuration. To tell which cryptocurrencies to trade, add the currency in the **crypto-currencies** section in **user/config.json**. 
+
+
+In order to keep OctoBot working at its full potential, we recommend to trade between 1 and 5 different assets not to use more than 10 to 15 different assets at the same time, depending on the size of your available funds. 
 
 Examples:
 ```json
