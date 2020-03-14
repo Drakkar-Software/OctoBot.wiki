@@ -18,4 +18,6 @@ sudo service ntp stop
 sudo ntpd -gq
 sudo service ntp start
 ```
+Requires `ntp` package installation `sudo apt-get install ntp`.
+
 Code from [askubuntu.com](https://askubuntu.com/questions/254826/how-to-force-a-clock-update-using-ntp#256004).
