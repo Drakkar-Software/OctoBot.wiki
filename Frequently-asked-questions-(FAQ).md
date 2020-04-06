@@ -7,4 +7,6 @@ The most common case of signals without created orders is when there is **not en
 
 Example: not enough **USD** to buy BTC for a BTC/**USD** **buy** signal.
 
+Note: In trading simulator and backtesting modes, OctoBot uses a simulated portfolio called ```"starting-portfolio"``` that is defined in the [trading simulator configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#setup-the-trader_simulator).
+
 ## 
