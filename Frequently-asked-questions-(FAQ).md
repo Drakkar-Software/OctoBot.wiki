@@ -9,4 +9,5 @@ Example: not enough **USD** to buy BTC for a BTC/**USD** **buy** signal.
 
 Note: In trading simulator and backtesting modes, OctoBot uses a simulated portfolio called ```"starting-portfolio"``` that is defined in the [trading simulator configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#setup-the-trader_simulator).
 
-## 
+## How is profitability computed ?
+Please have a look on the [profitabily wiki page](https://github.com/Drakkar-Software/OctoBot/wiki/Understanding-profitability)
