@@ -14,6 +14,7 @@
    * [Exchanges](https://github.com/Drakkar-Software/OctoBot/wiki/Exchanges)
    * [Notifications](https://github.com/Drakkar-Software/OctoBot/wiki/Notifications)
    * [Understanding profitability](https://github.com/Drakkar-Software/OctoBot/wiki/Understanding-profitability)
+   * [Frequently asked questions](https://github.com/Drakkar-Software/OctoBot/wiki/Frequently-asked-questions-(FAQ))
 ### [Interfaces](https://github.com/Drakkar-Software/OctoBot/wiki/Interfaces)
    * [Discord interface](https://github.com/Drakkar-Software/OctoBot/wiki/Discord-interface)
    * [Notifier interface](https://github.com/Drakkar-Software/OctoBot/wiki/Notifier-interface)
