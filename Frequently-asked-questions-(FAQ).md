@@ -13,9 +13,16 @@ Note: In trading simulator and backtesting modes, OctoBot uses a simulated portf
 Please have a look on the [profitabily wiki page](https://github.com/Drakkar-Software/OctoBot/wiki/Understanding-profitability)
 
 ## How to change the backtesting starting portfolio ?
-Each backtesting run is using the [simulator's starting portfolio](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#starting-portfolio) as a base. 
+Each backtesting run is using the [simulator's starting portfolio](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#starting-portfolio) as a base.
+
+Note: In 0.3.X, when the reference market is changed during a backtesting, its value will always be 10000. This changes in 0.4.X where it takes the value in starting portfolio.
 
 ## Why is my reference market changing in backtesting ?
 The reference market is automatically switched to the base of the traded pair in backtesting to compute more accurate profitability.
 
 Example: a backtesting on ETH/BNB would make BNB the temporary reference market for this backtesting.
+
+## Why is there no currency in the configuration currency list ?
+This is an issue with the 0.3.8 and previous versions due to coinmarketcap.com recent changes in their API. It is also the reason of the ```ERROR    WebConfigurationModel Failed to get currencies list from coinmarketcap : 'data'``` error log.
+
+This is fixed in in the current dev version (when [running from python](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only) and will be included in 0.3.9.
