@@ -25,4 +25,4 @@ Example: a backtesting on ETH/BNB would make BNB the temporary reference market 
 ## Why is there no currency in the configuration currency list ?
 This is an issue with the 0.3.8 and previous versions due to coinmarketcap.com recent changes in their API. It is also the reason of the ```ERROR    WebConfigurationModel Failed to get currencies list from coinmarketcap : 'data'``` error log.
 
-This is fixed in in the current dev version (when [running from python](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only) and will be included in 0.3.9.
+The issue is fixed in in the current dev version (when [running from python](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only) and will be included in 0.3.9.
