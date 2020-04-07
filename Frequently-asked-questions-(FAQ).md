@@ -11,3 +11,11 @@ Note: In trading simulator and backtesting modes, OctoBot uses a simulated portf
 
 ## How is profitability computed ?
 Please have a look on the [profitabily wiki page](https://github.com/Drakkar-Software/OctoBot/wiki/Understanding-profitability)
+
+## How to change the backtesting starting portfolio ?
+Each backtesting run is using the [simulator's starting portfolio](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#starting-portfolio) as a base. 
+
+## Why is my reference market changing in backtesting ?
+The reference market is automatically switched to the base of the traded pair in backtesting to compute more accurate profitability.
+
+Example: a backtesting on ETH/BNB would make BNB the temporary reference market for this backtesting.
