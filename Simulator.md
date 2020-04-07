@@ -31,7 +31,7 @@ Fees in % to be deducted at simulated orders completion in backtesting.
 ### Starting portfolio
 This is the imaginary portfolio given to the trader simulator to create its orders with. It can contain any amount of any cryptocurrency. If these cryptocurrencies are in the **crypto-currencies** configuration, they will be traded as if they were from a real portfolio.
 
-The starting portfolio is also used for backtesting.
+The starting portfolio is also **used for backtesting**.
 
 This portfolio is reset at each start of the bot unless [Multi-session-profitability](https://github.com/Drakkar-Software/OctoBot/wiki/Trader#multi-session-profitability) parameter is activated.
 
