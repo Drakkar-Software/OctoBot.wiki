@@ -20,7 +20,7 @@ Note: In 0.3.X, when the reference market is changed during a backtesting, its v
 ## Why is my reference market changing in backtesting ?
 The reference market is automatically switched to the base of the traded pair in backtesting to compute more accurate profitability.
 
-Example: a backtesting on ETH/BNB would make BNB the temporary reference market for this backtesting.
+Example: a backtesting on ETH/**BNB** would make **BNB** the temporary reference market for this backtesting.
 
 ## Why is there no currency in the configuration currency list ?
 This is an issue with the 0.3.8 and previous versions due to coinmarketcap.com recent changes in their API. It is also the reason of the ```ERROR    WebConfigurationModel Failed to get currencies list from coinmarketcap : 'data'``` error log.
