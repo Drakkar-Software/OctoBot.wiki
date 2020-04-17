@@ -26,3 +26,6 @@ Example: a backtesting on ETH/**BNB** would make **BNB** the temporary reference
 This is an issue with the 0.3.8 and previous versions due to coinmarketcap.com recent changes in their API. It is also the reason of the ```ERROR    WebConfigurationModel Failed to get currencies list from coinmarketcap : 'data'``` error log.
 
 The issue is fixed in in the current dev version (when [running from python](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only)) and will be included in 0.3.9.
+
+## How much of my exchange funds will be traded by OctoBot ?
+For now, OctoBot uses all the available funds to trade. Therefore it's possible that 100% of the exchange funds on an account will be traded.
