@@ -29,3 +29,9 @@ The issue is fixed in in the current dev version (when [running from python](htt
 
 ## How much of my exchange funds will be traded by OctoBot ?
 For now, OctoBot uses all the available funds to trade. Therefore it's possible that 100% of the exchange funds on an account will be traded.
+
+## How to follow my OctoBot's trading activity ?
+When your OctoBot places an order or has a order that is filled, it will appear on the web interface.
+The web interface displays the list of open orders and the list of filled orders.
+
+You can also receive Telegram, Twitter and soon Discord notifications on orders placement and trades. 
