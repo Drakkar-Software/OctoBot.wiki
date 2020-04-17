@@ -30,6 +30,11 @@ The issue is fixed in in the current dev version (when [running from python](htt
 ## How much of my exchange funds will be traded by OctoBot ?
 For now, OctoBot uses all the available funds to trade. Therefore it's possible that 100% of the exchange funds on an account will be traded.
 
+## How often will my OctoBot trade ?
+It can be once in a week or 5 times a minute, this depends on the strategy your OctoBot is using. 
+
+For example: when using the default settings, the simple mixed strategy evaluator is using the 1 hour timeframe as the shortest one. Since it's a technical evaluator based strategy, it will update every hour. In this setup, your OctoBot will create new trades every hour it sees an opportunity. There might be hours with no opportunity and no order creation.
+
 ## How to follow my OctoBot's trading activity ?
 When your OctoBot places an order or has a order that is filled, it will appear on the web interface.
 The web interface displays the list of open orders and the list of filled orders.
