@@ -18,6 +18,8 @@ For example: when using the default settings, the simple mixed strategy evaluato
 When your OctoBot places an order or has a order that is filled, it will appear on the web interface.
 The web interface displays the list of open orders and the list of filled orders.
 
+You can also receive Telegram, Twitter and soon Discord notifications on orders placement and trades. 
+
 ## Why is there no currency in the configuration currency list ?
 This is an issue with the 0.3.8 and previous versions due to coinmarketcap.com recent changes in their API. It is also the reason of the ```ERROR    WebConfigurationModel Failed to get currencies list from coinmarketcap : 'data'``` error log.
 
@@ -37,5 +39,3 @@ Example: a backtesting on ETH/**BNB** would make **BNB** the temporary reference
 
 ## How much of my exchange funds will be traded by OctoBot ?
 For now, OctoBot uses all the available funds to trade. Therefore it's possible that 100% of the exchange funds on an account will be traded.
-
-You can also receive Telegram, Twitter and soon Discord notifications on orders placement and trades. 
