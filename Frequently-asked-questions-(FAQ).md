@@ -20,13 +20,6 @@ The web interface displays the list of open orders and the list of filled orders
 
 You can also receive Telegram, Twitter and soon Discord notifications on orders placement and trades. 
 
-## Why is there no currency in the configuration currency list ?
-This is an issue with the 0.3.8 and previous versions due to coinmarketcap.com recent changes in their API. It is also the reason of the ```ERROR    WebConfigurationModel Failed to get currencies list from coinmarketcap : 'data'``` error log.
-
-The issue is fixed in in the current dev version (when [running from python](https://github.com/Drakkar-Software/OctoBot/wiki/With-Python-only)) and will be included in 0.3.9.
-## How is profitability computed ?
-Please have a look on the [profitabily wiki page](https://github.com/Drakkar-Software/OctoBot/wiki/Understanding-profitability)
-
 ## How to change the backtesting starting portfolio ?
 Each backtesting run is using the [simulator's starting portfolio](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#starting-portfolio) as a base.
 
