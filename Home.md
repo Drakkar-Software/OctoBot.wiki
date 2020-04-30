@@ -22,6 +22,8 @@
    * [Telegram interface](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
    * [Twitter interface](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
    * [Web interface](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface)
+### [Webhooks](https://github.com/Drakkar-Software/OctoBot/wiki/Webhooks)
+   * [TradingView webhook](https://github.com/Drakkar-Software/OctoBot/wiki/TradingView-webhook)
 ### [Advanced usage](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
 * [Customize your OctoBot](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
 * [Backtesting and strategy optimization](https://github.com/Drakkar-Software/OctoBot/wiki/Backtesting-and-strategy-optimization)
