@@ -97,6 +97,8 @@ Only 2 steps are necessary to install a new tentacle:
 ```python
 from .file_containing_new_implementation_name import *
 ```
+3. Add the class of your evaluator into your ```tentacles/Evaluator/evaluator_config.json``` or ```tentacles/Trading/trading_config.json``` file (depending on the type of tentacle) alongside the others. This will allow OctoBot to see it.
+
 Examples with the tentacles created in the **Module creation** section:
 
 1. **TwitterNewsEvaluator** 
