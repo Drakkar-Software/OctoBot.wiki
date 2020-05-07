@@ -99,7 +99,7 @@ from .file_containing_new_implementation_name import *
 ```
 3. Add the class of your evaluator into your ```tentacles/Evaluator/evaluator_config.json``` or ```tentacles/Trading/trading_config.json``` file (depending on the type of tentacle) alongside the others. This will allow OctoBot to see it.
 
-Examples with the tentacles created in the **Module creation** section:
+Examples with the tentacles created in the **Tentacle customization** section:
 
 1. **TwitterNewsEvaluator** 
 * Store the tentacle file: ```advanced_twitter_news_evaluator.py``` in ```tentacles/Evaluator/Social/Advanced```
