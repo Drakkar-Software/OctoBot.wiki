@@ -19,36 +19,28 @@ docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -
 ```
 For raspberry image
 ```
-docker run -it -d --name OctobotPi -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
+docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
 
 ### How to look at OctoBot logs ?
 ```
 docker logs Octobot -f
 ```
-For raspberry image
-```
-docker logs OctobotPi -f
-```
 
 ### How to stop OctoBot ?
 ```
 docker stop Octobot
 ```
-For raspberry image
-```
-docker stop OctobotPi
-```
 
 ### How to restart OctoBot ?
+```
+docker restart Octobot
+```
+
+### How to update OctoBot ?
 ```
 docker stop Octobot
 docker rm Octobot
 ```
-Then use the start command above
-
-For raspberry image
-```
-docker stop OctobotPi
-docker rm OctobotPi
-```
+- Then use the pull command above
+- Then use the start command above
