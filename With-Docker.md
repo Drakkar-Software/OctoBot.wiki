@@ -31,7 +31,7 @@ Add `--network host` after `docker run`.
 ```
 docker run -it -d --name MyUltimateOctobot --network host -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
 ```
-# Running Octobot with docker on raspberry
+## Running Octobot with docker on raspberry
 ```
 docker run -it -d --name OctobotPi -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
