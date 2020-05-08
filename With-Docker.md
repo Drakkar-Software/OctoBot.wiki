@@ -46,6 +46,7 @@ docker stop Octobot
 docker rm Octobot
 ```
 Then use the start command above
+
 For raspberry image
 ```
 docker stop OctobotPi
