@@ -43,4 +43,4 @@ docker stop Octobot
 docker rm Octobot
 ```
 - Then use the pull command above
-- Then use the run command above
+- Then use the [run](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker#running-octobot-image) command above
