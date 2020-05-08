@@ -33,5 +33,5 @@ docker run -it -d --name MyUltimateOctobot --network host -v $(pwd)/user:/bot/oc
 ```
 ## Running Octobot with docker on raspberry
 ```
-docker run -it -d --name OctobotPi -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
+docker run -it -d --name OctobotPi -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
