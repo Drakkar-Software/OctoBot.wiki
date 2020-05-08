@@ -21,21 +21,33 @@ For raspberry image
 ```
 docker run -it -d --name OctobotPi -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
-### Running detached (in background)
-Add `-d` after `docker run`.
-### With a pretty name
-Add `--name MyUltimateOctobot` after `docker run`.
 
-It will be easier to find your bot when you using `docker ps`.
-### With attachment available
-Add `-it` after `docker run`.
-
-And then you can use `docker attach CONTAINER_ID` to see OctoBot's logs.
-
-### Share web interface on local network (by GBY)
-Add `--network host` after `docker run`.
-
-## Running Octobot with all options
+### How to look at OctoBot logs ?
 ```
-docker run -it -d --name MyUltimateOctobot --network host -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
+docker logs Octobot -f
+```
+For raspberry image
+```
+docker logs OctobotPi -f
+```
+
+### How to stop OctoBot ?
+```
+docker stop Octobot
+```
+For raspberry image
+```
+docker stop OctobotPi
+```
+
+### How to restart OctoBot ?
+```
+docker stop Octobot
+docker rm Octobot
+```
+Then use the start command above
+For raspberry image
+```
+docker stop OctobotPi
+docker rm OctobotPi
 ```
