@@ -43,4 +43,4 @@ docker stop Octobot
 docker rm Octobot
 ```
 - Then use the pull command above
-- Then use the start command above
+- Then use the run command above
