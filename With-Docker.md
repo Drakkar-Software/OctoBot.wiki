@@ -9,9 +9,17 @@ docker pull drakkarsoftware/octobot:beta
 ```
 docker pull drakkarsoftware/octobot:latest
 ```
+For raspberry image
+```
+docker pull drakkarsoftware/octobot-pi:latest
+```
 ## Running Octobot image
 ```
-docker run -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
+docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
+```
+For raspberry image
+```
+docker run -it -d --name OctobotPi -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
 ### Running detached (in background)
 Add `-d` after `docker run`.
@@ -30,8 +38,4 @@ Add `--network host` after `docker run`.
 ## Running Octobot with all options
 ```
 docker run -it -d --name MyUltimateOctobot --network host -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
-```
-## Running Octobot with docker on raspberry
-```
-docker run -it -d --name OctobotPi -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
