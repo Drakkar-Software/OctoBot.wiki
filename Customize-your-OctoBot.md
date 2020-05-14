@@ -91,7 +91,7 @@ It is also possible to specify which tentacle(s) to install by naming it(them). 
 python start.py -p install forum_evaluator john_smith_macd_evaluator advanced_twitter_evaluator
 ```
 ### Manual installation
-Only 2 steps are necessary to install a new tentacle:
+Only 3 steps are necessary to install a new tentacle:
 1. Store the tentacle in the ```Advanced``` folder contained in the folder of the basic version of the tentacle
 2. In this ```Advanced``` folder, create or update the ```__init__.py``` file to add the following line:
 ```python
