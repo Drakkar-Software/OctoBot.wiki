@@ -1,0 +1,39 @@
+#OctoBot 0.4
+
+## About OctoBot 0.4
+
+OctoBot 0.4 is a complete rework of OctoBot, while it doesn't change a lot on the appearance (for now), its core engine is completely different.  
+With 0.4, OctoBot uses an asynchronous producer/consumer design. This enables deep optimizations by removing every downtime and therefore taking every signal opportunity as soon as possible without being overwhelmed by information. This is ideal for websocket connexions and using the full potential of any strategy. 
+To go even further on the optimization path, OctoBot is now using [Cython](https://cython.org/) to compile its CPU intensive processes into efficient C code and increase its performances.
+
+
+## What's new on OctoBot 0.4 ?
+
+### High speed trading
+Thanks to its increased performances, OctoBot is now suitable for arbitrage, leverage trading, order book analysis and more. Trading strategies using these concepts will be added in the near future. 
+This is the main feature of this new version and is paving the way to many more trading strategies and possibilities.
+
+### Inifinite customization
+Each and every OctoBot interface is now a tentacle, meaning it can easily be customized and improved. It is also easy to plug a anything into OctoBot (a system getting data from another website, a websocket exchange connexion, an sms command interface, basically anything)
+
+### Improved backtesting
+On starting from 0.4, OctoBot will be able to process backtestings with all of its price based trading strategies as well as multi-exchanges backtestings
+
+### Improved web interface
+OctoBot's web interface now has a much stronger server side, this enabled more reactivity and a smoother user experience
+
+## From Octobot 0.3 to 0.4
+### OctoBot 0.4 installation [Alpha phase]
+To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://github.com/Drakkar-Software/OctoBot-CLI) to install OctoBot 0.4 either using docker or python directly
+
+Another way is to clone [the OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0) and install the requirements via ```pip install --prefer-binary -r requirements.txt```.
+
+> It is strongly advised to install OctoBot in a **virtual env** when installing it from python.
+
+> There is no binary version available yet.
+
+### OctoBot configuration
+OctoBot 0.4 configuration file uses the same format as the 0.3 one and is also located in **user/config.json**. It is possible to use the same as a current OctoBot 0.3.
+
+### OctoBot tentacles
+OctoBot will automatically download the 0.4 version of its tentacles during the first launch. Every existing official 0.3 tentacle has an equivalent in 0.4 with similar configuration options. Some tentacles are now much more custommizable.
