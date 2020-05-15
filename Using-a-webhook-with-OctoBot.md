@@ -11,6 +11,7 @@ In order to be able to receive the webhook's message, OctoBot has to expose an A
 3. Activate a tentacle using a webhook service (like the trading view signals trading mode).
 4. Restart your OctoBot.
 5. The webhook address will be displayed on your OctoBot configuration and printed in your logs.
-
+![webhook and tradingview config](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/webhook_config.jpg)
+![webhook log](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/webhook_log.jpg)
 ## About ngrok.com
 You can use ngrok with a free account, the only drawback of having a free version is that your webhoob address will change at every OctoBot restart, you will have to update it on your message sender (like https://www.tradingview.com)
