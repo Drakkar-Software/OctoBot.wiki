@@ -1,7 +1,7 @@
 # TradingView webhook
 _**Warning**: this page is only for OctoBot version >= 0.4.0_
 
-With OctoBot, you can listen to tradingview.com signals and automate trades.
+With OctoBot, you can listen to https://www.tradingview.com signals and automate trades.
 ## TradingView account
 - Create an account at https://www.tradingview.com (join for free button)
 - To be able to send signals from tradingview.com, you need a pro account, if you don't have one, you can use the pro trial by clicking on ![start-free-trial-button](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/tradingview-go-pro-trial-button.png)
