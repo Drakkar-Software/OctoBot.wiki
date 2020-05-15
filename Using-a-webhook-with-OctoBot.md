@@ -6,6 +6,7 @@ There are many ways to wake your OctoBot up and make it do something, one of the
 In order to be able to receive the webhook's message, OctoBot has to expose an API to the web, for this it uses https://ngrok.com/ that acts as a secure intermediary between the internet and your OctoBot.
 
 ## Setting up your OctoBot's webhook
-To get your OctoBot's webhook address (the url other websites will use to send messages to your OctoBot), create an account on https://ngrok.com/ and enter your ngrock token into your OctoBot configuration.
-
-## Using 
+1. In OctoBot configuration, add the webhook service.
+2. To get your OctoBot's webhook address (the url other websites will use to send messages to your OctoBot), create an account on https://ngrok.com/ and enter your ngrock token into your webhook service configuration.
+3. Activate a trading mode using a webhook service (like the trading view signals trading mode).
+4. Restart your OctoBot.
