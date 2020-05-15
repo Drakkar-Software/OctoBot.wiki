@@ -3,7 +3,7 @@ _**Warning**: this page is only for OctoBot version >= 0.4.0_
 
 With OctoBot, you can listen to https://www.tradingview.com signals and automate trades.
 ## OctoBot configuration
-Simply add the Trading-view service into your OctoBot's configuration and setup your [webhook service](https://github.com/Drakkar-Software/OctoBot/wiki/Using-a-webhook-with-OctoBot)
+Simply add the Trading-view service into your OctoBot's configuration and setup your [webhook service](https://github.com/Drakkar-Software/OctoBot/wiki/Using-a-webhook-with-OctoBot).
 
 ## TradingView account
 - Create an account at https://www.tradingview.com (join for free button)
