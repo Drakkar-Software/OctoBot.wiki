@@ -7,6 +7,9 @@ In order to be able to receive the webhook's message, OctoBot has to expose an A
 
 ## Setting up your OctoBot's webhook
 1. In OctoBot configuration, add the webhook service.
-2. To get your OctoBot's webhook address (the url other websites will use to send messages to your OctoBot), create an account on https://ngrok.com/ and enter your ngrock token into your webhook service configuration.
+2. To get your OctoBot's webhook address (the url other websites will use to send messages to your OctoBot), create an account on https://ngrok.com/ and enter your ngrok token into your webhook service configuration.
 3. Activate a trading mode using a webhook service (like the trading view signals trading mode).
 4. Restart your OctoBot.
+
+## About ngrok.com
+You can use ngrok with a free account, the only drawback of having a free version is that your webhoob address will change at every OctoBot restart, you will have to update it on your message sender (like https://www.tradingview.com)
