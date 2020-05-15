@@ -17,7 +17,7 @@ Your account is now ready to be used with OctoBot !
 - Create a new alert with ![create-alert-button](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/tradingview-add-alert-button.png)
 - Choose the condition : an indicator cross, a price drop, whatever you want
 - Add your OctoBot webhook as the following screenshot.![set-webhook-url](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/tradingview-alert-webhook-url.png)  
-You can find OctoBot's webhook on your OctoBot's configuration page or in OctoBot's starting logs if you activated TradingView Service tentacle. (Should be an url like http://XXXXXXXX.ngrok.io/webhook/trading_view)  
+You can find OctoBot's webhook on your OctoBot's configuration page or in OctoBot's starting logs if you activated a webhook requiring tentacle (like trading view signals trading mode). It should be an url like http://XXXXXXXX.ngrok.io/webhook/trading_view.
 - Set the alert message to 
 ```
 EXCHANGE={{exchange}}
