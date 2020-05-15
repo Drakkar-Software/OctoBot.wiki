@@ -33,5 +33,6 @@
 * [Contribution](https://github.com/Drakkar-Software/OctoBot/wiki/Contribution)
 * [Developer guide](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide)
 * [About](https://github.com/Drakkar-Software/OctoBot/wiki/About)
+* [OctoBot 0.4 alpha version](https://github.com/Drakkar-Software/OctoBot/wiki/OctoBot-0.4)
 
 ![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
