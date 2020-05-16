@@ -3,7 +3,7 @@
 ## About OctoBot 0.4
 
 OctoBot 0.4 is a complete rework of OctoBot, while it doesn't change a lot on the appearance (for now), its core engine is completely different.  
-With 0.4, OctoBot uses an asynchronous producer/consumer design. This enables deep optimizations by removing every downtime and therefore taking every signal opportunity as soon as possible without being overwhelmed by information. This is ideal for websocket connexions and using the full potential of any strategy. 
+With 0.4, OctoBot uses an asynchronous producer/consumer design. This enables deep optimizations by removing every downtime and therefore taking every signal opportunity as soon as possible without being overwhelmed by information. This is ideal for websocket connexions and enables the full potential of any strategy. 
 To go even further on the optimization path, OctoBot is now using [Cython](https://cython.org/) to compile its CPU intensive processes into efficient C code and increase its performances.
 
 
