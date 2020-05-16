@@ -49,11 +49,13 @@ octobot-cli start
 ```
 
 #### Manual installation
-Another way to install OctoBot is to clone the [OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0) and install the requirements via ```pip install --prefer-binary -r requirements.txt```.
+> It is strongly advised to install OctoBot in a **virtual env** when installing it from python directly.
 
-> It is strongly advised to install OctoBot in a **virtual env** when installing it from python.
+1. Clone the [OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0)
+2. Install the requirements via ```pip install --prefer-binary -r requirements.txt``` --prefer-binary is important here otherwise you will have to recompile every module: it requires a c++ compiler and can be very slow.
+3. Start your OctoBot using python start.py
 
-> There is no binary version available yet.
+> There is no binary or available executable version of OctoBot 0.4 yet.
 
 ### OctoBot configuration
 OctoBot 0.4 configuration file uses the same format as the 0.3 one and is also located in **user/config.json**. It is possible to use the same as a current OctoBot 0.3.
