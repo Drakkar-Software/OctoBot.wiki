@@ -1,5 +1,17 @@
 # Troubleshoot
 ## Windows
+### Time synchronization
+This issue happens when an error message such as ```'recvWindow' must be less than ...``` appears.  
+Open an administrator terminal and type:
+```
+net stop w32time
+net start w32time
+w32tm /resync
+w32tm /query /status
+```
+Code from [serverfault.com](https://serverfault.com/questions/294787/how-do-i-force-sync-the-time-on-windows-workstation-or-server)
+
+Another solution found by @alpi on discord channel : [timesynctool.com](http://www.timesynctool.com)
 ### OctoBot freeze
 When running OctoBot on Windows, clicking into the OctoBot terminal (Powershell or Cmd) can freeze the log output and therefore freeze OctoBot execution (OctoBot will be waiting for the log to be published to continue).
 
@@ -27,7 +39,19 @@ To open the properties menu, right click on the terminal window header and selec
 2. `python -m pip install pycares‑2.3.0‑XXXXX.whl `<br>
 3. `python -m pip install -r requirements.txt`<br>
 ## Linux
-* During pip install if you have some SSL problems try : 
+### Time synchronization
+This issue happens when an error message such as ```'recvWindow' must be less than ...``` appears.  
+On Debian or Ubuntu, open a terminal and type:
+```bash
+sudo service ntp stop
+sudo ntpd -gq
+sudo service ntp start
+```
+Requires `ntp` package installation `sudo apt-get install ntp`.
+
+Code from [askubuntu.com](https://askubuntu.com/questions/254826/how-to-force-a-clock-update-using-ntp#256004).
+### Installation
+During pip install if you have SSL problems, open a terminal and type
 ```bash
 pip3 install service_identity --force --upgrade
 ```
