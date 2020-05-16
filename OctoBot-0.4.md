@@ -24,9 +24,32 @@ OctoBot's web interface now has a much stronger server side, this enabled more r
 
 ## From Octobot 0.3 to 0.4
 ### OctoBot 0.4 installation [Alpha phase]
-To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://github.com/Drakkar-Software/OctoBot-CLI) to install OctoBot 0.4 either using docker or python directly
+#### OctoBot CLI
+To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly
+1. Install octobot-cli using the following command:
+```
+python -m pip install octobot-cli
+```
+2. Go to the directory you want your OctoBot0.4 to be installed
+3. Now two possibilities: you can install OctoBot using python (pip and virtual env), it is preferred way for Windows users or using docker if you are familiar with it.
 
-Another way is to clone [the OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0) and install the requirements via ```pip install --prefer-binary -r requirements.txt```.
+For a python installation open a terminal and type in:
+```
+octobot-cli install --python
+```
+For a docker installation, open a terminal and type in:
+```
+octobot-cli install --docker
+```
+Note: if you are on an arm architecture (like on raspberry pie), add the ```--arm``` argument to the docker command.
+
+4. Start your OctoBot using the following command:
+```
+octobot-cli start
+```
+
+#### Manual installation
+Another way to install OctoBot is to clone the [OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0) and install the requirements via ```pip install --prefer-binary -r requirements.txt```.
 
 > It is strongly advised to install OctoBot in a **virtual env** when installing it from python.
 
