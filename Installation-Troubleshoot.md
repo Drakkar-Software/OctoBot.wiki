@@ -1,7 +1,7 @@
 # Troubleshoot
 ## Windows
 ### Time synchronization
-This issue happens when an error message such as ```'recvWindow' must be less than ...``` appears.  
+This issue happens when error messages such as ```'recvWindow' must be less than ...``` appear.  
 Open an administrator terminal and type:
 ```
 net stop w32time
@@ -40,7 +40,7 @@ To open the properties menu, right click on the terminal window header and selec
 3. `python -m pip install -r requirements.txt`<br>
 ## Linux
 ### Time synchronization
-This issue happens when an error message such as ```'recvWindow' must be less than ...``` appears.  
+This issue happens when error messages such as ```'recvWindow' must be less than ...``` appear.  
 On Debian or Ubuntu, open a terminal and type:
 ```bash
 sudo service ntp stop
