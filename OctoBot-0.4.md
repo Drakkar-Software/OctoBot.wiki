@@ -12,6 +12,7 @@ To go even further on the optimization path, OctoBot is now using [Cython](https
 
 ### High speed trading
 Thanks to its increased performances, OctoBot is now suitable for arbitrage, leverage trading, future trading, order book analysis and more. Trading on these products is not available yet but it will come in the the near future with dedicated trading strategies. 
+
 This is the main feature of this new version and is paving the way to many more trading strategies and possibilities.
 
 ### Inifinite customization
