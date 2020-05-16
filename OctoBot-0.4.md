@@ -23,7 +23,7 @@ On starting from 0.4, OctoBot will be able to process backtestings with all of i
 OctoBot's web interface now has a much stronger server side, this enabled more reactivity and a smoother user experience
 
 ## From Octobot 0.3 to 0.4
-### OctoBot 0.4 installation [Alpha phase]
+### OctoBot 0.4 installation (alpha version)
 #### OctoBot CLI
 To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly
 1. Install octobot-cli using the following command:
