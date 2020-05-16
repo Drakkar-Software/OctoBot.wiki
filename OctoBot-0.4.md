@@ -21,13 +21,13 @@ Each and every OctoBot interface is now a tentacle, meaning it can easily be cus
 Starting from 0.4, OctoBot will be able to process backtestings with all of its price data based trading strategies. Multi-exchanges backtestings is also possible and accurate.
 
 ### Improved web interface
-OctoBot's web interface now has a much stronger server side, this enabled more reactivity and a smoother user experience
+OctoBot's web interface now has a much stronger server side, this enabled more reactivity and a smoother user experience.
 
 ## From Octobot 0.3 to 0.4
 ### OctoBot 0.4 installation (alpha version)
 #### OctoBot CLI **NOT YET READY TO USE**
 
-To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly
+To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly.
 1. Install octobot-cli using the following command:
 ```
 python -m pip install octobot-cli
@@ -63,4 +63,4 @@ octobot-cli start
 OctoBot 0.4 configuration file uses the same format as the 0.3 one and is also located in **user/config.json**. It is possible to use the same as a current OctoBot 0.3.
 
 ### OctoBot tentacles
-OctoBot will automatically download the 0.4 version of its tentacles during the first launch. Every existing official 0.3 tentacle has an equivalent in 0.4 with similar configuration options. Some tentacles are now much more custommizable.
+OctoBot will automatically download the 0.4 version of its tentacles during the first launch. Every existing official 0.3 tentacle has an equivalent in 0.4 with similar configuration options. Some tentacles are now much more customizable.
