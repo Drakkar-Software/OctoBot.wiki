@@ -51,6 +51,20 @@ octobot-cli start
 ```
 
 #### Manual installation
+**With Docker**
+1. Get the latest Octobot 0.4 image:
+```
+docker pull drakkarsoftware/octobot:0.4.0
+```
+2. Run it via
+```
+docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:0.4.0
+```
+3. Follow the [docker help wiki](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker#how-to-look-at-octobot-logs-) if you need more details about using OctoBot with Docker
+
+Note: Raspberry pie Docker image is on the way
+
+**With Python**
 > It is strongly advised to install OctoBot in a **virtual env** when installing it from python directly.
 
 1. Clone the [OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0)
