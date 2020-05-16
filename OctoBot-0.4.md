@@ -15,10 +15,10 @@ Thanks to its increased performances, OctoBot is now suitable for arbitrage, lev
 This is the main feature of this new version and is paving the way to many more trading strategies and possibilities.
 
 ### Inifinite customization
-Each and every OctoBot interface is now a tentacle, meaning it can easily be customized and improved. It is also easy to plug a anything into OctoBot (a system getting data from another website, a websocket exchange connexion, an sms command interface, basically anything)
+Each and every OctoBot interface is now a tentacle, meaning it can easily be customized and improved. This makes it easy to plug a anything into OctoBot from a system getting data from another website to a websocket exchange connexion or even an sms command interface, basically anything.
 
 ### Improved backtesting
-On starting from 0.4, OctoBot will be able to process backtestings with all of its price based trading strategies as well as multi-exchanges backtestings
+Starting from 0.4, OctoBot will be able to process backtestings with all of its price data based trading strategies. Multi-exchanges backtestings is also possible and accurate.
 
 ### Improved web interface
 OctoBot's web interface now has a much stronger server side, this enabled more reactivity and a smoother user experience
