@@ -47,8 +47,13 @@ octobot-cli install --docker
 Note: if you are on an arm architecture (like on raspberry pie), add the ```--arm``` argument to the docker command.
 
 4. Start your OctoBot using the following command:
+Python installations:
 ```
 octobot-cli start
+```
+Docker installations:
+```
+octobot-cli start --docker
 ```
 
 #### Manual installation
