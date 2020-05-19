@@ -31,14 +31,14 @@ OctoBot's web interface now has a much stronger server side, this enabled more r
 To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly.
 1. Install octobot-cli using the following command:
 ```
-python -m pip install octobot-cli
+python -m pip install octobot_cli
 ```
 2. Go to the directory you want your OctoBot0.4 to be installed
 3. Now two possibilities: you can install OctoBot using python (pip and virtual env), it is preferred way for Windows users or using docker if you are familiar with it.
 
 For a python installation open a terminal and type in:
 ```
-octobot-cli install --python
+octobot_cli install --python
 ```
 For a docker installation, open a terminal and type in:
 ```
@@ -49,11 +49,11 @@ Note: if you are on an arm architecture (like on raspberry pie), add the ```--ar
 4. Start your OctoBot using the following command:
 Python installations:
 ```
-octobot-cli start
+octobot_cli start
 ```
 Docker installations:
 ```
-octobot-cli start --docker
+octobot_cli start --docker
 ```
 
 #### Manual installation
