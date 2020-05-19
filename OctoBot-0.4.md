@@ -42,7 +42,7 @@ octobot_cli install --python
 ```
 For a docker installation, open a terminal and type in:
 ```
-octobot-cli install --docker
+octobot_cli install --docker
 ```
 Note: if you are on an arm architecture (like on raspberry pie), add the ```--arm``` argument to the docker command.
 
