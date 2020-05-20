@@ -77,8 +77,16 @@ Note: Raspberry pie Docker image is on the way.
 ```
 git clone -b 0.4.0 https://github.com/Drakkar-Software/OctoBot
 ```
-2. Install the requirements via ```pip install --prefer-binary -r requirements.txt``` --prefer-binary is important here otherwise you will have to recompile every module: it requires a c++ compiler and can be very slow.
-3. Start your OctoBot using python start.py
+2. Install the requirements via
+```
+pip install --prefer-binary -r requirements.txt
+```
+**--prefer-binary** is important here otherwise you will have to recompile every module: it requires a c++ compiler and can be very slow.
+
+3. Start your OctoBot using 
+```
+python start.py
+```
 
 To update your OctoBot, use the following commands:
 ```
