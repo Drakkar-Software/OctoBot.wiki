@@ -74,6 +74,9 @@ Note: Raspberry pie Docker image is on the way.
 > It is strongly advised to install OctoBot in a **virtual env** when installing it from python directly.
 
 1. Clone the [OctoBot 0.4 branch](https://github.com/Drakkar-Software/OctoBot/tree/0.4.0)
+```
+git clone -b 0.4.0 https://github.com/Drakkar-Software/OctoBot
+```
 2. Install the requirements via ```pip install --prefer-binary -r requirements.txt``` --prefer-binary is important here otherwise you will have to recompile every module: it requires a c++ compiler and can be very slow.
 3. Start your OctoBot using python start.py
 
