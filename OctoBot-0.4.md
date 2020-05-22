@@ -90,7 +90,7 @@ python start.py
 
 To update your OctoBot, use the following commands:
 ```
-python -m pip install --prefer-binary -Ur OctoBot-Channels
+python -m pip install --prefer-binary -U OctoBot-Channels
 python -m pip install --prefer-binary -Ur requirements.txt
 python start.py tentacles --install --all
 ```
