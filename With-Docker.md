@@ -1,5 +1,6 @@
 ## Installing docker
 Please follow the instructions [here](https://docs.docker.com/install/linux/docker-ce/debian/) for a debian computer.
+For a raspberry you can follow [this guide](https://phoenixnap.com/kb/docker-on-raspberry-pi).
 ## Pulling Octobot image
 ### last release image
 ```
