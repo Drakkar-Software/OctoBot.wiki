@@ -25,6 +25,15 @@ For raspberry image
 docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
 
+## Running with docker-compose
+A simple way to run a docker image is to use docker-compose : 
+- Install [docker-compose](https://docs.docker.com/compose/install/)
+- Download the [docker-compose.yml file](https://github.com/Drakkar-Software/OctoBot/blob/0.4.0/docker-compose.yml)
+- Start OctoBot with docker-compose : 
+```
+docker-compose up -d
+```
+
 ### How to look at OctoBot logs ?
 ```
 docker logs Octobot -f
