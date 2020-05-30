@@ -55,7 +55,7 @@ Docker installations:
 ```
 octobot_cli start --docker
 ```
-
+### OctoBot 0.4 update (alpha version)
 To update your OctoBot, use the following command:
 Python installations:
 ```
