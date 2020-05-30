@@ -67,7 +67,7 @@ octobot_cli update --docker
 ```
 This will update your OctoBot with its dependencies and tentacles
 
-#### Manual installation
+### Manual installation
 **With Docker**
 1. Get the latest Octobot 0.4 image:
 ```
@@ -98,7 +98,7 @@ pip install --prefer-binary -r requirements.txt
 ```
 python start.py
 ```
-
+### Manual update
 To update your OctoBot, use the following commands:
 ```
 python -m pip install --prefer-binary -Ur requirements.txt
