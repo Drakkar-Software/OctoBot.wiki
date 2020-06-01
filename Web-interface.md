@@ -30,3 +30,7 @@ Add in **user/config.json** in the services key :
 }
 ```
 * **port** is the port you want the web interface to be accessible from
+
+# Protect your web interface
+You can set a password to protect your web interface.
+By default no password is required.
