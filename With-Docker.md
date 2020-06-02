@@ -16,11 +16,11 @@ For raspberry image
 ```
 docker pull drakkarsoftware/octobot-pi:latest
 ```
-## Running Octobot image
+## Running Octobot image (also for raspberry for OctoBot versions > 0.4.0)
 ```
 docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot:beta
 ```
-For raspberry image
+For raspberry image (only for OctoBot versions < 0.4.0)
 ```
 docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/bot/octobot/user -v $(pwd)/logs:/bot/octobot/logs -v $(pwd)/tentacles:/bot/octobot/tentacles drakkarsoftware/octobot-pi:latest
 ```
