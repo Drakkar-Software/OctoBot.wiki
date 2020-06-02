@@ -79,8 +79,6 @@ docker run -it -d --name Octobot -p 5001:5001 -v $(pwd)/user:/octobot/user -v $(
 ```
 3. Follow the [docker help wiki](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker#how-to-look-at-octobot-logs-) if you need more details about how to use OctoBot with Docker.
 
-Note: Raspberry pie Docker image is on the way.
-
 **With Python**
 > It is strongly advised to install OctoBot in a **virtual env** when installing it from python directly.
 
