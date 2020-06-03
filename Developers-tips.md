@@ -15,11 +15,14 @@ cygdb . -- --args python3-dbg test.py
 ## Pytest
 ### Fatal Python error: Segmentation fault
 - Compile the package in debug
-- Run tests with
-```shell
-cygdb . -- --args pytest tests
+- Run tests with `test.py` :
+```python
+import pytest
+
+if __name__ == '__main__':
+    pytest.main(["tests"])
 ```
-or
+and
 ```shell
-pytest tests --pdb
+cygdb . -- --args python3-dbg test.py
 ```
