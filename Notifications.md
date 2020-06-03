@@ -6,13 +6,13 @@ When notifications are enabled, OctoBot will create notifications on all the giv
 Different types of notifications are available, it is possible to use any of them, or even all of them.
 
 ## Types of notifications
-Open your **user/config.json** file and edit this configuration : 
+Alternatively to using the web interface to configure OctoBot notifications, you can edit your **user/config.json** file and edit this configuration : 
 ```json
 "notification":{
   "global-info": true,
   "price-alerts": false,
   "trades": true,
-  "notification-type": ["WebService"]
+  "notification-type": ["web"]
 }
 ```
 * Set **global_info** to **true** to tell OctoBot to send general notifications like a startup message or a shutdown message.
@@ -23,37 +23,27 @@ Add notifications types to **notification_type** to tell which type of notificat
 
 example:
 ```json
-"notification-type": ["TelegramService", "WebService"]
-```
-### By Mail
-Open your **user/config.json** file and enter the notification type value **GmailService** : 
-```json
-"notification-type": ["GmailService"]
-```
-### On Discord
-Open your **user/config.json** file and enter the notification type value **DiscordService** : 
-```json
-"notification-type": ["DiscordService"]
+"notification-type": ["telegram", "web"]
 ```
 Discord notifications use the Discord service. [See Discord service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Discord-Interface)
 
 ### On Twitter
 Open your **user/config.json** file and set the notification type value **TwitterService** : 
 ```json
-"notification-type": ["TwitterService"]
+"notification-type": ["twitter"]
 ```
 Twitter notifications use the Twitter service. [See Twitter service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
 
 ### On Telegram
-Open your **user/config.json** file and set the notification type value **TelegramService** : 
+Open your **user/config.json** file and set the notification type value **telegram** : 
 ```json
-"notification-type": ["TelegramService"]
+"notification-type": ["telegram"]
 ```
 Telegram notifications use the Telegram service. [See Telegram service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
 
 ### On Web Interface
-Open your **user/config.json** file and set the notification type value **WebService** : 
+Open your **user/config.json** file and set the notification type value **web** : 
 ```json
-"notification-type": ["WebService"]
+"notification-type": ["web"]
 ```
 Web notifications use the Web service. [See Web service configuration wiki](https://github.com/Drakkar-Software/OctoBot/wiki/Web-interface)
