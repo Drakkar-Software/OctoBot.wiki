@@ -37,11 +37,11 @@ _**Warning**: this is only for OctoBot version >= 0.4.0_
 ## Using an authentication password
 You can set a password to protect your web interface. This way you can secure the access to your OctoBot when hosting it on a cloud or just add a security layer to your setup.
 
-By default no password is required.
+**By default no password is required.**
 
 You can activate the password authentication from the web interface configuration, it is also where you can set and change your password.
 
-Any IP will be automatically blocked after 10 authentication failures in a row. IPs will remain blocked until your OctoBot restarts. If you accidentally block your IP, you can just restart your OctoBot.
+Any IP will be automatically **blocked after 10 authentication failures in a row**. IPs will remain blocked until your OctoBot restarts. If you accidentally block your IP, you can just restart your OctoBot.
 
 ## You forgot your password
 If you forgot your password, go to your **user/config.json** file and change:
