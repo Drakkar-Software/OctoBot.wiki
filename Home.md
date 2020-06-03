@@ -17,7 +17,6 @@
    * [Frequently asked questions (FAQ)](https://github.com/Drakkar-Software/OctoBot/wiki/Frequently-asked-questions-(FAQ))
 ### [Interfaces](https://github.com/Drakkar-Software/OctoBot/wiki/Interfaces)
    * [Discord interface](https://github.com/Drakkar-Software/OctoBot/wiki/Discord-interface)
-   * [Notifier interface](https://github.com/Drakkar-Software/OctoBot/wiki/Notifier-interface)
    * [Reddit interface](https://github.com/Drakkar-Software/OctoBot/wiki/Reddit-Interface)
    * [Telegram interface](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface)
    * [Twitter interface](https://github.com/Drakkar-Software/OctoBot/wiki/Twitter-Interface)
