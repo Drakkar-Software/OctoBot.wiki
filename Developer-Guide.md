@@ -1,10 +1,15 @@
 # Developer
+Warning: this is only for OctoBot version >= 0.4.0
+
+**Page in construction**
 ## General
-To install in development tentacles and handle additionnal errors you can use the configuration key `"DEV-MODE": true`.
+
 ## Octobot developer
 ### Developer tips
 We gathered some useful tips on the [developer tips](https://github.com/Drakkar-Software/OctoBot/wiki/Developers-tips) page.
 ### Environment setup
+We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependancies.
+
 The following command installs OctoBot's development requirements : 
 ```
 pip install -r dev_requirements.txt
@@ -13,17 +18,25 @@ Packages in this file are required to execute [OctoBot's tests](https://github.c
 
 ### OctoBot architecture
 
-...
-
-### OctoBot tests
-
-...
+OctoBot code is split in multiple repositories:
+* https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program
+* https://github.com/Drakkar-Software/OctoBot-Tentacles (0.4.0 branch) for tentacles (evaluators, strategies, interfaces etc)
+* https://github.com/Drakkar-Software/OctoBot-Trading for everything trading and exchange related
+* https://github.com/Drakkar-Software/OctoBot-Services for everything related to interfaces, notifications and social analysis
+* https://github.com/Drakkar-Software/OctoBot-Backtesting for the backtesting engine
+* https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager (0.4.0 branch) for tentacles installation, updates etc
+* https://github.com/Drakkar-Software/OctoBot-Commons for common tools accross every above repositories
 
 ## Octobot's tentacle developer
 
-### Octobot's tentacles architecture
+### About evaluators, strategies and trading modes:
+#### Evaluators
+Simple python classes that will automatically be wake up when new data is available. Their goal is to set ```self.eval_note``` that will then be made available to the Strategy(ies). They should be dedicated to a single simple task such as evaluate the RSI on the current data or looks for a divergence in a trend for example.
+#### Strategies
+Strategies are more complex elements, they are accessing all the evaluators evaluations on every time frame and are considering these evaluations to set their ```self.eval_note```. As a comparison if evaluators are human senses, strategies are the brain that will take these senses' signals and decide to do something or not. Strategies can be generic like SimpleStrategyEvaluator that will take any standard evaluator and time frame into account or using specific evaluators only like MoveSignalsStrategyEvaluator.
+#### Trading modes
+Trading modes use the strategies evaluations to create, update or cancel orders. Using the strategies signals, they are responsible for the way to translate a signal into an order by looking at the available funds, open orders, considering stop loss or not and other trading related responsibilities.
 
-...
 
 ### Tentacle tests
 
@@ -32,3 +45,7 @@ Packages in this file are required to execute [OctoBot's tests](https://github.c
 ### Strategy tester
 
 ...
+
+## OctoBot developer
+### Backtesting data
+Backtesting data files are sqlite database files. When using the regular data collector, these files contain every historical candles the requested exchange is willing to give. You can use a [SQLite browser](https://sqlitebrowser.org/) to explore these files.
