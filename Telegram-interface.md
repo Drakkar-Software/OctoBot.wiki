@@ -80,7 +80,7 @@ If OctoBot is producing this you get this error, it means that your [chat-id](ht
 ### TelegramSignalEvaluator is not receiving telegram messages
 To use the default Telegram signal evaluator, make sure:
 1. Your telegram group / channel is referenced in the TelegramSignalEvaluator configuration
-2. Your telegram bot is setup according to [Allow your bot to listen to telegram groups and channels](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface#allow-your-bot-to-listen-to-telegram-groups)
+2. Your telegram bot is setup according to [Allow your bot to listen to telegram groups and channels](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface#allow-your-bot-to-listen-to-telegram-groups-and-channels)
 3. Your telegram bot is in the telegram channel / group
 4. The telegram notifications you want your bot to process are matching the notification pattern defined in the TelegramSignalEvaluator documentation
 5. The telegram signal trading pairs are traded pairs in your current OctoBot configuration and are supported by the connected exchange(s)
