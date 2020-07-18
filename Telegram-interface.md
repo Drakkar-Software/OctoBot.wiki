@@ -83,7 +83,7 @@ To use the default Telegram signal evaluator, make sure:
 2. Your telegram bot is setup according to [Allow your bot to listen to telegram groups and channels](https://github.com/Drakkar-Software/OctoBot/wiki/Telegram-interface#allow-your-bot-to-listen-to-telegram-groups-and-channels)
 3. Your telegram bot is in the telegram channel / group
 4. The telegram notifications you want your bot to process are matching the notification pattern defined in the TelegramSignalEvaluator documentation
-5. The telegram signal trading pairs are traded pairs in your current OctoBot configuration and are supported by the connected exchange(s)
+5. The telegram signal trading pairs also are traded pairs in your current OctoBot configuration and are supported by the connected exchange(s)
 6. Your TelegramSignalEvaluator is activated
 
 When a telegram message is ignored, a debug log (in terminal and OctoBot.log) is produced explaining the reason why each notifications has be ignored. Please first refer to this log as it will likely show what is wrong with the current setup.
