@@ -71,7 +71,7 @@ This will update your OctoBot with its dependencies and tentacles
 **With Docker**
 1. Get the latest Octobot 0.4 image:
 ```
-docker pull drakkarsoftware/octobot:0.4.0
+docker pull drakkarsoftware/octobot:0.4.0-stable
 ```
 2. Run it via
 ```
