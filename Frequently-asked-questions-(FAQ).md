@@ -32,3 +32,9 @@ Example: a backtesting on ETH/**BNB** would make **BNB** the temporary reference
 
 ## How much of my exchange funds will be traded by OctoBot ?
 For now, OctoBot uses all the available funds to trade. Therefore it's possible that 100% of the exchange funds on an account will be traded.
+
+## Why backtesting is not using all available data ?
+OctoBot backtesting is always using the maximum available data allowing to keep a realistic simulation. However exchange are usually not giving all of their data: they give the last X candles (500 for binance). Therefore a regular backtesting data file has 500 1hour (1h) candles, 500 1minute (1m) candles etc. These candles are always the most recent ones.
+That means that when running a backtesting on 1h and 1d time frames, the maximum backtesting range is not 1h and 1d with 500 candles each but the time range where **both** 1h and 1d have data: there the past 500 hours (500 1h candles and approximately 20 1d candles).
+
+As an example, in a backtesting with 1m and 1d candles: the common time range in 1d is `500/(60*24) = 0.35` which means the whole backtesting is carried out with the data of one day: the last daily candle of the 500 1d candle only while using 100% of the shortest time frame: 1m (which all happened during this one day).
