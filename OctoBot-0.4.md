@@ -68,6 +68,12 @@ octobot_cli update --docker
 This will update your OctoBot with its dependencies and tentacles
 
 ### Manual installation
+
+**With the OctoBot executable**  
+Download and start the OctoBot 0.4.0 executable for your computer from https://github.com/Drakkar-Software/OctoBot-Binary/releases.  
+The first start will setup your OctoBot environment and download tentacles.
+
+
 **With Docker**
 1. Get the latest Octobot 0.4 image:
 ```
@@ -102,8 +108,6 @@ To update your OctoBot, use the following commands:
 python -m pip install --prefer-binary -Ur requirements.txt
 python start.py tentacles --install --all
 ```
-
-> There is no binary or available executable version of OctoBot 0.4 yet.
 
 ### OctoBot configuration
 OctoBot 0.4 configuration file uses the same format as the 0.3 one and is also located in **user/config.json**. It is possible to use the same as a current OctoBot 0.3.
