@@ -26,6 +26,12 @@ OctoBot's web interface now has a much stronger server side, this enabled more r
 
 ## From Octobot 0.3 to 0.4
 ### OctoBot 0.4 installation (alpha version)
+#### OctoBot executable
+
+Download and start the OctoBot 0.4.0 executable for your computer from https://github.com/Drakkar-Software/OctoBot-Binary/releases.  
+The first start will setup your OctoBot environment and download tentacles.
+> This executable version is still experimental for now on 0.4.0.
+
 #### OctoBot CLI
 
 To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly.
@@ -70,7 +76,7 @@ This will update your OctoBot with its dependencies and tentacles
 ### Manual installation
 
 **With the OctoBot executable**  
-Download and start the OctoBot 0.4.0 executable for your computer from https://github.com/Drakkar-Software/OctoBot-Binary/releases.  
+Download and start the latest OctoBot 0.4.0 executable for your computer from https://github.com/Drakkar-Software/OctoBot-Binary/releases.  
 The first start will setup your OctoBot environment and download tentacles.
 
 
