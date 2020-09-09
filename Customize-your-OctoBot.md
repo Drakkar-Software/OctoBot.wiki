@@ -10,7 +10,31 @@ OctoBot is available for free with [basic implementations of a lot of different 
 
 Therefore, anyone can implement its own version of any evaluator, strategy, analysis tool and trading modes. It's even possible to use another version provided by someone else !
 
-## Tentacle customization
+## Tentacle installation (OctoBot v0.4)
+### Default tentacles
+OctoBot default tentacles are automatically installed when first starting your OctoBot.  
+You can re-install them anytime using the following command options to your OctoBot binary or python version:
+`tentacles --install --all`
+
+It is also possible to install a tentacles package using the web interface Tentacles tab.
+
+### Installing a tentacles
+To install tentacles, OctoBot can either install a tentacle package (zipped bundle of tentacles) or a single tentacle from a local folder.
+#### Tentacle packages
+To install a package, use the following options:
+`tentacles --install --all --location "path/to/your/package/package_name.zip"`
+
+To create a tentacles package from a local folder:
+1. Make sure it follows the [OctoBot-Tentacles folder architecture](https://github.com/Drakkar-Software/OctoBot-Tentacles/tree/0.4.0)
+2. Call OctoBot with the following options: `tentacles -p "path/to/your/packed/tentacles/pack_name.zip" -d "path/to/your/local/tentacles/folder"`
+
+Once your package is created, you can install it using the `tentacles --install --all --location "path/to/your/packed/tentacles/pack_name.zip"` command. You can also make it available from an URL and later install it via: `tentacles --install --all --location "https://my.tentacles.com/pack_name"` (for example)
+
+Installing a tentacle package will replace any existing source file taht share the same name. It can be used to update sources without changing the version number.
+#### Single tentacles
+It is also possible to install a single tentacle from a local folder using the following options: `tentacles --single-tentacle-install "path/to/your/tentacle/to/install" Evaluator/TA`. Please note that in this command, you also need to provide the type of the tentacle (`Evaluator/TA` in this example) for OctoBot to know how to handle it.
+
+## Tentacle customization (OctoBot v0.3)
 All you need to do, to improve a tentacle, is to extend the existing one you want to improve and re-implement the methods you want to change.
 
 Examples:
@@ -60,7 +84,8 @@ class AdvancedInstantSocialReactionMixedStrategiesEvaluator(InstantSocialReactio
         self.eval_note = final_evaluation 
     
 ```
-## Tentacle installation
+
+## Tentacle installation (OctoBot v0.3)
 
 There are 3 ways to install a tentacle without web interface: 
 * Web interface installation that is handling **OctoBot tentacles** following the [OctoBot Tentacle Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template)
