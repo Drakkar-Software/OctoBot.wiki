@@ -38,7 +38,7 @@ To open the properties menu, right click on the terminal window header and selec
 1. Download pycares compiled for your platform [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/)<br>
 2. `python -m pip install pycares‑2.3.0‑XXXXX.whl `<br>
 3. `python -m pip install -r requirements.txt`<br>
-### Web interface display issues "MIME type ('text/plain') is not executable"
+### Web interface display issue "MIME type ('text/plain') is not executable"
 If the web interface is now correctly displayed and this error (or similar) appears in your browser console: `Refused to execute script from '<URL>' because its MIME type ('text/plain') is not executable, and strict MIME type checking is enabled.`, then there might be an issue with your Windows registry. Here is how to solve it:
 1. Type `regedit` in the windows start menu
 2. Go to `\HKEY_CLASSES_ROOT`
