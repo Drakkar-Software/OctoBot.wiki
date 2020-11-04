@@ -2,6 +2,8 @@
 
 ## About OctoBot 0.4
 
+> OctoBot 0.4.0 uses python 3.8
+
 OctoBot 0.4 is a complete rework of OctoBot, while it doesn't change a lot on the appearance (for now), its core engine is completely different.  
 With 0.4, OctoBot uses an asynchronous producer/consumer design. This enables deep optimizations by removing every downtime and therefore taking every signal opportunity as soon as possible without being overwhelmed by information. This is ideal for websocket connexions and enables the full potential of any strategy. 
 
@@ -33,6 +35,8 @@ The first start will setup your OctoBot environment and download tentacles.
 > This executable version is still experimental for now on 0.4.0.
 
 #### OctoBot CLI
+
+> OctoBot 0.4.0 uses python 3.8
 
 To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly.
 1. Install octobot-cli using the following command:
