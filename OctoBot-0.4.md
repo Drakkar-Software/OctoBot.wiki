@@ -112,6 +112,34 @@ pip install --prefer-binary -r requirements.txt
 ```
 python start.py
 ```
+
+**Using CentOS**
+
+Requirements
+```bash
+yum -y update
+yum install -y git wget sqlite-devel screen
+yum -y groupinstall "Development Tools"
+yum -y install openssl-devel bzip2-devel libffi-devel
+yum install -y screen
+cd /root
+wget https://www.python.org/ftp/python/3.8.3/Python-3.8.3.tgz
+tar xvf Python-3.8.3.tgz
+d Python-3.8*/
+./configure --enable-loadable-sqlite-extensions && make && sudo make install
+```
+OctoBot
+```bash
+git clone https://github.com/Drakkar-Software/OctoBot.git
+cd OctoBot/
+git checkout remotes/origin/0.4.0
+python3.8 -m pip install virtualenv
+virtualenv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python start.py tentacles --install --all
+python start.py
+```
 ### Manual update
 To update your OctoBot, use the following commands:
 ```
