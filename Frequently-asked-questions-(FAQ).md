@@ -14,7 +14,8 @@ It can be once in a week or 5 times a minute, this depends on the strategy your 
 
 For example: when using the default settings, the simple mixed strategy evaluator is using the 1 hour timeframe as the shortest one. Since it's a technical evaluator based strategy, it will update every hour. In this setup, your OctoBot will create new trades every hour it sees an opportunity. There might be hours with no opportunity and no order creation.
 
-## Why is my OctoBot not creating orders ?
+## I updated my OctoBot and now it's not starting anymore.
+This is probably due to an issue in your **tentacles** folder. Try removing it and restarting your OctoBot, it will download the latest versions of each tentacle and should fix the problem.
 
 ## How to follow my OctoBot's trading activity ?
 When your OctoBot places an order or has a order that is filled, it will appear on the web interface.
@@ -27,8 +28,10 @@ Each backtesting run is using the [simulator's starting portfolio](https://githu
 
 Note: In 0.3.X, when the reference market is changed during a backtesting, its value will always be 10000. This changes in 0.4.X where it takes the value in starting portfolio.
 
-## I my OctoBot and now it's not starting anymore ?
-This is probably due to an issue in your **tentacles** folder. Try removing it and restarting your OctoBot, it will download the latest versions of each tentacle and should fix the problem.
+## Why is my reference market changing in backtesting ?
+The reference market is automatically switched to the base of the traded pair in backtesting to compute more accurate profitability.
+
+Example: a backtesting on ETH/**BNB** would make **BNB** the temporary reference market for this backtesting.
 
 ## How much of my exchange funds will be traded by OctoBot ?
 For now, OctoBot uses all the available funds to trade. Therefore it's possible that 100% of the exchange funds on an account will be traded.
