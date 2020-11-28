@@ -1,5 +1,5 @@
 # Developer
-Warning: this is only for OctoBot version >= 0.4.0
+Note: this page is referring to OctoBot in version superior to 0.4.0
 
 ## Developer tips
 We gathered some useful tips on the [developer tips](https://github.com/Drakkar-Software/OctoBot/wiki/Developers-tips) page.
@@ -22,13 +22,14 @@ As a final touch, each CPU or memory intensive task is further optimized using [
 The OctoBot code is split into [several repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories). Each module is handled as an independent python module and is available on the [official python package repository](https://pypi.org/) (used in `pip` commands). Modules are made available as python source modules as well as as compiled modules which includes cython optimizations. Installing a module on a platform which as not already been built and made available on [pypi.org](https://pypi.org/) will take much more time as `pip` will cythonize and compile the given module, which also requires a cpp compiler. 
 
 ### OctoBot
+<octobot design graph>
 
 ### OctoBot tentacles
 Tentacles are OctoBot's extensions, they are meant to be easily customizable, can be activated or not and do any specific action within OctoBot.
 #### Evaluation chain tentacles
-They are tools to analyze market data as well as any other type of data (twitter, telegram, etc). They are the implementations of abstract evaluators
+They are tools to analyze market data as well as any other type of data (twitter, telegram, etc). They implement abstract evaluators, strategies and trading modes.
 #### Utility tentacles
-
+These are OctoBot's interfaces (web, telegram), notification systems, social news feeds and backtesting data collectors. They implement abstract interfaces, services, service feeds, notifiers and data collectors
 ### Evaluators, strategies and trading modes:
 #### Evaluators
 Simple python classes that will automatically be wake up when new data is available. Their goal is to set `self.eval_note` and call `await self.evaluation_completed` that will then be made available to the Strategy(ies). They should be dedicated to a single simple task such as (for example) evaluate the RSI on the current data or looks for a divergence in a trend.
