@@ -8,15 +8,9 @@ Warning: this is only for OctoBot version >= 0.4.0
 ### Developer tips
 We gathered some useful tips on the [developer tips](https://github.com/Drakkar-Software/OctoBot/wiki/Developers-tips) page.
 ### Environment setup
-We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependancies.
+We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependencies.
 
-The following command installs OctoBot's development requirements : 
-```
-pip install -r dev_requirements.txt
-```
-Packages in this file are required to execute [OctoBot's tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests).
-
-#### OctoBot modules
+#### OctoBot repositories
 
 OctoBot code is split in multiple repositories:
 * https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program initialization, backtesting and strategy optimizer setup as well as community data management.
@@ -28,6 +22,23 @@ OctoBot code is split in multiple repositories:
 * https://github.com/Drakkar-Software/OctoBot-Commons for common tools and constants used across each above repository.
 
 OctoBot also uses https://github.com/Drakkar-Software/Async-Channel as a base framework for every data transfer within the bot. This allows a highly optimized and scalable architecture that adapts to any system while using a very low amount of CPU and RAM.
+
+#### Setting up the recommended OctoBot development environment
+Requirements:
+- [PyCharm](https://www.jetbrains.com/pycharm/)
+- [Git](https://git-scm.com/downloads). We also use [GitKraken](https://www.gitkraken.com/git-client) to easily manage OctoBot's multiple repos, this is just a quality of life improvement and is not necessary.
+- [Python3.8](https://www.python.org/downloads/)
+1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) using the 0.4.0 branch when specified.
+2. Open Pycharm and open the OctoBot repository.
+3. Open every other [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) alongside to the main OctoBot repository **in the same PyCharm window**.
+4. In File/Settings/Project/Python Interpreter: select your installed python3.8 and create a new virtual environment through PyCharm.  
+![python interpreter](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/python_interpreter.png)
+5. In File/Settings/Project/Python Dependencies: For each repository: check its required OctoBot repository dependency. This will allow your PyCharm python runner to use your OctoBot repositories as source code directly. Thanks to this you will be able to edit any file in any repo and it will be taken into account in your other PyCharm run profiles runners from other open OctoBot repo. This is useful when running tests. If you skip this, you will need to install every OctoBot module with pip and won't be able to edit their code.  
+![python dependencies](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/python_dependencies.png)
+6. For each OctoBot's repository: install missing dependencies in requirements.txt and dev_requirements.txt. **Warning** do not install the requirements related to the previously downloaded repositories or your python runner will use them instead of your local code version.
+7. Create PyCharm run configurations using the previously created virtual env (with all the dependencies installed) for each way you want to start python commands (running OctoBot, running tests, etc). Example of run configs (only the selected one is necessary to start OctoBot):  
+![run configuration](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/run_config.png)
+8. You can now run and debug the whole OctoBot project and its repositories.
 
 ### OctoBot architecture
 
