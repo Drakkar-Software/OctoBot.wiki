@@ -5,10 +5,40 @@ Warning: this is only for OctoBot version >= 0.4.0
 
 ## Developer tips
 We gathered some useful tips on the [developer tips](https://github.com/Drakkar-Software/OctoBot/wiki/Developers-tips) page.
+
 ## Environment setup
 We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependencies.
 
-More details in the [OctoBot repositories](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) and [Setting up the recommended OctoBot development environment](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#setting-up-the-recommended-octobot-development-environment) sections
+More details in the [OctoBot repositories](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) and [Setting up the recommended OctoBot development environment](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#setting-up-the-recommended-octobot-development-environment) sections.
+## OctoBot architecture
+### Philosophy
+
+### Overview
+arch image
+
+### Evaluators, strategies and trading modes:
+#### Evaluators
+Simple python classes that will automatically be wake up when new data is available. Their goal is to set `self.eval_note` and call `await self.evaluation_completed` that will then be made available to the Strategy(ies). They should be dedicated to a single simple task such as (for example) evaluate the RSI on the current data or looks for a divergence in a trend.
+#### Strategies
+Strategies are more complex elements, they can read all the evaluators evaluations on every time frame and are considering these evaluations to set their `self.eval_note` and call `await self.strategy_completed`. As a comparison if evaluators are human senses, strategies are the brain that will take these senses' signals and decide to do something or not. Strategies can be generic like SimpleStrategyEvaluator that will take any standard evaluator and time frame into account or using specific evaluators only like MoveSignalsStrategyEvaluator.
+#### Trading modes
+Trading modes use the strategy(ies) evaluations to create, update or cancel orders. Using the strategies signals, they are responsible for the way to translate a signal into an order by looking at the available funds, open orders, considering stop loss or not and other trading related responsibilities.
+
+#### Triggers
+Evaluators, strategies and trading modes are automatically triggered when their channel has a new data. Trigger sources are:
+
+For evaluators
+* Technical evaluators: any new candle or refresh request (with updated candles data) from a strategy
+* Real time evaluators: any new candle and any market price change
+* Social evaluators: associated signal (ex: a tweet for a twitter social evaluator)
+
+For strategies
+* After a technical evaluator cycle: when all TA have updated their evaluation and called `await self.evaluation_completed`
+* After any real time evaluator evaluation and call of `await self.evaluation_completed`
+* After any social evaluator evaluation and call of `await self.evaluation_completed`
+
+For trading mode
+* After any strategy evaluation and call of `await self.strategy_completed`
 
 ## OctoBot repositories
 
@@ -39,29 +69,3 @@ Requirements:
 7. Create PyCharm run configurations using the previously created virtual env (with all the dependencies installed) for each way you want to start python commands (running OctoBot, running tests, etc). Example of run configs (only the selected one is necessary to start OctoBot):  
 ![run configuration](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/run_config.png)
 8. You can now run and debug the whole OctoBot project and its repositories.
-
-## OctoBot architecture
-
-### Evaluators, strategies and trading modes:
-#### Evaluators
-Simple python classes that will automatically be wake up when new data is available. Their goal is to set `self.eval_note` and call `await self.evaluation_completed` that will then be made available to the Strategy(ies). They should be dedicated to a single simple task such as (for example) evaluate the RSI on the current data or looks for a divergence in a trend.
-#### Strategies
-Strategies are more complex elements, they can read all the evaluators evaluations on every time frame and are considering these evaluations to set their `self.eval_note` and call `await self.strategy_completed`. As a comparison if evaluators are human senses, strategies are the brain that will take these senses' signals and decide to do something or not. Strategies can be generic like SimpleStrategyEvaluator that will take any standard evaluator and time frame into account or using specific evaluators only like MoveSignalsStrategyEvaluator.
-#### Trading modes
-Trading modes use the strategy(ies) evaluations to create, update or cancel orders. Using the strategies signals, they are responsible for the way to translate a signal into an order by looking at the available funds, open orders, considering stop loss or not and other trading related responsibilities.
-
-#### Triggers
-Evaluators, strategies and trading modes are automatically triggered when their channel has a new data. Trigger sources are:
-
-For evaluators
-* Technical evaluators: any new candle or refresh request (with updated candles data) from a strategy
-* Real time evaluators: any new candle and any market price change
-* Social evaluators: associated signal (ex: a tweet for a twitter social evaluator)
-
-For strategies
-* After a technical evaluator cycle: when all TA have updated their evaluation and called `await self.evaluation_completed`
-* After any real time evaluator evaluation and call of `await self.evaluation_completed`
-* After any social evaluator evaluation and call of `await self.evaluation_completed`
-
-For trading mode
-* After any strategy evaluation and call of `await self.strategy_completed`
