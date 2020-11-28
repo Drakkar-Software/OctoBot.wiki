@@ -16,17 +16,20 @@ pip install -r dev_requirements.txt
 ```
 Packages in this file are required to execute [OctoBot's tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests).
 
-### OctoBot architecture
+#### OctoBot modules
 
 OctoBot code is split in multiple repositories:
-* https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program
-* https://github.com/Drakkar-Software/OctoBot-Tentacles (0.4.0 branch) for tentacles (evaluators, strategies, interfaces etc)
-* https://github.com/Drakkar-Software/OctoBot-Trading for everything trading and exchange related
-* https://github.com/Drakkar-Software/OctoBot-Services for everything related to interfaces, notifications and social analysis
-* https://github.com/Drakkar-Software/OctoBot-Backtesting for the backtesting engine
-* https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager (0.4.0 branch) for tentacles installation, updates etc
-* https://github.com/Drakkar-Software/OctoBot-Commons for common tools accross every above repositories
+* https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program initialization, backtesting and strategy optimizer setup as well as community data management.
+* https://github.com/Drakkar-Software/OctoBot-Tentacles (0.4.0 branch) for tentacles: evaluators, strategies, trading modes, interfaces, notifiers, external data feeds (twitter, telegram etc), backtesting data formats management and exchange specific behaviors.
+* https://github.com/Drakkar-Software/OctoBot-Trading for everything trading and exchange related: exchange connections, exchange data fetch and update, orders, trades and portfolios management. 
+* https://github.com/Drakkar-Software/OctoBot-Services for everything related to interfaces: graphic (web) and text(telegram), notifications push and social analysis data management: update engine to handle new data from an external feed (ex: twitter) when it gets available.
+* https://github.com/Drakkar-Software/OctoBot-Backtesting for the backtesting engine and scheduling as well as historical data collection unified storage management.
+* https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager (0.4.0 branch) for tentacles installation, updates and interactions: get a tentacle documentation, configuration or it's dependencies.
+* https://github.com/Drakkar-Software/OctoBot-Commons for common tools and constants used across every above repositories.
 
+### OctoBot architecture
+
+todo add arch
 ## Octobot's tentacle developer
 
 ### About evaluators, strategies and trading modes:
