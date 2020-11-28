@@ -61,7 +61,8 @@ For trading mode
 OctoBot code is split in multiple repositories:
 * https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program initialization, backtesting and strategy optimizer setup as well as community data management.
 * https://github.com/Drakkar-Software/OctoBot-Tentacles (0.4.0 branch) for tentacles: evaluators, strategies, trading modes, interfaces, notifiers, external data feeds (twitter, telegram etc), backtesting data formats management and exchange specific behaviors.
-* https://github.com/Drakkar-Software/OctoBot-Trading for everything trading and exchange related: exchange connections, exchange data fetch and update, orders, trades and portfolios management. 
+* https://github.com/Drakkar-Software/OctoBot-Trading for everything trading and exchange related: exchange connections, exchange data fetch and update, orders, trades and portfolios management.
+* https://github.com/Drakkar-Software/OctoBot-evaluators for everything related to evaluators and strategies. 
 * https://github.com/Drakkar-Software/OctoBot-Services for everything related to interfaces: graphic (web) and text(telegram), notifications push and social analysis data management: update engine to handle new data from an external feed (ex: twitter) when it gets available.
 * https://github.com/Drakkar-Software/OctoBot-Backtesting for the backtesting engine and scheduling as well as historical data collection unified storage management.
 * https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager (0.4.0 branch) for tentacles installation, updates and interactions: get a tentacle documentation, configuration or it's dependencies.
