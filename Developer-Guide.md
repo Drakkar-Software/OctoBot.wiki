@@ -25,7 +25,9 @@ OctoBot code is split in multiple repositories:
 * https://github.com/Drakkar-Software/OctoBot-Services for everything related to interfaces: graphic (web) and text(telegram), notifications push and social analysis data management: update engine to handle new data from an external feed (ex: twitter) when it gets available.
 * https://github.com/Drakkar-Software/OctoBot-Backtesting for the backtesting engine and scheduling as well as historical data collection unified storage management.
 * https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager (0.4.0 branch) for tentacles installation, updates and interactions: get a tentacle documentation, configuration or it's dependencies.
-* https://github.com/Drakkar-Software/OctoBot-Commons for common tools and constants used across every above repositories.
+* https://github.com/Drakkar-Software/OctoBot-Commons for common tools and constants used across each above repository.
+
+OctoBot also uses https://github.com/Drakkar-Software/Async-Channel as a base framework for every data transmission with the bot. This allows a highly optimized and scalable architecture that adapts to any system while using a very low amount of CPU and RAM.
 
 ### OctoBot architecture
 
