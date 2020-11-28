@@ -6,11 +6,15 @@ export CYTHON_DEBUG=true
 python setup.py build_ext --inplace
 ```
 
-## Debugging
+## Debugging cythonized code
 Run your python program with cython debugger :
 ```shell
 cygdb . -- --args python3-dbg test.py
 ```
+
+
+## Backtesting data
+Backtesting data files are sqlite database files. When using the regular data collector, these files contain every historical candles the requested exchange is willing to give. You can use a [SQLite browser](https://sqlitebrowser.org/) to explore these files.
 
 ## Pytest
 ### Fatal Python error: Segmentation fault
