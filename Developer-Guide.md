@@ -23,7 +23,7 @@ The OctoBot code is split into [several repository](https://github.com/Drakkar-S
 
 ### OctoBot
 ![OctoBot architecture](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/octobot_arch.svg)
-Simplified view of the OctoBot core components.
+Simplified view of the OctoBot core components.  
 Note: Inside the OctoBot part, each arrow is an async channel.
 
 ### OctoBot tentacles
