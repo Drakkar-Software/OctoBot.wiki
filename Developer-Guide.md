@@ -8,11 +8,26 @@ We gathered some useful tips on the [developer tips](https://github.com/Drakkar-
 We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependencies.
 
 More details in the [OctoBot repositories](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) and [Setting up the recommended OctoBot development environment](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#setting-up-the-recommended-octobot-development-environment) sections.
+
 ## OctoBot architecture
 ### Philosophy
+The goal behind OctoBot is to have a **very fast and scalable** trading robot.
+
+To achieve this, OctoBot is entirely built around the [asyncio](https://docs.python.org/3/library/asyncio.html) producer-consumer [Async-Channel](https://github.com/Drakkar-Software/Async-Channel) framework which allows to very quickly and efficiently transmit data to different elements within the bot. The idea is all the time maintain **fully up-to-date data** without having to use update loops (that require have inefficient sleeping time) while also **waking up the evaluation chain as quickly as possible** when an update is available (without having to wait for any update cycle of any update loop).  
+Additionally, in order to save CPU time, as little threads as possible are use by OctoBot (usually less than 10 with a standard setup).
+
+As a final touch, each CPU or memory intensive task is further optimized using [Cython](https://cython.org/). The python code of these tasks is translated into highly optimized C code that allows for less instructions to process and optimized memory representation ending up with a huge performance increase.
 
 ### Overview
-arch image
+The OctoBot code is split into [several repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories). Each module is handled as an independent python module and is available on the [official python package repository](https://pypi.org/) (used in `pip` commands). Modules are made available as python source modules as well as as compiled modules which includes cython optimizations. Installing a module on a platform which as not already been built and made available on [pypi.org](https://pypi.org/) will take much more time as `pip` will cythonize and compile the given module, which also requires a cpp compiler. 
+
+### OctoBot
+
+### OctoBot tentacles
+Tentacles are OctoBot's extensions, they are meant to be easily customizable, can be activated or not and do any specific action within OctoBot.
+#### Evaluation chain tentacles
+They are tools to analyze market data as well as any other type of data (twitter, telegram, etc). They are the implementations of abstract evaluators
+#### Utility tentacles
 
 ### Evaluators, strategies and trading modes:
 #### Evaluators
@@ -69,4 +84,4 @@ Requirements:
 8. You can now run and debug the whole OctoBot project and its repositories.
 
 
-If you have any idea on how to improve this developer guide, please reach out !
+*Thanks for reading this guide and if you have any idea on how to improve it, please reach out to us !*
