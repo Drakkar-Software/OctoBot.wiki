@@ -8,6 +8,8 @@ We gathered some useful tips on the [developer tips](https://github.com/Drakkar-
 ## Environment setup
 We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependencies.
 
+More details in the [OctoBot repositories](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) and [Setting up the recommended OctoBot development environment](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#setting-up-the-recommended-octobot-development-environment) sections
+
 ## OctoBot repositories
 
 OctoBot code is split in multiple repositories:
