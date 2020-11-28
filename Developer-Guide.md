@@ -74,7 +74,7 @@ Requirements:
 - IDE: [PyCharm](https://www.jetbrains.com/pycharm/)
 - SCM: [Git](https://git-scm.com/downloads), we also use [GitKraken](https://www.gitkraken.com/git-client) to easily manage OctoBot's multiple repos, this is just a quality of life improvement and is not necessary.
 - Language: [Python 3.8](https://www.python.org/downloads/)
-1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) using the 0.4.0 branch when specified.
+1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) using the 0.4.0 branch when specified.
 2. Open Pycharm and open the OctoBot repository.
 3. Open every other [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) alongside to the main OctoBot repository **in the same PyCharm window**.
 4. In File/Settings/Project/Python Interpreter: select your installed python3.8 and create a new virtual environment through PyCharm.  
