@@ -2,15 +2,13 @@
 Warning: this is only for OctoBot version >= 0.4.0
 
 **Page in construction**
-## General
 
-## Octobot developer
-### Developer tips
+## Developer tips
 We gathered some useful tips on the [developer tips](https://github.com/Drakkar-Software/OctoBot/wiki/Developers-tips) page.
-### Environment setup
+## Environment setup
 We recommand using [PyCharm](https://www.jetbrains.com/pycharm/) to navigate through the OctoBot projects. This IDE will allow you to open and navigate through the multiple OctoBot repositories and make your OctoBot run setup use the code directly from the clonned repos using the project dependencies.
 
-#### OctoBot repositories
+## OctoBot repositories
 
 OctoBot code is split in multiple repositories:
 * https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program initialization, backtesting and strategy optimizer setup as well as community data management.
@@ -23,7 +21,7 @@ OctoBot code is split in multiple repositories:
 
 OctoBot also uses https://github.com/Drakkar-Software/Async-Channel as a base framework for every data transfer within the bot. This allows a highly optimized and scalable architecture that adapts to any system while using a very low amount of CPU and RAM.
 
-#### Setting up the recommended OctoBot development environment
+### Setting up the recommended OctoBot development environment
 Requirements:
 - IDE: [PyCharm](https://www.jetbrains.com/pycharm/)
 - SCM: [Git](https://git-scm.com/downloads) We also use [GitKraken](https://www.gitkraken.com/git-client) to easily manage OctoBot's multiple repos, this is just a quality of life improvement and is not necessary.
@@ -40,28 +38,28 @@ Requirements:
 ![run configuration](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/run_config.png)
 8. You can now run and debug the whole OctoBot project and its repositories.
 
-### OctoBot architecture
+## OctoBot architecture
 
-todo add arch
-## Octobot's tentacle developer
-
-### About evaluators, strategies and trading modes:
+### Evaluators, strategies and trading modes:
 #### Evaluators
-Simple python classes that will automatically be wake up when new data is available. Their goal is to set ```self.eval_note``` that will then be made available to the Strategy(ies). They should be dedicated to a single simple task such as evaluate the RSI on the current data or looks for a divergence in a trend for example.
+Simple python classes that will automatically be wake up when new data is available. Their goal is to set `self.eval_note` and call `await self.evaluation_completed` that will then be made available to the Strategy(ies). They should be dedicated to a single simple task such as (for example) evaluate the RSI on the current data or looks for a divergence in a trend.
 #### Strategies
-Strategies are more complex elements, they are accessing all the evaluators evaluations on every time frame and are considering these evaluations to set their ```self.eval_note```. As a comparison if evaluators are human senses, strategies are the brain that will take these senses' signals and decide to do something or not. Strategies can be generic like SimpleStrategyEvaluator that will take any standard evaluator and time frame into account or using specific evaluators only like MoveSignalsStrategyEvaluator.
+Strategies are more complex elements, they can read all the evaluators evaluations on every time frame and are considering these evaluations to set their `self.eval_note` and call `await self.strategy_completed`. As a comparison if evaluators are human senses, strategies are the brain that will take these senses' signals and decide to do something or not. Strategies can be generic like SimpleStrategyEvaluator that will take any standard evaluator and time frame into account or using specific evaluators only like MoveSignalsStrategyEvaluator.
 #### Trading modes
-Trading modes use the strategies evaluations to create, update or cancel orders. Using the strategies signals, they are responsible for the way to translate a signal into an order by looking at the available funds, open orders, considering stop loss or not and other trading related responsibilities.
+Trading modes use the strategy(ies) evaluations to create, update or cancel orders. Using the strategies signals, they are responsible for the way to translate a signal into an order by looking at the available funds, open orders, considering stop loss or not and other trading related responsibilities.
 
+#### Triggers
+Evaluators, strategies and trading modes are automatically triggered when their channel has a new data. Trigger sources are:
 
-### Tentacle tests
+For evaluators
+* Technical evaluators: any new candle or refresh request (with updated candles data) from a strategy
+* Real time evaluators: any new candle and any market price change
+* Social evaluators: associated signal (ex: a tweet for a twitter social evaluator)
 
-...
+For strategies
+* After a technical evaluator cycle: when all TA have updated their evaluation and called `await self.evaluation_completed`
+* After any real time evaluator evaluation and call of `await self.evaluation_completed`
+* After any social evaluator evaluation and call of `await self.evaluation_completed`
 
-### Strategy tester
-
-...
-
-## OctoBot developer
-### Backtesting data
-Backtesting data files are sqlite database files. When using the regular data collector, these files contain every historical candles the requested exchange is willing to give. You can use a [SQLite browser](https://sqlitebrowser.org/) to explore these files.
+For trading mode
+* After any strategy evaluation and call of `await self.strategy_completed`
