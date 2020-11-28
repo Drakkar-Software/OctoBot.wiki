@@ -25,9 +25,9 @@ OctoBot also uses https://github.com/Drakkar-Software/Async-Channel as a base fr
 
 #### Setting up the recommended OctoBot development environment
 Requirements:
-- [PyCharm](https://www.jetbrains.com/pycharm/)
-- [Git](https://git-scm.com/downloads). We also use [GitKraken](https://www.gitkraken.com/git-client) to easily manage OctoBot's multiple repos, this is just a quality of life improvement and is not necessary.
-- [Python3.8](https://www.python.org/downloads/)
+- IDE: [PyCharm](https://www.jetbrains.com/pycharm/)
+- SCM: [Git](https://git-scm.com/downloads) We also use [GitKraken](https://www.gitkraken.com/git-client) to easily manage OctoBot's multiple repos, this is just a quality of life improvement and is not necessary.
+- Language: [Python3.8](https://www.python.org/downloads/)
 1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) using the 0.4.0 branch when specified.
 2. Open Pycharm and open the OctoBot repository.
 3. Open every other [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) alongside to the main OctoBot repository **in the same PyCharm window**.
