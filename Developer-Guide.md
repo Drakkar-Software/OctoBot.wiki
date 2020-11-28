@@ -1,8 +1,6 @@
 # Developer
 Warning: this is only for OctoBot version >= 0.4.0
 
-**Page in construction**
-
 ## Developer tips
 We gathered some useful tips on the [developer tips](https://github.com/Drakkar-Software/OctoBot/wiki/Developers-tips) page.
 
@@ -69,3 +67,6 @@ Requirements:
 7. Create PyCharm run configurations using the previously created virtual env (with all the dependencies installed) for each way you want to start python commands (running OctoBot, running tests, etc). Example of run configs (only the selected one is necessary to start OctoBot):  
 ![run configuration](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/run_config.png)
 8. You can now run and debug the whole OctoBot project and its repositories.
+
+
+If you have any idea on how to improve this developer guide, please reach out !
