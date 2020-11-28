@@ -22,7 +22,9 @@ As a final touch, each CPU or memory intensive task is further optimized using [
 The OctoBot code is split into [several repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories). Each module is handled as an independent python module and is available on the [official python package repository](https://pypi.org/) (used in `pip` commands). Modules are made available as python source modules as well as as compiled modules which includes cython optimizations. Installing a module on a platform which as not already been built and made available on [pypi.org](https://pypi.org/) will take much more time as `pip` will cythonize and compile the given module, which also requires a cpp compiler. 
 
 ### OctoBot
-`<octobot design graph>`
+![OctoBot architecture](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/octobot_arch.svg)
+Simplified view of the OctoBot core components.
+Note: Inside the OctoBot part, each arrow is an async channel.
 
 ### OctoBot tentacles
 Tentacles are OctoBot's extensions, they are meant to be easily customizable, can be activated or not and do any specific action within OctoBot.
