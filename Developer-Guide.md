@@ -76,7 +76,7 @@ Requirements:
 - Language: [Python 3.8](https://www.python.org/downloads/)
 1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) using the 0.4.0 branch when specified.
 2. Open Pycharm and open the OctoBot repository.
-3. Open every other [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-modules) alongside to the main OctoBot repository **in the same PyCharm window**.
+3. Open every other [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) alongside to the main OctoBot repository **in the same PyCharm window**.
 4. In File/Settings/Project/Python Interpreter: select your installed python3.8 and create a new virtual environment through PyCharm.  
 ![python interpreter](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/python_interpreter.png)
 5. In File/Settings/Project/Python Dependencies: For each repository: check its required OctoBot repository dependency. This will allow your PyCharm python runner to use your OctoBot repositories as source code directly. Thanks to this you will be able to edit any file in any repo and it will be taken into account in your other PyCharm run profiles runners from other open OctoBot repo. This is useful when running tests. If you skip this, you will need to install every OctoBot module with pip and won't be able to edit their code.  
