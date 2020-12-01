@@ -23,6 +23,9 @@ The web interface displays the list of open orders and the list of filled orders
 
 You can also receive Telegram, Twitter and soon Discord notifications on orders placement and trades. 
 
+## What part of my portoflio will be traded by OctoBot ?
+OctoBot will consider it can trade 100% of the portfolio you give it. However how this funds will be used (size of orders, orders frequency, ...) depends on your risk setting and the trading mode you are using.
+
 ## How to change the backtesting starting portfolio ?
 Each backtesting run is using the [simulator's starting portfolio](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator#starting-portfolio) as a base.
 
