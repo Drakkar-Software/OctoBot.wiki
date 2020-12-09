@@ -14,7 +14,7 @@ Install python packages :
 ```bash
 $ cd OctoBot
 $ python3 -m pip install -r requirements.txt
-$ python3 start.py -p install all
+$ python3 start.py tentacles --install --all
 ```
 
 ## Usage

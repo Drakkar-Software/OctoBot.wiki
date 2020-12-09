@@ -25,9 +25,8 @@ You can use **linux_installer.sh** in *OctoBot/docs/install* or manually install
 
 ```bash
 cd OctoBot
-python3 -m pip install -r pre_requirements.txt
 python3 -m pip install -r requirements.txt
-python3 start.py -p install all
+python3 start.py tentacles --install --all
 ```
 There **python3** is refering to your **Python3.8.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.8, etc: it depends on your environment).
 #### Raspberry

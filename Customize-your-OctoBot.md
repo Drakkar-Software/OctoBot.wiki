@@ -145,7 +145,7 @@ from .advanced_statistics_analysis import *
 from .advanced_instant_strategy_evaluator import *
 ```
 
-## Advanced: Evaluator and Strategy creation
+## Advanced: Evaluator and Strategy creation (OctoBot v0.3)
 With OctoBot, everyone can create it's own evaluators and strategies, even if it's not already existing already in a simple version. 
 
 In order to add a new type of evaluator, you need to respect the following rules:
@@ -171,7 +171,5 @@ Including a new evaluator or strategy will automatically tell OctoBot to load th
 ## Join the OctoBot community !
 
 After creating your own evaluators, strategies, utilitary tools, or trading modes you can share them with the OctoBot community !
-
-Using the [OctoBot Tentacles Template](https://github.com/Drakkar-Software/OctoBot-Tentacles-Template), you can share your own contribution to everyone for example by making your tentacles packages available on your [github.com](https://github.com/) account. 
 
 The OctoBot team will be delighted to add new tentacles to the project and update the [default OctoBot evaluation and strategies tentacles package](https://github.com/Drakkar-Software/OctoBot-Tentacles) !
