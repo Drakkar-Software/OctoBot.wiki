@@ -59,13 +59,13 @@ For trading mode
 ## OctoBot repositories
 
 OctoBot code is split in multiple repositories:
-* https://github.com/Drakkar-Software/OctoBot (0.4.0 branch) for the main program initialization, backtesting and strategy optimizer setup as well as community data management.
-* https://github.com/Drakkar-Software/OctoBot-Tentacles (0.4.0 branch) for tentacles: evaluators, strategies, trading modes, interfaces, notifiers, external data feeds (twitter, telegram etc), backtesting data formats management and exchange specific behaviors.
+* https://github.com/Drakkar-Software/OctoBot (dev branch) for the main program initialization, backtesting and strategy optimizer setup as well as community data management.
+* https://github.com/Drakkar-Software/OctoBot-Tentacles (dev branch) for tentacles: evaluators, strategies, trading modes, interfaces, notifiers, external data feeds (twitter, telegram etc), backtesting data formats management and exchange specific behaviors.
 * https://github.com/Drakkar-Software/OctoBot-Trading for everything trading and exchange related: exchange connections, exchange data fetch and update, orders, trades and portfolios management.
 * https://github.com/Drakkar-Software/OctoBot-evaluators for everything related to evaluators and strategies. 
 * https://github.com/Drakkar-Software/OctoBot-Services for everything related to interfaces: graphic (web) and text(telegram), notifications push and social analysis data management: update engine to handle new data from an external feed (ex: twitter) when it gets available.
 * https://github.com/Drakkar-Software/OctoBot-Backtesting for the backtesting engine and scheduling as well as historical data collection unified storage management.
-* https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager (0.4.0 branch) for tentacles installation, updates and interactions: get a tentacle documentation, configuration or it's dependencies.
+* https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager for tentacles installation, updates and interactions: get a tentacle documentation, configuration or it's dependencies.
 * https://github.com/Drakkar-Software/OctoBot-Commons for common tools and constants used across each above repository.
 * https://github.com/Drakkar-Software/Async-Channel which is used by OctoBot as a base framework for every data transfer within the bot. This allows a highly optimized and scalable architecture that adapts to any system while using a very low amount of CPU and RAM.
 
@@ -74,7 +74,7 @@ Requirements:
 - IDE: [PyCharm](https://www.jetbrains.com/pycharm/)
 - SCM: [Git](https://git-scm.com/downloads), we also use [GitKraken](https://www.gitkraken.com/git-client) to easily manage OctoBot's multiple repos, this is just a quality of life improvement and is not necessary.
 - Language: [Python 3.8](https://www.python.org/downloads/)
-1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) using the 0.4.0 branch when specified.
+1. Clone each [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) using the dev branch when specified.
 2. Open Pycharm and open the OctoBot repository.
 3. Open every other [OctoBot repository](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide#octobot-repositories) alongside to the main OctoBot repository **in the same PyCharm window**.
 4. In File/Settings/Project/Python Interpreter: select your installed python3.8 and create a new virtual environment through PyCharm.  
