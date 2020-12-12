@@ -12,8 +12,5 @@ $ python3.8 -m pip install OctoBot
 
 ## Usage
 ```
-$ OctoBot-Launcher
+$ OctoBot
 ```
-
-
-_You can also use only `OctoBot` command if your running folder contains all the prerequisites._
