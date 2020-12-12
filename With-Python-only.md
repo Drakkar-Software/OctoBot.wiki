@@ -13,7 +13,7 @@ $ git clone https://github.com/Drakkar-Software/OctoBot
 Install python packages :
 ```bash
 $ cd OctoBot
-$ python3 -m pip install -r requirements.txt
+$ python3 -m pip install -Ur requirements.txt
 $ python3 start.py tentacles --install --all
 ```
 
