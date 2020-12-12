@@ -3,18 +3,11 @@
 ## Requirements
 * **Python3.8.X**, **git** and an installed and **functional OctoBot setup** cloned from [OctoBot github repository](https://github.com/Drakkar-Software/OctoBot)
 
-## Linux
+##
 ```bash
 $ git pull origin dev
-$ sudo python3 -m pip install -U Octobot-Tentacles-Manager
-$ python3 start.py -p update all
-```
-
-## Windows
-```bash
-git pull origin dev
-python3 -m pip install -U Octobot-Tentacles-Manager
-python3 start.py -p update all
+$ python3 -m pip install -Ur requirements.txt
+$ python3 start.py tentacles --install --all
 ```
 
 ## Python3
