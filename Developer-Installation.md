@@ -29,11 +29,5 @@ python3 -m pip install -r requirements.txt
 python3 start.py tentacles --install --all
 ```
 There **python3** is refering to your **Python3.8.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.8, etc: it depends on your environment).
-#### Raspberry
-On Raspberry, you might need to use the following script to install Python3 libs requirements.
-```bash
-bash ./docs/install/raspberry-pre-install.sh
-```
-Then you can proceed to the [Linux installation](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Installation#linux).
 
 Note that python3.8 might be available under the name **python3.8** after this installation.
