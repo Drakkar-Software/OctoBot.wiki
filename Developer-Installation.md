@@ -9,23 +9,10 @@
 During [python install](https://www.python.org/downloads) check *add to environment var* checkbox.
 
 Open a command line and type :
-```batch
-git clone https://github.com/Drakkar-Software/OctoBot
-```
-Then go to *OctoBot/docs/install* and start **windows_installer.bat**
-
-### Linux
-**First, make sure you have python3.8 and python3.8-dev and python3.8-pip installed on your computer.**
-
-Clone OctoBot repository:
 ```bash
-git clone https://github.com/Drakkar-Software/OctoBot
-```
-You can use **linux_installer.sh** in *OctoBot/docs/install* or manually install :
-
-```bash
+git clone https://github.com/Drakkar-Software/OctoBot -b dev
 cd OctoBot
-python3 -m pip install -r requirements.txt
+python3 -m pip install -Ur requirements.txt
 python3 start.py tentacles --install --all
 ```
 There **python3** is refering to your **Python3.8.X** installation, just adapt the commands to match your setup if any different (might be python, python3, python3.8, etc: it depends on your environment).
