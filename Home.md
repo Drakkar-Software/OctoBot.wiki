@@ -26,7 +26,7 @@
 ### [Advanced usage](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
 * [Customize your OctoBot](https://github.com/Drakkar-Software/OctoBot/wiki/Customize-your-OctoBot)
 * [Backtesting and strategy optimization](https://github.com/Drakkar-Software/OctoBot/wiki/Backtesting-and-strategy-optimization)
-* [OctoBot 0.4 alpha version](https://github.com/Drakkar-Software/OctoBot/wiki/OctoBot-0.4)
+* [OctoBot 0.4](https://github.com/Drakkar-Software/OctoBot/wiki/OctoBot-0.4)
 * [Run tests](https://github.com/Drakkar-Software/OctoBot/wiki/Tests)
 * [Contribution](https://github.com/Drakkar-Software/OctoBot/wiki/Contribution)
 * [Developer guide](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide)
