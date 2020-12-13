@@ -104,7 +104,7 @@ git clone -b 0.4.0 https://github.com/Drakkar-Software/OctoBot
 ```
 2. Install the requirements via
 ```
-pip install --prefer-binary -r requirements.txt
+pip install --prefer-binary -Ur requirements.txt
 ```
 **--prefer-binary** is important here otherwise you will have to recompile every module: it requires a c++ compiler and can be very slow.
 
@@ -136,7 +136,7 @@ git checkout remotes/origin/0.4.0
 python3.8 -m pip install virtualenv
 virtualenv venv
 source venv/bin/activate
-pip install -r requirements.txt
+pip install -Ur requirements.txt
 python start.py tentacles --install --all
 python start.py
 ```
