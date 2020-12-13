@@ -27,7 +27,7 @@ Starting from 0.4, OctoBot will be able to process backtestings with all of its 
 OctoBot's web interface now has a much stronger server side, this enabled more reactivity and a smoother user experience.
 
 ## From Octobot 0.3 to 0.4
-### OctoBot 0.4 installation (alpha version)
+### OctoBot 0.4 installation
 #### OctoBot executable
 
 Download and start the OctoBot 0.4.0 executable for your computer from https://github.com/Drakkar-Software/OctoBot-Binary/releases.  
@@ -38,7 +38,7 @@ The first start will setup your OctoBot environment and download tentacles.
 
 > OctoBot 0.4.0 uses python 3.8
 
-To install OctoBot 0.4 alpha version, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly.
+To install OctoBot 0.4, the easiest way is to use [the OctoBot CLI](https://pypi.org/project/OctoBot-CLI/) to install OctoBot 0.4 either using docker or python directly.
 1. Install octobot-cli using the following command:
 ```
 python -m pip install octobot_cli
@@ -65,7 +65,7 @@ Docker installations:
 ```
 octobot_cli start --docker
 ```
-### OctoBot 0.4 update (alpha version)
+### OctoBot 0.4 update
 To update your OctoBot, use the following command:
 Python installations:
 ```
