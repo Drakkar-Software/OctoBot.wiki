@@ -7,7 +7,7 @@
    * [Manual update with Python Only](https://github.com/Drakkar-Software/OctoBot/wiki/Update-OctoBot-with-pure-Python-version)
 ### [Configuration](https://github.com/Drakkar-Software/OctoBot/wiki/Configuration)
 ### [Tentacle Manager](https://github.com/Drakkar-Software/OctoBot/wiki/Tentacle-Manager)
-### [Usage](https://github.com/Drakkar-Software/OctoBot/wiki/Usage)
+### [Usage]
    * [Trading](https://github.com/Drakkar-Software/OctoBot/wiki/Trader)
    * [Trading Simulation](https://github.com/Drakkar-Software/OctoBot/wiki/Simulator)
    * [Exchanges](https://github.com/Drakkar-Software/OctoBot/wiki/Exchanges)
