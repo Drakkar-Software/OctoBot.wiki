@@ -6,7 +6,7 @@
 ## Installation
 In a command line (with python in your PATH) type the following command : 
 ```
-$ python3.8 -m pip install OctoBot
+$ python3.8 -m pip install OctoBot>=0.4.0b
 ```
 **You can change _python3.8_ to the name of the python binary you added to your PATH** (for example on linux you may use **python3**)
 
