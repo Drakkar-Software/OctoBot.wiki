@@ -65,4 +65,4 @@ Examples:
 
 Requests from other origins will be refused with a 400 error and the web interface will behave as if OctoBot was constantly disconnected.
 
-By default, no request filter is set (equivalent to CORS_ALLOWED_ORIGINS=*) which might make your bot vulnerable to [Cross Site Request Forgery attacks].(https://owasp.org/www-community/attacks/csrf)
+By default, no request filter is set (equivalent to CORS_ALLOWED_ORIGINS=*) which might make your bot vulnerable to [Cross Site Request Forgery attacks](https://owasp.org/www-community/attacks/csrf).
