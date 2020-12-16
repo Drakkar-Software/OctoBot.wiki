@@ -57,7 +57,7 @@ Then restart your OctoBot. This way you will be able to access your OctoBot with
 - Only a SHA256 hash of your password will be stored in you **user/config.json** file. This is making it impossible to go back to the original password you entered.
 
 ## Blocking requests from other websites
-You can set the `CORS_ALLOWED_ORIGINS` environment variable before starting your OctoBot, this way only requests from the specified origin(s) will be answered to.
+You can set the `CORS_ALLOWED_ORIGINS` environment variable before starting your OctoBot, this way only requests from the specified origin(s) will be answered to.  
 Examples:
 - CORS_ALLOWED_ORIGINS=https://mybot.com
 - CORS_ALLOWED_ORIGINS=http://localhost:5001
