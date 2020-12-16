@@ -56,7 +56,7 @@ Then restart your OctoBot. This way you will be able to access your OctoBot with
 - OctoBot's web interface authentication works on the assumption that you are the only person being able to access your OctoBot's file system and the associated processes. This authentication can be deactivated by anyone being able to edit your **user/config.json** and restart your OctoBot process.
 - Only a SHA256 hash of your password will be stored in you **user/config.json** file. This is making it impossible to go back to the original password you entered.
 
-## Blocking requests from other websites
+## Blocking requests from other websites (CSRF)
 You can set the `CORS_ALLOWED_ORIGINS` environment variable before starting your OctoBot, this way only requests from the specified origin(s) will be answered to.  
 Examples:
 - CORS_ALLOWED_ORIGINS=https://mybot.com
@@ -65,4 +65,4 @@ Examples:
 
 Requests from other origins will be refused with a 400 error and the web interface will behave as if OctoBot was constantly disconnected.
 
-By default, no request filter is set (equivalent to CORS_ALLOWED_ORIGINS=*)
+By default, no request filter is set (equivalent to CORS_ALLOWED_ORIGINS=*) which might make your bot vulnerable to [Cross Site Request Forgery attacks].(https://owasp.org/www-community/attacks/csrf)
