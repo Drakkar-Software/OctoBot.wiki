@@ -49,6 +49,8 @@ Get the token in the chat with **botfather** and add it to services config
 ### Chat id
 Send a message to your bot and go to this url https://api.telegram.org/botXXX:YYYY/getUpdates with XXX:YYYY replaced by your bot's token.
 
+Warning: To get your chat id from this url, your telegram bot must have a pending message (the one you just sent). This means that your OctoBot must not be on or you will just receive this message `{"ok":true,"result":[]}` from api.telegram.org.
+
 Search for: 
 ```
 chat:
