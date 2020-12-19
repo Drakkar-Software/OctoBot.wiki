@@ -5,7 +5,7 @@ Profiles include:
 * Tentacles activations
 * Tentacles configurations
 * Traded pairs
-* Enabled exchange
+* Enabled exchanges
 * Trading configuration
 
 Login related data (exchange api keys, telegram settings, ...) are not stored in profiles.
