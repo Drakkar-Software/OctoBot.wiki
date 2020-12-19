@@ -1,4 +1,4 @@
-OctoBot's trading configuration is using profiles.  
+OctoBot's trading configuration is using profiles (located into user/profiles).  
 This allows for quick switches between previously set configurations.
 
 Profiles include:
