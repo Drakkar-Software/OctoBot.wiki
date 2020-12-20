@@ -99,7 +99,7 @@ branch_work() {
   branch=$(cd $BASEDIR/$dir && git name-rev --name-only HEAD)
   if $devbranch; then
     if [ $branch  == $DEVBRANCH ]; then
-      echo "[WARN] Alerady on branch: $branch "
+      echo "[WARN] Already on branch: $branch "
       echo "[INFO] Delete Folder: $dir - if you would like to have clean $dir project"
     else
       (cd $dir; git checkout $DEVBRANCH)
