@@ -86,5 +86,53 @@ Requirements:
 ![run configuration](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/run_config.png)
 8. You can now run and debug the whole OctoBot project and its repositories.
 
+A script to install these git repo on a unix setup
+```bash
+#!/bin/bash
+
+readonly DEVBRANCH="remotes/origin/dev"
+readonly BASEDIR=$(dirname "$0")
+
+branch_work() {
+  dir=$1
+  devbranch=$2
+  branch=$(cd $BASEDIR/$dir && git name-rev --name-only HEAD)
+  if $devbranch; then
+    if [ $branch  == $DEVBRANCH ]; then
+      echo "[WARN] Alerady on branch: $branch "
+      echo "[INFO] Delete Folder: $dir - if you would like to have clean $dir project"
+    else
+      (cd $dir; git checkout $DEVBRANCH)
+    fi
+  fi
+}
+
+project_work() {
+  url=$1
+  devbranch=$2
+  dir=$(basename -s .git "$url")
+  echo "Check Dir $BASEDIR/$dir"
+  if [ -d $BASEDIR/$dir ]; then
+    echo "[WARN] Directory: $dir exists!"
+    branch_work $dir $devbranch
+  else
+    echo "----- $dir -----"
+    git clone $url
+    branch_work $dir $devbranch
+    echo "----- END $dir -----"
+  fi
+}
+
+#Uses dev branch: true/false
+project_work https://github.com/Drakkar-Software/OctoBot.git true
+project_work https://github.com/Drakkar-Software/OctoBot-Tentacles.git true
+project_work https://github.com/Drakkar-Software/OctoBot-Trading false
+project_work https://github.com/Drakkar-Software/OctoBot-evaluators false
+project_work https://github.com/Drakkar-Software/OctoBot-Services false
+project_work https://github.com/Drakkar-Software/OctoBot-Backtesting false
+project_work https://github.com/Drakkar-Software/OctoBot-Tentacles-Manager false
+project_work https://github.com/Drakkar-Software/OctoBot-Commons false
+project_work https://github.com/Drakkar-Software/Async-Channel false
+```
 
 *Thanks for reading this guide and if you have any idea on how to improve it, please reach out to us !*
