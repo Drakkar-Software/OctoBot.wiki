@@ -90,7 +90,8 @@ A script to install these git repo on a unix setup
 ```bash
 #!/bin/bash
 
-readonly DEVBRANCH="remotes/origin/dev"
+readonly REMOTE_DEVBRANCH="remotes/origin/dev"
+readonly DEVBRANCH="dev"
 readonly BASEDIR=$(dirname "$0")
 
 branch_work() {
@@ -98,7 +99,7 @@ branch_work() {
   devbranch=$2
   branch=$(cd $BASEDIR/$dir && git name-rev --name-only HEAD)
   if $devbranch; then
-    if [ $branch  == $DEVBRANCH ]; then
+    if [ $branch == $REMOTE_DEVBRANCH ]; then
       echo "[WARN] Already on branch: $branch "
       echo "[INFO] Delete Folder: $dir - if you would like to have clean $dir project"
     else
