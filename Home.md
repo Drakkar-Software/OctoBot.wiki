@@ -1,3 +1,5 @@
+## ***This wiki is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online)***
+
 ### [Installation](https://github.com/Drakkar-Software/OctoBot/wiki/Installation)
    * [With Docker](https://github.com/Drakkar-Software/OctoBot/wiki/With-Docker)
    * [With PIP](https://github.com/Drakkar-Software/OctoBot/wiki/With-PIP)
