@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/With-Python-only.html)***
+
 # Install and use OctoBot with python only (Unix distribution)
 ## Requirements
 * Python3.8.X, Python3.8.X-dev, Python3.8.X-pip, git packages installed
