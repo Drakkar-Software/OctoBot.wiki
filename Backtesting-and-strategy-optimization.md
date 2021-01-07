@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Backtesting-and-strategy-optimization.html)***
+
 # Backtesting
 Backtesting is the process of using recorded data of cryptocurrency / stock markets injected in a system to test its performances on past data.
 
