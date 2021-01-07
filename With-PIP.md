@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/With-PIP.html)***
+
 # Install and use OctoBot with python PIP
 ## Requirements
 * Python 3.8 ([download](https://www.python.org/downloads/))
