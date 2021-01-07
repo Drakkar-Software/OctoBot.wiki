@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/With-Python-only.html)***
+
 # Update OctoBot with python only when using OctoBot code directly from dev branch
 
 ## Requirements
