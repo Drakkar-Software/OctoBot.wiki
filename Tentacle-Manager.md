@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Tentacle-Manager.html)***
+
 # Tentacle Manager
 OctBot is fully modular, so you can install any modules you want ! 
 
