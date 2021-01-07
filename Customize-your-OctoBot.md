@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Customize-your-OctoBot.html)***
+
 ## OctoBot is customizable !
 
 You can easily create or add existing tentacles to your OctoBot.
