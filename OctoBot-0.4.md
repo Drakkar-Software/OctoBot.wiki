@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/OctoBot-0.4.html)***
+
 # OctoBot 0.4
 
 ## About OctoBot 0.4
