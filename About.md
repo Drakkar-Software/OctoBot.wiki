@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/About.html)***
+
 # About
 ## Contact Us
 - DrakkarSoftware team at drakkar.software@protonmail.com <br>
