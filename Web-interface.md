@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Web-interface.html)***
+
 # Web interface
 
 ![home](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/home.jpg)
