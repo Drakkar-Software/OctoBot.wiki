@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Understanding-profitability.html)***
+
 # Profitability in OctoBot
 
 Every asset in OctoBot is valued using the **reference market** setting (available in [Trading settings](https://github.com/Drakkar-Software/OctoBot/wiki/Trader#reference-market)). Profitabily follows this principle. 
