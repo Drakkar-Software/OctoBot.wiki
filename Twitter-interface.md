@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Twitter-interface.html)***
+
 # Twitter interface
 
 OctoBot uses the Twitter interface for the following purposes:
