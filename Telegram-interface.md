@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Telegram-interface.html)***
+
 # Telegram interface
 
 OctoBot uses the Telegram interface to comunicate. With this interface, OctoBot can:
