@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Frequently-asked-questions-%28FAQ%29.html)***
+
 # Frequently asked questions
 
 ## Why is my OctoBot not creating orders ?
