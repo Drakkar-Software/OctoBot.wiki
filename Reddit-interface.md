@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Reddit-interface.html)***
+
 # Reddit interface
 OctoBot uses the Reddit interface to monitor reddit posts from subreddits given in **RedditForumEvaluator.json**. This interface enables the social evaluator **RedditForumEvaluator**
 
