@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/TradingView-webhook.html)***
+
 # TradingView webhook
 _**Warning**: this page is only for OctoBot version >= 0.4.0_
 
