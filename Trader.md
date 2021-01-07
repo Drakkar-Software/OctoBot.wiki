@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Trader.html)***
+
 # Trader
 
 ![trading](https://github.com/Drakkar-Software/OctoBot/blob/assets/wiki_resources/trading.jpg)
