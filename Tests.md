@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Tests.html)***
+
 # Tests
 
 ## Requirements
