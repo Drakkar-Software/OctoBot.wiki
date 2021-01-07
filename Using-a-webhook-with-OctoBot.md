@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Using-a-webhook-with-OctoBot.html)***
+
 # Using a webhook with OctoBot
 _**Warning**: this page is only for OctoBot version >= 0.4.0_
 
