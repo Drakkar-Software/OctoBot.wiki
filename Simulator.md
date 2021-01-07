@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Simulator.html)***
+
 # Simulator
 
 OctoBot can be used in a simulation mode. In this mode, whether there is a real trading mode enabled or not, OctoBot will simulate trades using the exact same data as with the real trading mode. Real traders and trader_simulators are idependant.
