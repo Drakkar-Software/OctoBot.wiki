@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Developer-Guide.html)***
+
 # Developer
 Note: this page is referring to OctoBot in versions superior to 0.4.0.
 
