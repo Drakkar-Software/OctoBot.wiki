@@ -1,3 +1,5 @@
+## ***This page is not maintained anymore, please have a look at [octobot docs](https://docs.octobot.online/pages/Contribution.html)***
+
 # Contribution
 
 Please have a look at our [developer guide](https://github.com/Drakkar-Software/OctoBot/wiki/Developer-Guide).
