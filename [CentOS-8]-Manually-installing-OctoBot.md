@@ -16,6 +16,5 @@ python3.8 -m pip install virtualenv
 virtualenv venv
 source venv/bin/activate
 pip install -r requirements.txt
-python start.py tentacles --install --all
 python start.py
 ```
