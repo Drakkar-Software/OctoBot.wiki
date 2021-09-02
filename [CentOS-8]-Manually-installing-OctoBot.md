@@ -11,7 +11,6 @@ d Python-3.8*/
 cd /srv/
 git clone https://github.com/Drakkar-Software/OctoBot.git
 cd OctoBot/
-git checkout remotes/origin/0.4.0
 yum install -y screen
 python3.8 -m pip install virtualenv
 virtualenv venv
